@@ -1,0 +1,40 @@
+{
+  "biomes": [
+    {
+      "name": "plains", "climate": [0.25, 0.0], "map_color": "#8DBF5A",
+      "base_height": 2, "roll_amp": 5, "detail_amp": 1.2, "ridge_amp": 0,
+      "surface": "grass", "subsurface": "dirt", "subsurface_depth": 3,
+      "tree_density": 0.002
+    },
+    {
+      "name": "forest", "climate": [0.05, 0.55], "map_color": "#3F7F3A",
+      "base_height": 4, "roll_amp": 8, "detail_amp": 2.0, "ridge_amp": 0,
+      "surface": "grass", "subsurface": "dirt", "subsurface_depth": 3,
+      "tree_density": 0.025
+    },
+    {
+      "name": "hills", "climate": [-0.3, 0.15], "map_color": "#7FA35A",
+      "base_height": 8, "roll_amp": 18, "detail_amp": 3.0, "ridge_amp": 0,
+      "surface": "grass", "subsurface": "dirt", "subsurface_depth": 2,
+      "tree_density": 0.006
+    },
+    {
+      "name": "desert", "climate": [0.75, -0.55], "map_color": "#E2CC8C",
+      "base_height": 1, "roll_amp": 6, "detail_amp": 1.5, "ridge_amp": 0,
+      "surface": "sand", "subsurface": "sandstone", "subsurface_depth": 4,
+      "tree_density": 0
+    },
+    {
+      "name": "mountains", "climate": [-0.55, -0.5], "map_color": "#9C9C9C",
+      "base_height": 14, "roll_amp": 16, "detail_amp": 4.0, "ridge_amp": 55,
+      "surface": "stone", "subsurface": "gravel", "subsurface_depth": 2,
+      "tree_density": 0
+    },
+    {
+      "name": "snow", "climate": [-0.85, 0.55], "map_color": "#E8EEF4",
+      "base_height": 10, "roll_amp": 14, "detail_amp": 2.5, "ridge_amp": 12,
+      "surface": "snow", "subsurface": "dirt", "subsurface_depth": 2,
+      "tree_density": 0.008, "tree_log": "log", "tree_leaves": "spruce_leaves"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "shrine",
+  "type": "shrine",
+  "size": [11, 6, 11],
+  "anchor": [5, 1, 5],
+  "blend": { "foundation_depth": 3, "leveling_radius": 4, "use_ramps": true, "foundation_block": "stone_bricks" },
+  "placement": { "biomes": ["plains", "desert", "snow", "forest", "hills"], "weight": 2, "max_slope": 3 },
+  "markers": [
+    { "type": "npc_anchor", "pos": [5, 4, 6], "tag": "shrine_keeper" },
+    { "type": "custom", "pos": [5, 4, 5], "tag": "shrine_blessing" }
+  ],
+  "palette": {
+    ".": "air",
+    "B": "stone_bricks",
+    "H": { "block": "stone_bricks", "shape": "partial", "height": 2 },
+    "n": { "block": "stone_bricks", "shape": "ramp", "orient": "N" },
+    "s": { "block": "stone_bricks", "shape": "ramp", "orient": "S" },
+    "e": { "block": "stone_bricks", "shape": "ramp", "orient": "E" },
+    "w": { "block": "stone_bricks", "shape": "ramp", "orient": "W" },
+    "a": { "block": "stone_bricks", "shape": "outer", "orient": "E" },
+    "b": { "block": "stone_bricks", "shape": "outer", "orient": "S" },
+    "c": { "block": "stone_bricks", "shape": "outer", "orient": "W" },
+    "d": { "block": "stone_bricks", "shape": "outer", "orient": "N" },
+    "C": "crystal",
+    "t": "torch"
+  },
+  "layers": [
+    [
+      "           ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      " BBBBBBBBB ",
+      "           "
+    ],
+    [
+      "t....t....t",
+      ".HHHHHHHHH.",
+      ".HBBBBBBBH.",
+      ".HBBBBBBBH.",
+      ".HBBBBBBBH.",
+      "tHBBBBBBBHt",
+      ".HBBBBBBBH.",
+      ".HBBBBBBBH.",
+      ".HBBBBBBBH.",
+      ".HHHHHHHHH.",
+      "t....t....t"
+    ],
+    [
+      "...........",
+      "...........",
+      "..asssssb..",
+      "..eBBBBBw..",
+      "..eBBBBBw..",
+      "..eBBBBBw..",
+      "..eBBBBBw..",
+      "..eBBBBBw..",
+      "..dnnnnnc..",
+      "...........",
+      "..........."
+    ],
+    [
+      "...........",
+      "...........",
+      "...........",
+      "...HHHHH...",
+      "...HHHHH...",
+      "...HHBHH...",
+      "...HHHHH...",
+      "...HHHHH...",
+      "...........",
+      "...........",
+      "..........."
+    ],
+    [
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      ".....C.....",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+    ],
+    [
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+    ]
+  ]
+}

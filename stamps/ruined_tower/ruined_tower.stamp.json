@@ -1,0 +1,135 @@
+{
+  "id": "ruined_tower",
+  "type": "ruin",
+  "size": [9, 10, 9],
+  "anchor": [4, 1, 4],
+  "blend": { "foundation_depth": 4, "leveling_radius": 4, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": ["hills", "plains", "mountains", "snow", "forest"], "weight": 2, "max_slope": 4 },
+  "markers": [
+    { "type": "loot_chest", "pos": [4, 1, 4], "tag": "loot_ruin_t1" },
+    { "type": "mob_spawn", "pos": [5, 1, 5], "tag": "skeleton" },
+    { "type": "custom", "pos": [2, 6, 1], "tag": "lookout" }
+  ],
+  "palette": {
+    ".": "air",
+    "c": "cobblestone",
+    "m": "mossy_cobblestone",
+    "n": { "block": "cobblestone", "shape": "ramp", "orient": "N" },
+    "p": { "block": "cobblestone", "shape": "partial", "height": 1 },
+    "h": { "block": "cobblestone", "shape": "partial", "height": 2 },
+    "q": { "block": "cobblestone", "shape": "partial", "height": 3 },
+    "t": "torch"
+  },
+  "layers": [
+    [
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc",
+      "ccccccccc"
+    ],
+    [
+      ".........",
+      ".cmcccmc.",
+      ".cc...tc.",
+      ".mc....c.",
+      ".cc....m.",
+      ".cc....c.",
+      ".cn...tc.",
+      ".ccc.ccc.",
+      "........."
+    ],
+    [
+      ".........",
+      ".ccmcccc.",
+      ".cc....c.",
+      ".cc....m.",
+      ".mc....c.",
+      ".cn....c.",
+      ".c.....c.",
+      ".ccc.cmc.",
+      "........."
+    ],
+    [
+      ".........",
+      ".cccmccc.",
+      ".cc....c.",
+      ".cc....c.",
+      ".cn....c.",
+      ".c.....m.",
+      ".m.....c.",
+      ".cmccccc.",
+      "........."
+    ],
+    [
+      ".........",
+      ".ccccmcc.",
+      ".cc....c.",
+      ".cn....c.",
+      ".c.....c.",
+      ".m.....c.",
+      ".c.....c.",
+      ".hqhh.qh.",
+      "........."
+    ],
+    [
+      ".........",
+      ".cccccmc.",
+      ".cn....c.",
+      ".c.....c.",
+      ".c.....m.",
+      ".c.....c.",
+      ".c.....c.",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".h.q.h.c.",
+      ".c.....c.",
+      ".c.....c.",
+      ".q.....c.",
+      ".h.....m.",
+      ".......c.",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".......c.",
+      ".h.....c.",
+      ".p.....c.",
+      ".......q.",
+      ".......h.",
+      ".......p.",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".......h.",
+      ".......q.",
+      ".......p.",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  ]
+}

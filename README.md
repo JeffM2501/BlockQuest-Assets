@@ -5,10 +5,12 @@ for binary files (see `.gitattributes`). Text data (JSON, Lua) stays in normal G
 
 | Folder | Contents |
 |---|---|
-| `data/` | `game.json`, `blocks/*.json`, `items/*.json` (recipes, classes, loot tables later) |
+| `data/` | `game.json`, `blocks/*.json`, `items/*.json`, `worldgen/{world,biomes}.json` (recipes, classes, loot tables later) |
 | `scripts/` | Lua 5.4 gameplay scripts (sandboxed, server-authoritative) |
-| `stamps/<id>/` | POI stamps: `<id>.stamp.json` metadata + `<id>.bqstamp` voxel body |
+| `stamps/<id>/` | POI stamps: `<id>.stamp.json` (metadata + text-layer body until the Stage 7 builder writes `<id>.bqstamp`) |
 | `textures/`, `models/`, `animations/`, `audio/` | art content (LFS) |
 | `shaders/` | game shaders (HLSL); engine fallback shaders live in `code/shaders/` |
 
-Schemas and conventions: `code/docs/SCHEMAS.md` and `code/docs/VFS_AND_ASSETS.md`.
+Schemas and conventions: `code/docs/SCHEMAS.md`, `code/docs/WORLDGEN.md`, `code/docs/STAMPS.md` and
+`code/docs/VFS_AND_ASSETS.md`. Everything in `data/` and `stamps/` feeds the client/server content
+hash: clients must run exactly the same files as the server they join.

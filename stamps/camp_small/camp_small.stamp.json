@@ -1,48 +1,91 @@
 {
   "id": "camp_small",
   "type": "camp",
-  "size": [
-    9,
-    6,
-    9
-  ],
-  "anchor": [
-    4,
-    1,
-    4
-  ],
-  "blend": {
-    "foundation_depth": 3,
-    "leveling_radius": 2,
-    "use_ramps": true
-  },
+  "size": [11, 5, 11],
+  "anchor": [5, 1, 5],
+  "blend": { "foundation_depth": 2, "leveling_radius": 4, "use_ramps": true, "foundation_block": "dirt" },
+  "placement": { "biomes": ["plains", "forest", "hills"], "weight": 3, "max_slope": 3 },
   "markers": [
-    {
-      "type": "loot_chest",
-      "pos": [
-        4,
-        1,
-        2
-      ],
-      "tag": "loot_camp_t1"
-    },
-    {
-      "type": "mob_spawn",
-      "pos": [
-        1,
-        1,
-        1
-      ],
-      "tag": "bandit"
-    },
-    {
-      "type": "crafting_station",
-      "pos": [
-        6,
-        1,
-        6
-      ],
-      "tag": "campfire"
-    }
+    { "type": "loot_chest", "pos": [5, 1, 2], "tag": "loot_camp_t1" },
+    { "type": "mob_spawn", "pos": [8, 1, 2], "tag": "bandit" },
+    { "type": "mob_spawn", "pos": [2, 1, 7], "tag": "bandit" },
+    { "type": "crafting_station", "pos": [5, 1, 5], "tag": "campfire" }
+  ],
+  "palette": {
+    ".": "air",
+    "g": "gravel",
+    "T": "thatch",
+    "e": { "block": "thatch", "shape": "ramp", "orient": "E" },
+    "w": { "block": "thatch", "shape": "ramp", "orient": "W" },
+    "b": { "block": "wood_planks", "shape": "partial", "height": 2 },
+    "F": "campfire",
+    "t": "torch"
+  },
+  "layers": [
+    [
+      "           ",
+      "           ",
+      "    ggg    ",
+      "   ggggg   ",
+      "  ggggggg  ",
+      "  ggggggg  ",
+      "  ggggggg  ",
+      "   ggggg   ",
+      "    ggg    ",
+      "           ",
+      "           "
+    ],
+    [
+      "t..........",
+      ".eTTw......",
+      ".eTTw......",
+      ".eTTw......",
+      ".eTTw......",
+      ".....F.....",
+      "......eTTw.",
+      "..bb..eTTw.",
+      "......eTTw.",
+      "......eTTw.",
+      "..........t"
+    ],
+    [
+      "...........",
+      "..ew.......",
+      "..ew.......",
+      "..ew.......",
+      "..ew.......",
+      "...........",
+      ".......ew..",
+      ".......ew..",
+      ".......ew..",
+      ".......ew..",
+      "..........."
+    ],
+    [
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+    ],
+    [
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+    ]
   ]
 }
