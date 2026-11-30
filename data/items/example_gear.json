@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "id": "iron_blade",
+      "name": "Iron Blade",
+      "slot": "none",
+      "tier": 2,
+      "stats": {
+        "damage": 8
+      }
+    },
+    {
+      "id": "oak_hilt",
+      "name": "Oak Hilt",
+      "slot": "none",
+      "tier": 1,
+      "stats": {
+        "attack_speed": 0.1
+      }
+    },
+    {
+      "id": "iron_sword",
+      "name": "Iron Sword",
+      "slot": "weapon",
+      "tier": 2,
+      "stats": {
+        "damage": 12
+      },
+      "parts": [
+        "iron_blade",
+        "oak_hilt"
+      ],
+      "script": "assets:/scripts/items/iron_sword.lua"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "blocks": [
+    {
+      "id": 0,
+      "name": "air",
+      "solid": false,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "debug_color": 0
+    },
+    {
+      "id": 1,
+      "name": "stone",
+      "debug_color": 2155905279
+    },
+    {
+      "id": 2,
+      "name": "dirt",
+      "debug_color": 2052206847
+    },
+    {
+      "id": 3,
+      "name": "grass",
+      "debug_color": 1285569791
+    },
+    {
+      "id": 4,
+      "name": "sand",
+      "debug_color": 3637022975
+    },
+    {
+      "id": 5,
+      "name": "wood_planks",
+      "debug_color": 2692235519
+    }
+  ]
+}
