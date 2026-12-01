@@ -1,8 +1,24 @@
 {
   "name": "BlockQuest",
-  "protocol_version": 2,
+  "protocol_version": 3,
   "default_port": 27015,
   "max_players": 128,
   "tick_rate": 20,
-  "world_seed": 1337
+  "world_seed": 1337,
+  "network": {
+    "aoi_radius": 128,
+    "snapshot_budget_bytes": 1100,
+    "stream_radius_max": 12,
+    "sim_radius": 2,
+    "stream_budget_bytes": 4096,
+    "audit_interval_seconds": 1.0,
+    "spawn_radius": 6
+  },
+  "load_test": {
+    "tick_avg_ms": 10,
+    "tick_p99_ms": 25,
+    "down_kbps": 32,
+    "up_kbps": 4,
+    "client_frame_p99_ms": 16.7
+  }
 }
