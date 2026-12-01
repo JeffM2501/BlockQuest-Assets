@@ -1,0 +1,35 @@
+{
+  "recipes": [
+    { "id": "oak_planks",  "name": "Oak Planks",  "inputs": [ { "item": "oak_log", "count": 1 } ],  "outputs": [ { "item": "planks", "count": 4 } ] },
+    { "id": "pine_planks", "name": "Pine Planks", "inputs": [ { "item": "pine_log", "count": 1 } ], "outputs": [ { "item": "pine_planks", "count": 4 } ] },
+    { "id": "workbench",   "name": "Workbench",   "inputs": [ { "item": "planks", "count": 6 } ],   "outputs": [ { "item": "workbench", "count": 1 } ] },
+    { "id": "campfire",    "name": "Campfire Kit","inputs": [ { "item": "planks", "count": 2 }, { "item": "coal", "count": 1 } ], "outputs": [ { "item": "campfire_kit", "count": 1 } ] },
+
+    { "id": "forge",       "name": "Forge",       "station": "workbench",
+      "inputs": [ { "item": "clay", "count": 6 }, { "item": "coal", "count": 2 } ], "outputs": [ { "item": "forge", "count": 1 } ] },
+    { "id": "leather",     "name": "Leather",     "station": "workbench", "inputs": [ { "item": "hide", "count": 2 } ], "outputs": [ { "item": "leather", "count": 1 } ] },
+    { "id": "linen",       "name": "Linen",       "station": "workbench", "inputs": [ { "item": "flax", "count": 3 } ], "outputs": [ { "item": "linen", "count": 1 } ] },
+    { "id": "lantern",     "name": "Lantern",     "station": "workbench",
+      "inputs": [ { "item": "copper_ingot", "count": 1 }, { "item": "coal", "count": 1 } ], "outputs": [ { "item": "lantern_kit", "count": 1 } ] },
+    { "id": "runeforge",   "name": "Runeforge",   "station": "workbench",
+      "inputs": [ { "item": "steel_ingot", "count": 2 }, { "item": "amethyst_shard", "count": 3 } ], "outputs": [ { "item": "runeforge", "count": 1 } ] },
+
+    { "id": "smelt_copper", "name": "Copper Ingot", "station": "forge",
+      "inputs": [ { "item": "copper_ore", "count": 2 }, { "item": "coal", "count": 1 } ], "outputs": [ { "item": "copper_ingot", "count": 1 } ] },
+    { "id": "smelt_iron",   "name": "Iron Ingot",   "station": "forge",
+      "inputs": [ { "item": "iron_ore", "count": 2 }, { "item": "coal", "count": 1 } ], "outputs": [ { "item": "iron_ingot", "count": 1 } ] },
+    { "id": "smelt_steel",  "name": "Steel Ingot",  "station": "forge",
+      "inputs": [ { "item": "iron_ingot", "count": 2 }, { "item": "coal", "count": 2 } ], "outputs": [ { "item": "steel_ingot", "count": 1 } ] },
+
+    { "id": "rune_swift",      "name": "Rune of Swiftness",  "station": "runeforge",
+      "inputs": [ { "item": "amethyst_shard", "count": 2 }, { "item": "leather", "count": 1 } ], "outputs": [ { "item": "rune_swift", "count": 1 } ] },
+    { "id": "rune_glowing",    "name": "Rune of Light",      "station": "runeforge",
+      "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "sapphire", "count": 1 } ], "outputs": [ { "item": "rune_glowing", "count": 1 } ] },
+    { "id": "rune_prospector", "name": "Prospector's Rune",  "station": "runeforge",
+      "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "ruby", "count": 1 } ], "outputs": [ { "item": "rune_prospector", "count": 1 } ] },
+    { "id": "rune_steady",     "name": "Rune of Steadiness", "station": "runeforge",
+      "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "leather", "count": 2 } ], "outputs": [ { "item": "rune_steady", "count": 1 } ] },
+    { "id": "rune_woodsman",   "name": "Woodsman's Rune",    "station": "runeforge",
+      "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "pine_log", "count": 4 } ], "outputs": [ { "item": "rune_woodsman", "count": 1 } ] }
+  ]
+}

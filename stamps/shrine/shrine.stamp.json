@@ -7,7 +7,8 @@
   "placement": { "biomes": ["plains", "desert", "snow", "forest", "hills"], "weight": 2, "max_slope": 3 },
   "markers": [
     { "type": "npc_anchor", "pos": [5, 4, 6], "tag": "shrine_keeper" },
-    { "type": "custom", "pos": [5, 4, 5], "tag": "shrine_blessing" }
+    { "type": "custom", "pos": [5, 4, 5], "tag": "shrine_blessing" },
+    { "type": "crafting_station", "pos": [2, 1, 0], "tag": "runeforge" }
   ],
   "palette": {
     ".": "air",

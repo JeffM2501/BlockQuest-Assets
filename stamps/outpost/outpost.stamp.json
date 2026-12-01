@@ -8,6 +8,8 @@
   "markers": [
     { "type": "npc_anchor", "pos": [4, 2, 4], "tag": "outpost_trader" },
     { "type": "crafting_station", "pos": [11, 1, 5], "tag": "campfire" },
+    { "type": "crafting_station", "pos": [5, 2, 2], "tag": "workbench" },
+    { "type": "crafting_station", "pos": [10, 2, 2], "tag": "forge" },
     { "type": "loot_chest", "pos": [2, 2, 6], "tag": "loot_outpost_t1" },
     { "type": "mob_spawn", "pos": [12, 2, 1], "tag": "wolf" }
   ],

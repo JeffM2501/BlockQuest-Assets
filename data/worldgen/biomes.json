@@ -34,7 +34,7 @@
       "name": "snow", "climate": [-0.85, 0.55], "map_color": "#E8EEF4",
       "base_height": 10, "roll_amp": 14, "detail_amp": 2.5, "ridge_amp": 12,
       "surface": "snow", "subsurface": "dirt", "subsurface_depth": 2,
-      "tree_density": 0.008, "tree_log": "log", "tree_leaves": "spruce_leaves"
+      "tree_density": 0.008, "tree_log": "pine_log", "tree_leaves": "spruce_leaves"
     }
   ]
 }

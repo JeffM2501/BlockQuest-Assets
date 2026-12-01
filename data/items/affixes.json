@@ -1,0 +1,13 @@
+{
+  "affixes": [
+    { "id": "swift", "name": "Swift", "percent": { "move_speed": 0.12 },
+      "slots": ["boots", "legs", "ring", "amulet"] },
+    { "id": "glowing", "name": "Glowing", "flat": { "light_radius": 6 }, "glow": "#9FD3FF" },
+    { "id": "prospector", "name": "Prospector's", "script": "assets:/scripts/affixes/prospector.lua",
+      "slots": ["weapon", "ring", "amulet"] },
+    { "id": "steady", "name": "Steady", "flat": { "jump_power": 0.15 },
+      "slots": ["boots", "legs"] },
+    { "id": "woodsman", "name": "Woodsman's", "script": "assets:/scripts/affixes/woodsman.lua",
+      "slots": ["weapon"] }
+  ]
+}

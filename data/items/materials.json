@@ -1,0 +1,14 @@
+{
+  "materials": [
+    { "id": "copper",   "name": "Copper",   "category": "metal", "tier": 1, "multiplier": 1.0,  "color": "#C87533", "item": "copper_ingot",  "bonus": { "gather_speed": 0.05 } },
+    { "id": "iron",     "name": "Iron",     "category": "metal", "tier": 2, "multiplier": 1.3,  "color": "#A9ADB3", "item": "iron_ingot",    "bonus": { "armor": 0.5 } },
+    { "id": "steel",    "name": "Steel",    "category": "metal", "tier": 3, "multiplier": 1.6,  "color": "#D7DCE2", "item": "steel_ingot" },
+    { "id": "oak",      "name": "Oak",      "category": "wood",  "tier": 1, "multiplier": 1.0,  "color": "#9C7748", "item": "planks" },
+    { "id": "pine",     "name": "Pine",     "category": "wood",  "tier": 2, "multiplier": 1.15, "color": "#C9A46B", "item": "pine_planks" },
+    { "id": "leather",  "name": "Leather",  "category": "hide",  "tier": 1, "multiplier": 1.0,  "color": "#7A4E2D", "item": "leather" },
+    { "id": "linen",    "name": "Linen",    "category": "cloth", "tier": 1, "multiplier": 0.9,  "color": "#E6DFCC", "item": "linen" },
+    { "id": "ruby",     "name": "Ruby",     "category": "gem",   "tier": 3, "multiplier": 1.5,  "color": "#D2333F", "item": "ruby",           "bonus": { "damage": 2 } },
+    { "id": "sapphire", "name": "Sapphire", "category": "gem",   "tier": 3, "multiplier": 1.5,  "color": "#2F5FD0", "item": "sapphire",       "bonus": { "light_radius": 1.5 } },
+    { "id": "amethyst", "name": "Amethyst", "category": "gem",   "tier": 2, "multiplier": 1.3,  "color": "#9B5DE5", "item": "amethyst_shard", "bonus": { "gather_speed": 0.1 } }
+  ]
+}

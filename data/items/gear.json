@@ -1,0 +1,29 @@
+{
+  "gear": [
+    { "id": "sword", "name": "Sword", "slot": "weapon", "script": "assets:/scripts/gear/sword.lua",
+      "stats": { "damage": 2, "attack_speed": 1.0 },
+      "parts": [ { "name": "blade", "accepts": ["blade"] },
+                 { "name": "hilt", "accepts": ["hilt"] },
+                 { "name": "guard", "accepts": ["guard"], "optional": true } ] },
+    { "id": "axe", "name": "Axe", "slot": "weapon", "tool": "axe",
+      "stats": { "damage": 1, "attack_speed": 0.8 },
+      "parts": [ { "name": "head", "accepts": ["axe_head"] }, { "name": "haft", "accepts": ["haft"] } ] },
+    { "id": "pickaxe", "name": "Pickaxe", "slot": "weapon", "tool": "pick",
+      "stats": { "attack_speed": 0.8 },
+      "parts": [ { "name": "head", "accepts": ["pick_head"] }, { "name": "haft", "accepts": ["haft"] } ] },
+    { "id": "shield", "name": "Shield", "slot": "offhand",
+      "parts": [ { "name": "face", "accepts": ["shield_face"] }, { "name": "rim", "accepts": ["rim"], "optional": true } ] },
+    { "id": "helm", "name": "Helm", "slot": "helm",
+      "parts": [ { "name": "shell", "accepts": ["helm_shell"] }, { "name": "lining", "accepts": ["lining"], "optional": true } ] },
+    { "id": "chestplate", "name": "Chestplate", "slot": "chest",
+      "parts": [ { "name": "plate", "accepts": ["chest_plate"] }, { "name": "lining", "accepts": ["lining"], "optional": true } ] },
+    { "id": "greaves", "name": "Greaves", "slot": "legs",
+      "parts": [ { "name": "guards", "accepts": ["leg_guards"] } ] },
+    { "id": "boots", "name": "Boots", "slot": "boots",
+      "parts": [ { "name": "soles", "accepts": ["boot_soles"] }, { "name": "lining", "accepts": ["lining"], "optional": true } ] },
+    { "id": "ring", "name": "Ring", "slot": "ring",
+      "parts": [ { "name": "band", "accepts": ["band"] }, { "name": "gem", "accepts": ["gem_setting"] } ] },
+    { "id": "amulet", "name": "Amulet", "slot": "amulet",
+      "parts": [ { "name": "chain", "accepts": ["chain"] }, { "name": "pendant", "accepts": ["pendant"] } ] }
+  ]
+}
