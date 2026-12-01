@@ -1,5 +1,17 @@
 {
   "parts": [
+    { "id": "bow_limbs", "name": "Bow Limbs", "categories": ["wood"], "cost": 3,
+      "stats": { "damage": 5 },
+      "visuals": [ { "attach": "hand_l", "offset": [0, 0.1, 0], "size": [0.05, 1.0, 0.08] } ] },
+    { "id": "bowstring", "name": "Bowstring", "categories": ["cloth", "hide"], "cost": 1,
+      "stats": { "attack_speed": 0.1 },
+      "visuals": [ { "attach": "hand_l", "offset": [0, 0.1, 0.07], "size": [0.02, 0.9, 0.02], "shade": 1.3 } ] },
+    { "id": "staff_shaft", "name": "Staff Shaft", "categories": ["wood"], "cost": 3,
+      "stats": { "spell_power": 4 },
+      "visuals": [ { "attach": "hand_r", "offset": [0, 0.3, 0], "size": [0.07, 1.5, 0.07] } ] },
+    { "id": "focus_gem", "name": "Focus Gem", "categories": ["gem"], "cost": 1,
+      "stats": { "spell_power": 3, "max_mana": 15 },
+      "visuals": [ { "attach": "hand_r", "offset": [0, 1.1, 0], "size": [0.16, 0.16, 0.16], "shade": 1.3 } ] },
     { "id": "blade", "name": "Blade", "categories": ["metal"], "cost": 3,
       "stats": { "damage": 6 },
       "visuals": [ { "attach": "hand_r", "offset": [0, 0.5, 0], "size": [0.06, 0.78, 0.13] } ] },

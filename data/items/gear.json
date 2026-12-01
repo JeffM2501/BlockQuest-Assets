@@ -1,5 +1,11 @@
 {
   "gear": [
+    { "id": "bow", "name": "Bow", "slot": "weapon", "weapon": "bow",
+      "stats": { "damage": 1, "attack_speed": 1.0 },
+      "parts": [ { "name": "limbs", "accepts": ["bow_limbs"] }, { "name": "string", "accepts": ["bowstring"] } ] },
+    { "id": "staff", "name": "Staff", "slot": "weapon", "weapon": "staff",
+      "stats": { "spell_power": 2, "attack_speed": 1.0 },
+      "parts": [ { "name": "shaft", "accepts": ["staff_shaft"] }, { "name": "focus", "accepts": ["focus_gem"], "optional": true } ] },
     { "id": "sword", "name": "Sword", "slot": "weapon", "script": "assets:/scripts/gear/sword.lua",
       "stats": { "damage": 2, "attack_speed": 1.0 },
       "parts": [ { "name": "blade", "accepts": ["blade"] },
@@ -11,7 +17,7 @@
     { "id": "pickaxe", "name": "Pickaxe", "slot": "weapon", "tool": "pick",
       "stats": { "attack_speed": 0.8 },
       "parts": [ { "name": "head", "accepts": ["pick_head"] }, { "name": "haft", "accepts": ["haft"] } ] },
-    { "id": "shield", "name": "Shield", "slot": "offhand",
+    { "id": "shield", "name": "Shield", "slot": "offhand", "weapon": "shield",
       "parts": [ { "name": "face", "accepts": ["shield_face"] }, { "name": "rim", "accepts": ["rim"], "optional": true } ] },
     { "id": "helm", "name": "Helm", "slot": "helm",
       "parts": [ { "name": "shell", "accepts": ["helm_shell"] }, { "name": "lining", "accepts": ["lining"], "optional": true } ] },

@@ -1,0 +1,23 @@
+{
+  "creatures": [
+    { "id": "training_dummy", "name": "Training Dummy", "dummy": true,
+      "health": 2000, "armor": 0, "level": 1, "reset_after": 8,
+      "size": [0.7, 1.8, 0.5], "color": "#B08A5A" },
+    { "id": "armored_dummy", "name": "Armored Dummy", "dummy": true,
+      "health": 2000, "armor": 60, "level": 5, "reset_after": 8,
+      "size": [0.8, 1.8, 0.6], "color": "#7C7F86" },
+    { "id": "warded_dummy", "name": "Warded Dummy", "dummy": true,
+      "health": 2000, "ward": 60, "level": 5, "reset_after": 8,
+      "size": [0.7, 1.8, 0.5], "color": "#6B5BB0" },
+    { "id": "sparring_dummy", "name": "Sparring Dummy", "dummy": true, "hits_back": true,
+      "health": 2000, "armor": 10, "level": 3, "reset_after": 8,
+      "damage": 12, "attack_range": 2.6, "attack_arc": 120, "windup": 0.8, "attack_interval": 3.0,
+      "size": [0.8, 1.9, 0.6], "color": "#A8553A" },
+    { "id": "brute", "name": "Brute", "level": 3,
+      "health": 160, "armor": 20, "damage": 14,
+      "attack_range": 2.2, "attack_arc": 110, "windup": 0.6, "attack_interval": 2.2,
+      "move_speed": 3.6, "aggro_radius": 12, "leash_radius": 30,
+      "xp": 60, "respawn_seconds": 20, "loot": "brute_drops",
+      "size": [1.0, 2.1, 0.8], "color": "#5E7A3A" }
+  ]
+}

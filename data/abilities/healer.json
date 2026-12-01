@@ -1,0 +1,35 @@
+{
+  "abilities": [
+    { "id": "smite", "name": "Smite", "kind": "projectile", "resource": "mana", "cost": 6, "cast_time": 1.0,
+      "range": 25, "speed": 28, "damage_type": "magic", "power": 8, "coeff": 0.8, "color": "#F0E090",
+      "description": "A bolt of holy light." },
+    { "id": "heal", "name": "Heal", "kind": "targeted", "targets": "ally", "heals": true, "resource": "mana", "cost": 12,
+      "cast_time": 1.5, "range": 25, "power": 25, "coeff": 1.2, "color": "#F0E060",
+      "description": "Heal the ally you point at, or yourself if you point at nobody." },
+    { "id": "renew", "name": "Renew", "kind": "targeted", "targets": "ally", "resource": "mana", "cost": 10, "range": 25,
+      "statuses": ["renewing"], "color": "#F0E080",
+      "description": "Heal an ally (or yourself) every 2 seconds for 12 seconds." },
+    { "id": "purify", "name": "Purify", "kind": "targeted", "targets": "ally", "resource": "mana", "cost": 10, "cooldown": 8,
+      "range": 25, "script": "assets:/scripts/abilities/purify.lua", "color": "#FFFFFF",
+      "description": "Remove every harmful effect from an ally (or yourself)." },
+
+    { "id": "holy_shield", "name": "Holy Shield", "kind": "targeted", "targets": "ally", "resource": "mana", "cost": 18,
+      "cooldown": 12, "range": 25, "statuses": ["holy_shield"], "color": "#F8F0B0",
+      "description": "Shield an ally (or yourself), absorbing damage for 10 seconds." },
+    { "id": "prayer_of_healing", "name": "Prayer of Healing", "kind": "self_aoe", "targets": "ally", "heals": true,
+      "resource": "mana", "cost": 30, "cooldown": 10, "cast_time": 2.0, "radius": 8, "power": 20, "coeff": 0.8, "color": "#F0E0A0",
+      "description": "Heal yourself and every ally within 8 metres." },
+    { "id": "entangle", "name": "Entangle", "kind": "ground_aoe", "resource": "mana", "cost": 18, "cooldown": 14,
+      "range": 25, "radius": 4, "delay": 0.5, "statuses": ["rooted"], "color": "#60A040",
+      "description": "Roots burst from the ground where you aim, holding enemies for 3 seconds." },
+    { "id": "rejuvenate", "name": "Rejuvenate", "kind": "targeted", "targets": "ally", "resource": "mana", "cost": 16,
+      "range": 25, "statuses": ["rejuvenating"], "color": "#80D060",
+      "description": "Strong healing over 15 seconds on an ally (or yourself)." },
+    { "id": "spirit_ward", "name": "Spirit Ward", "kind": "self_aoe", "targets": "ally", "resource": "mana", "cost": 25,
+      "cooldown": 20, "radius": 8, "statuses": ["spirit_ward"], "script": "assets:/scripts/abilities/spirit_ward.lua", "color": "#80B0D0",
+      "description": "Ward yourself and allies within 8 metres: healing over time and extra armor." },
+    { "id": "retribution", "name": "Retribution", "kind": "self", "resource": "mana", "cost": 15, "cooldown": 20,
+      "self_statuses": ["retribution"], "script": "assets:/scripts/abilities/retribution.lua", "color": "#D0B060",
+      "description": "For 8 seconds, 30% of the damage you take strikes back at the attacker." }
+  ]
+}

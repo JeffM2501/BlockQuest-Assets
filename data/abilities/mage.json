@@ -1,0 +1,36 @@
+{
+  "abilities": [
+    { "id": "arcane_bolt", "name": "Arcane Bolt", "kind": "projectile", "resource": "mana", "cost": 8, "cast_time": 1.0,
+      "range": 28, "speed": 30, "damage_type": "magic", "power": 10, "coeff": 1.0, "color": "#6A6AF0",
+      "description": "A seeking bolt of arcane energy." },
+    { "id": "blink", "name": "Blink", "kind": "dash", "resource": "mana", "cost": 15, "cooldown": 12, "global_cooldown": false,
+      "dash_distance": 8, "range": 8, "color": "#A0A0FF",
+      "description": "Teleport a short way in the direction you aim." },
+    { "id": "flame_burst", "name": "Flame Burst", "kind": "self_aoe", "resource": "mana", "cost": 20, "cooldown": 8,
+      "radius": 4, "damage_type": "magic", "power": 8, "coeff": 0.8, "statuses": ["burning"], "color": "#F06020",
+      "description": "Erupt in flame, burning everything close to you." },
+    { "id": "mana_shield", "name": "Mana Shield", "kind": "self", "resource": "mana", "cost": 25, "cooldown": 20,
+      "self_statuses": ["mana_shield"], "color": "#6080F0",
+      "description": "A shield that absorbs damage for 10 seconds." },
+
+    { "id": "ignite", "name": "Ignite", "kind": "targeted", "resource": "mana", "cost": 12, "range": 25,
+      "damage_type": "magic", "power": 4, "coeff": 0.3, "statuses": ["burning"], "color": "#F08030",
+      "description": "Set a target on fire. Burning stacks up to three times." },
+    { "id": "meteor", "name": "Meteor", "kind": "ground_aoe", "resource": "mana", "cost": 35, "cooldown": 15,
+      "range": 25, "radius": 4, "delay": 1.5, "damage_type": "magic", "power": 30, "coeff": 2.0, "statuses": ["burning"], "color": "#E04010",
+      "description": "Call down a meteor where you aim. It lands after 1.5 seconds." },
+    { "id": "frost_nova", "name": "Frost Nova", "kind": "self_aoe", "resource": "mana", "cost": 20, "cooldown": 15,
+      "radius": 5, "damage_type": "magic", "power": 5, "coeff": 0.4, "statuses": ["frozen"], "color": "#B0E0FF",
+      "description": "Freeze everything around you in place for 3 seconds." },
+    { "id": "ice_lance", "name": "Ice Lance", "kind": "projectile", "resource": "mana", "cost": 10, "cooldown": 2,
+      "range": 28, "speed": 40, "damage_type": "magic", "power": 12, "coeff": 1.2, "statuses": ["chilled"],
+      "script": "assets:/scripts/abilities/ice_lance.lua", "color": "#90C8F0",
+      "description": "A shard of ice that chills. Does double damage to frozen or chilled targets." },
+    { "id": "arcane_barrage", "name": "Arcane Barrage", "kind": "projectile", "resource": "mana", "cost": 30, "cooldown": 10,
+      "channel": 2.0, "tick_interval": 0.4, "range": 26, "speed": 36, "damage_type": "magic", "power": 5, "coeff": 0.5, "color": "#9A5AD0",
+      "description": "Channel for 2 seconds, firing five arcane missiles where you aim." },
+    { "id": "spell_echo", "name": "Spell Echo", "kind": "self", "resource": "mana", "cost": 15, "cooldown": 30,
+      "self_statuses": ["echo"], "color": "#B080F0",
+      "description": "30% more spell power for 8 seconds." }
+  ]
+}
