@@ -1,6 +1,6 @@
 {
   "loot_tables": [
-    { "id": "poi_chest", "rolls_min": 2, "rolls_max": 4,
+    { "id": "poi_chest", "rolls_min": 2, "rolls_max": 4, "gold": [10, 25],
       "entries": [
         { "item": "hide",            "min": 2, "max": 4, "weight": 5 },
         { "item": "coal",            "min": 2, "max": 5, "weight": 4 },

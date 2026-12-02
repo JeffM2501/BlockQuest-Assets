@@ -1,0 +1,37 @@
+{
+  "vendors": [
+    { "id": "outpost_trader", "name": "Outpost Trader", "creature": "trader_npc",
+      "sell_rate": 0.3, "markup": 1.5, "restock_seconds": 300,
+      "buys": ["material", "refined", "part", "gear", "prop", "misc"],
+      "sells": [
+        { "item": "oak_log",      "count": 8 },
+        { "item": "planks",       "count": 8 },
+        { "item": "leather",      "count": 4 },
+        { "item": "linen",        "count": 4 },
+        { "item": "coal",         "count": 8 },
+        { "item": "copper_ingot", "count": 4 },
+        { "item": "iron_ingot",   "count": 2, "stock": 20 },
+        { "item": "pick_head", "variant": "copper" },
+        { "item": "axe_head",  "variant": "copper" },
+        { "item": "haft",      "variant": "oak" },
+        { "item": "hilt",      "variant": "oak" },
+        { "item": "workbench",    "price": 40 },
+        { "item": "forge",        "price": 90, "stock": 3 },
+        { "item": "campfire_kit", "price": 15 },
+        { "item": "lantern_kit",  "price": 12 }
+      ] },
+    { "id": "shrine_keeper", "name": "Shrine Keeper", "creature": "keeper_npc",
+      "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
+      "buys": ["rune", "material"],
+      "sells": [
+        { "item": "amethyst_shard", "count": 2 },
+        { "item": "ruby",           "stock": 4 },
+        { "item": "sapphire",       "stock": 4 },
+        { "item": "rune_steady",    "stock": 2 },
+        { "item": "rune_swift",     "stock": 2 },
+        { "item": "rune_glowing",   "stock": 3 },
+        { "item": "rune_prospector", "stock": 2 },
+        { "item": "runeforge",      "price": 150, "stock": 2 }
+      ] }
+  ]
+}
