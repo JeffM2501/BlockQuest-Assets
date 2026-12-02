@@ -20,6 +20,9 @@
       "inputs": [ { "item": "iron_ore", "count": 2 }, { "item": "coal", "count": 1 } ], "outputs": [ { "item": "iron_ingot", "count": 1 } ] },
     { "id": "smelt_steel",  "name": "Steel Ingot",  "station": "forge",
       "inputs": [ { "item": "iron_ingot", "count": 2 }, { "item": "coal", "count": 2 } ], "outputs": [ { "item": "steel_ingot", "count": 1 } ] },
+    { "id": "smelt_gravesteel", "name": "Gravesteel Ingot", "station": "forge",
+      "inputs": [ { "item": "steel_ingot", "count": 1 }, { "item": "bone_dust", "count": 4 }, { "item": "coal", "count": 2 } ],
+      "outputs": [ { "item": "grave_iron_ingot", "count": 1 } ] },
 
     { "id": "rune_swift",      "name": "Rune of Swiftness",  "station": "runeforge",
       "inputs": [ { "item": "amethyst_shard", "count": 2 }, { "item": "leather", "count": 1 } ], "outputs": [ { "item": "rune_swift", "count": 1 } ] },

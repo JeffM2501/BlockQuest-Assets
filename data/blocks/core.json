@@ -127,6 +127,29 @@
     { "id": 50, "name": "aloe", "debug_color": "#7FA86A", "solid": false, "render": "cross", "replaceable": true,
       "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/aloe" } },
     { "id": 51, "name": "sagebrush", "debug_color": "#9AA582", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/sagebrush" } }
+      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/sagebrush" } },
+
+    { "id": 52, "name": "crypt_stone",  "debug_color": "#4A4A55", "tint_noise": 0.10 },
+    { "id": 53, "name": "crypt_bricks", "debug_color": "#5E5B68", "tint_noise": 0.06 },
+    { "id": 54, "name": "portal_frame", "debug_color": "#3A2F55", "tint_noise": 0.05,
+      "light": { "color": [0.6, 0.35, 1.0], "radius": 6.0, "intensity": 1.0 } },
+    { "id": 55, "name": "portal",       "debug_color": "#9A6CFF", "solid": false, "render": "post", "post_size": [0.95, 1.0],
+      "allow_partial": false, "allow_ramp": false,
+      "light": { "color": [0.6, 0.35, 1.0], "radius": 10.0, "intensity": 2.2, "flicker": 0.1 } },
+    { "id": 56, "name": "crypt_chest",  "debug_color": "#6E6A7E", "render": "post", "post_size": [0.85, 0.75],
+      "allow_partial": false, "allow_ramp": false,
+      "loot": { "table": "crypt_chest", "opened": "crypt_chest_open", "refill_seconds": 100000 } },
+    { "id": 57, "name": "crypt_chest_open", "debug_color": "#3C3946", "render": "post", "post_size": [0.85, 0.5],
+      "allow_partial": false, "allow_ramp": false },
+    { "id": 58, "name": "barrier",      "debug_color": "#7A3FC0", "allow_partial": false, "allow_ramp": false,
+      "light": { "color": [0.55, 0.25, 0.9], "radius": 5.0, "intensity": 0.8, "flicker": 0.2 } },
+    { "id": 59, "name": "iron_door",    "debug_color": "#55504A", "allow_partial": false, "allow_ramp": false },
+    { "id": 60, "name": "lever",        "debug_color": "#8A7A60", "solid": false, "render": "post", "post_size": [0.2, 0.6],
+      "allow_partial": false, "allow_ramp": false },
+    { "id": 61, "name": "lever_on",     "debug_color": "#C0A040", "solid": false, "render": "post", "post_size": [0.2, 0.6],
+      "allow_partial": false, "allow_ramp": false,
+      "light": { "color": [1.0, 0.8, 0.4], "radius": 3.0, "intensity": 0.6 } },
+    { "id": 62, "name": "bone_pile",    "debug_color": "#D8D0B8", "solid": false, "render": "cross", "replaceable": true,
+      "allow_partial": false, "allow_ramp": false }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "dungeons": [
+    { "id": "crypt", "name": "The Sunken Crypt", "level": 6, "max_players": 5,
+      "rooms": { "min": 7, "max": 9 }, "treasure_rooms": 1,
+      "pool": {
+        "entrance": ["crypt_antechamber"],
+        "corridor": ["crypt_hall", "crypt_stairs", "crypt_junction"],
+        "combat":   ["crypt_ossuary", "crypt_ledge_hall", "crypt_chapel"],
+        "treasure": ["crypt_vault"],
+        "boss":     ["crypt_boss_arena"]
+      },
+      "wall_block": "crypt_stone", "chest_block": "crypt_chest", "portal_block": "portal", "barrier_block": "barrier",
+      "boss": "bone_warden",
+      "rewards": ["warden_core_drop", "warden_spoils"],
+      "script": "assets:/scripts/dungeons/crypt.lua" }
+  ]
+}

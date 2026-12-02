@@ -8,6 +8,8 @@
     { "id": "steady", "name": "Steady", "flat": { "jump_power": 0.15 },
       "slots": ["boots", "legs"] },
     { "id": "woodsman", "name": "Woodsman's", "script": "assets:/scripts/affixes/woodsman.lua",
-      "slots": ["weapon"] }
+      "slots": ["weapon"] },
+    { "id": "lifedrinker", "name": "Lifedrinker", "script": "assets:/scripts/affixes/lifedrinker.lua",
+      "slots": ["weapon", "ring", "amulet"] }
   ]
 }

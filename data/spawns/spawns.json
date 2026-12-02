@@ -1,0 +1,17 @@
+{
+  "spawn_tables": [
+    { "id": "bandit", "count": [2, 3], "spread": 2.5,
+      "entries": [ { "creature": "bandit", "weight": 2 }, { "creature": "bandit_archer", "weight": 1 } ] },
+    { "id": "wolf", "count": 1, "entries": [ { "creature": "brute" } ] },
+    { "id": "skeleton", "count": [2, 3], "spread": 2.0, "respawn_seconds": 120,
+      "entries": [ { "creature": "skeleton", "weight": 2 }, { "creature": "skeleton_archer", "weight": 1 } ] },
+
+    { "id": "crypt_guard",   "count": [2, 3], "spread": 2.5,
+      "entries": [ { "creature": "skeleton", "weight": 3 }, { "creature": "skeleton_archer", "weight": 2 } ] },
+    { "id": "crypt_casters", "count": 2, "spread": 2.5,
+      "entries": [ { "creature": "bone_mage", "weight": 2 }, { "creature": "grave_acolyte", "weight": 1 } ] },
+    { "id": "crypt_elite",   "count": 3, "spread": 3.0,
+      "entries": [ { "creature": "skeleton", "weight": 2 }, { "creature": "bone_mage", "weight": 1 }, { "creature": "grave_acolyte", "weight": 1 } ] },
+    { "id": "crypt_boss",    "count": 1, "spread": 0.0, "entries": [ { "creature": "bone_warden" } ] }
+  ]
+}

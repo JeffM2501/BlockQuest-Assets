@@ -16,6 +16,9 @@
     { "id": "copper_ingot",   "name": "Copper Ingot",   "category": "refined", "color": "#C87533" },
     { "id": "iron_ingot",     "name": "Iron Ingot",     "category": "refined", "color": "#A9ADB3" },
     { "id": "steel_ingot",    "name": "Steel Ingot",    "category": "refined", "color": "#D7DCE2" },
+    { "id": "bone_dust",        "name": "Bone Dust",         "category": "material", "color": "#D8D0B8" },
+    { "id": "grave_iron_ingot", "name": "Gravesteel Ingot",  "category": "refined",  "color": "#6F7A8C" },
+    { "id": "warden_core",      "name": "Warden's Core",     "category": "material", "max_stack": 8, "color": "#9A6CFF" },
     { "id": "planks",         "name": "Oak Planks",     "category": "refined", "color": "#9C7748" },
     { "id": "pine_planks",    "name": "Pine Planks",    "category": "refined", "color": "#C9A46B" },
     { "id": "leather",        "name": "Leather",        "category": "refined", "color": "#7A4E2D" },
@@ -25,6 +28,7 @@
     { "id": "rune_glowing",    "name": "Rune of Light",      "category": "rune", "affix": "glowing",    "max_stack": 16, "color": "#9FD3FF" },
     { "id": "rune_prospector", "name": "Prospector's Rune",  "category": "rune", "affix": "prospector", "max_stack": 16, "color": "#E0B84C" },
     { "id": "rune_steady",     "name": "Rune of Steadiness", "category": "rune", "affix": "steady",     "max_stack": 16, "color": "#C2C2C2" },
+    { "id": "rune_lifedrinker", "name": "Lifedrinker Rune",  "category": "rune", "affix": "lifedrinker", "max_stack": 16, "color": "#B03050" },
     { "id": "rune_woodsman",   "name": "Woodsman's Rune",    "category": "rune", "affix": "woodsman",   "max_stack": 16, "color": "#5FA04A" },
 
     { "id": "workbench",    "name": "Workbench",    "category": "prop", "place_block": "workbench", "max_stack": 4, "color": "#9C7748" },

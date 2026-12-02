@@ -7,6 +7,40 @@
         { "item": "iron_ingot",     "min": 1, "max": 1, "weight": 2 },
         { "item": "amethyst_shard", "min": 1, "max": 2, "weight": 1 },
         { "item": "rune_steady",    "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "bandit_drops", "rolls_min": 1, "rolls_max": 2,
+      "entries": [
+        { "item": "leather",        "min": 1, "max": 2, "weight": 4 },
+        { "item": "copper_ingot",   "min": 1, "max": 2, "weight": 3 },
+        { "item": "iron_ingot",     "min": 1, "max": 1, "weight": 2 },
+        { "item": "coal",           "min": 1, "max": 3, "weight": 3 },
+        { "item": "linen",          "min": 1, "max": 2, "weight": 2 }
+      ] },
+    { "id": "crypt_trash", "rolls_min": 1, "rolls_max": 2,
+      "entries": [
+        { "item": "bone_dust",      "min": 1, "max": 3, "weight": 6 },
+        { "item": "iron_ingot",     "min": 1, "max": 1, "weight": 2 },
+        { "item": "coal",           "min": 1, "max": 2, "weight": 2 },
+        { "item": "amethyst_shard", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "crypt_chest", "rolls_min": 3, "rolls_max": 4,
+      "entries": [
+        { "item": "bone_dust",        "min": 2, "max": 5, "weight": 5 },
+        { "item": "grave_iron_ingot", "min": 1, "max": 2, "weight": 3 },
+        { "item": "steel_ingot",      "min": 1, "max": 2, "weight": 2 },
+        { "item": "ruby",             "min": 1, "max": 1, "weight": 1 },
+        { "item": "sapphire",         "min": 1, "max": 1, "weight": 1 },
+        { "item": "rune_swift",       "min": 1, "max": 1, "weight": 1 },
+        { "item": "rune_steady",      "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "warden_core_drop", "rolls_min": 1, "rolls_max": 1,
+      "entries": [ { "item": "warden_core", "min": 1, "max": 1, "weight": 1 } ] },
+    { "id": "warden_spoils", "rolls_min": 2, "rolls_max": 2,
+      "entries": [
+        { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 },
+        { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 2 },
+        { "item": "hilt",             "variant": "leather", "min": 1, "max": 1, "weight": 1 },
+        { "item": "ruby",             "min": 1, "max": 2, "weight": 2 }
       ] }
   ]
 }

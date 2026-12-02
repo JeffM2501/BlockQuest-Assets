@@ -37,6 +37,10 @@
     { "id": "spirit_ward", "name": "Spirit Ward", "harmful": false, "duration": 10, "tick_interval": 2, "tick_power": 5, "tick_coeff": 0.25,
       "tick_heals": true, "flat": { "armor": 10 }, "color": "#80B0D0", "description": "Healing every 2 seconds, +10 armor." },
     { "id": "retribution", "name": "Retribution", "harmful": false, "duration": 8, "reflect": 0.3, "color": "#D0B060",
-      "description": "30% of damage taken strikes back at the attacker." }
+      "description": "30% of damage taken strikes back at the attacker." },
+    { "id": "bone_ward", "name": "Bone Ward", "harmful": false, "duration": 12, "absorb": 60, "color": "#D8D0B8",
+      "description": "Absorbs damage." },
+    { "id": "bone_aegis", "name": "Bone Aegis", "harmful": false, "duration": 60, "flat": { "damage_taken": -0.85 }, "color": "#9A6CFF",
+      "description": "The Warden takes 85% less damage while its archers live." }
   ]
 }

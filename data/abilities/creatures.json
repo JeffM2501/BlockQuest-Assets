@@ -1,0 +1,27 @@
+{
+  "abilities": [
+    { "id": "bandit_arrow", "name": "Arrow", "kind": "projectile", "global_cooldown": false, "cooldown": 2.0,
+      "range": 30, "speed": 38, "gravity": 9, "power": 9, "coeff": 0.0, "color": "#A08050",
+      "description": "Bandit archers loose an arrow every couple of seconds." },
+    { "id": "bone_arrow", "name": "Bone Arrow", "kind": "projectile", "global_cooldown": false, "cooldown": 2.2,
+      "range": 32, "speed": 40, "gravity": 9, "power": 12, "statuses": ["bleeding"], "color": "#D8D0B8",
+      "description": "A jagged bone arrow that makes you bleed." },
+    { "id": "bone_bolt", "name": "Bone Bolt", "kind": "projectile", "cast_time": 1.5, "cooldown": 1.0,
+      "range": 28, "speed": 26, "damage_type": "magic", "power": 14, "coeff": 1.0, "color": "#B8A0E0",
+      "description": "A slow, heavy bolt. Stun the caster to stop it." },
+    { "id": "grave_chill", "name": "Grave Chill", "kind": "targeted", "cooldown": 8, "range": 24,
+      "damage_type": "magic", "power": 6, "coeff": 0.4, "statuses": ["chilled"], "color": "#90C8F0",
+      "description": "Chills a target, slowing it." },
+    { "id": "grave_mend", "name": "Grave Mend", "kind": "targeted", "targets": "ally", "heals": true, "cast_time": 1.8, "cooldown": 4,
+      "range": 25, "power": 30, "coeff": 1.0, "color": "#60D080",
+      "description": "Mends an undead ally. Interrupt it with a stun." },
+    { "id": "bone_ward", "name": "Bone Ward", "kind": "self", "cooldown": 20, "self_statuses": ["bone_ward"], "color": "#D8D0B8",
+      "description": "A shell of bone that absorbs damage." },
+    { "id": "cleaving_slam", "name": "Cleaving Slam", "kind": "ground_aoe", "cooldown": 9, "range": 18, "radius": 3.5, "delay": 1.5,
+      "power": 28, "statuses": ["dazed"], "color": "#C04030",
+      "description": "The Warden raises its blade and slams the ground where you stand. Move out of the red circle." },
+    { "id": "bone_storm", "name": "Bone Storm", "kind": "ground_aoe", "global_cooldown": false, "range": 40, "radius": 3.0, "delay": 1.2,
+      "power": 20, "color": "#E0D8C0",
+      "description": "Shards of bone rain down in circles around the arena." }
+  ]
+}
