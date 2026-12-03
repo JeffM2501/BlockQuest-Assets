@@ -1,0 +1,14 @@
+{
+  "name": "crafting",
+  "layer": 2,
+  "root": { "id": "crafting", "type": "window", "style": "window", "anchor": "left", "offset": [24, -40], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "anvil", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Crafting" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "craft.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (C)" } ] },
+      { "id": "craft.stations", "type": "label", "style": "small", "text": "Nearby stations: none" },
+      { "id": "craft.tabs", "type": "panel", "stack": "row", "spacing": 4 },
+      { "id": "craft.body", "type": "panel", "style": "panel", "size": [660, 430], "stack": "row", "spacing": 10 } ] } ] }
+}

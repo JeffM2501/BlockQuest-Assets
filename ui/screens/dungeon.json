@@ -1,0 +1,24 @@
+{
+  "name": "dungeon",
+  "layer": 1,
+  "root": { "type": "panel", "children": [
+    { "id": "dg.portal", "type": "panel", "style": "portal", "anchor": "top", "offset": [0, 230], "visible": false, "pass_through": true,
+      "children": [ { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "type": "icon", "icon": "portal", "color": "#B79CFF" },
+        { "id": "dg.portal.text", "type": "label", "color": "#F0E6FF", "text": "" } ] } ] },
+    { "id": "dg.banner", "type": "label", "font": "banner", "anchor": "top", "offset": [0, 170], "color": "#E6DCFF", "visible": false, "pass_through": true },
+    { "id": "dg.tag", "type": "panel", "style": "hud", "anchor": "top_right", "offset": [-12, 262], "visible": false,
+      "children": [ { "type": "panel", "stack": "column", "spacing": 4, "align": "center", "children": [
+        { "id": "dg.name", "type": "label", "font": "title", "color": "#CDB8FF", "text": "" },
+        { "id": "dg.cleared", "type": "label", "style": "small", "text": "Cleared", "visible": false },
+        { "id": "dg.leave", "type": "button", "style": "button", "text": "Leave dungeon" } ] } ] },
+    { "id": "dg.boss", "type": "panel", "style": "hud", "anchor": "top", "offset": [0, 60], "visible": false,
+      "children": [ { "type": "panel", "stack": "column", "spacing": 3, "children": [
+        { "type": "panel", "stack": "row", "spacing": 10, "align": "center", "children": [
+          { "type": "icon", "icon": "skull", "color": "#E05A4A" },
+          { "id": "dg.boss.name", "type": "label", "font": "title", "color": "#FFD8C8", "text": "" },
+          { "id": "dg.boss.phase", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+          { "id": "dg.boss.sealed", "type": "label", "style": "small", "color": "#BE78FF", "text": "The way out is sealed", "visible": false } ] },
+        { "id": "dg.boss.health", "type": "bar", "style": "bar", "size": [560, 22], "color": "#A0221E" } ] } ] }
+  ] }
+}

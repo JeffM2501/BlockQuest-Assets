@@ -1,13 +1,13 @@
 {
   "abilities": [
-    { "id": "strike", "name": "Strike", "kind": "melee_arc", "weapon": "melee", "global_cooldown": false,
+    { "id": "strike", "icon": "crossed-swords", "name": "Strike", "kind": "melee_arc", "weapon": "melee", "global_cooldown": false,
       "range": 2.6, "arc": 100, "power": 6, "coeff": 1.0, "cooldown": 1.0, "color": "#B0B0B8",
       "description": "Swing your weapon (or fists) at whatever is in front of you. Faster with attack speed." },
-    { "id": "shoot", "name": "Shoot", "kind": "projectile", "weapon": "bow", "global_cooldown": false,
+    { "id": "shoot", "icon": "supersonic-arrow", "name": "Shoot", "kind": "projectile", "weapon": "bow", "global_cooldown": false,
       "resource": "stamina", "cost": 6, "range": 32, "speed": 45, "gravity": 9,
       "power": 8, "coeff": 1.0, "cooldown": 1.2, "color": "#A08050",
       "description": "Loose an arrow where you aim. Arrows drop a little over distance." },
-    { "id": "bolt", "name": "Bolt", "kind": "projectile", "weapon": "staff", "global_cooldown": false,
+    { "id": "bolt", "icon": "lightning-bolt", "name": "Bolt", "kind": "projectile", "weapon": "staff", "global_cooldown": false,
       "resource": "mana", "cost": 4, "range": 26, "speed": 32, "damage_type": "magic",
       "power": 6, "coeff": 0.8, "cooldown": 1.2, "color": "#8070E0",
       "description": "A bolt of force from your staff." }

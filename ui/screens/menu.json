@@ -1,0 +1,6 @@
+{
+  "name": "menu",
+  "layer": 9,
+  "root": { "id": "menu.backdrop", "type": "panel", "style": "backdrop", "children": [
+    { "id": "menu.box", "type": "panel", "style": "tooltip", "stack": "column", "spacing": 2 } ] }
+}

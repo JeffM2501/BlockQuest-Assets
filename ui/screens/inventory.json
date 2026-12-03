@@ -1,0 +1,27 @@
+{
+  "name": "inventory",
+  "layer": 2,
+  "root": { "id": "inventory", "type": "window", "style": "window", "anchor": "right", "offset": [-24, -40], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "bag", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Inventory" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "inv.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (I)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 18, "children": [
+        { "type": "panel", "stack": "column", "spacing": 6, "children": [
+          { "type": "label", "style": "heading", "text": "Equipment" },
+          { "id": "inv.doll", "type": "panel", "stack": "column", "spacing": 4 },
+          { "type": "label", "style": "heading", "text": "Stats" },
+          { "id": "inv.stats", "type": "panel", "stack": "column", "spacing": 0 } ] },
+        { "type": "panel", "stack": "column", "spacing": 6, "children": [
+          { "type": "label", "style": "heading", "text": "Bag" },
+          { "id": "inv.bag", "type": "panel", "stack": "column", "spacing": 4 },
+          { "type": "panel", "stack": "row", "spacing": 10, "align": "center", "fill": "w", "children": [
+            { "id": "inv.discard", "type": "slot", "style": "slot", "size": [44, 44], "text": "Bin",
+              "tooltip": "Drop an item here to throw it away" },
+            { "type": "label", "style": "small", "text": "Drag to move (shift: half a stack). Right click: menu." },
+            { "type": "spacer", "fill": "w" },
+            { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+            { "id": "inv.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "0" } ] } ] } ] } ] } ] }
+}

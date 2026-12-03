@@ -1,0 +1,18 @@
+{
+  "name": "vendor",
+  "layer": 3,
+  "root": { "id": "vendor", "type": "window", "style": "window", "anchor": "top", "offset": [0, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+        { "id": "vendor.name", "type": "label", "style": "title", "text": "Merchant" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "vendor.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "vendor.close", "type": "button", "style": "close", "icon": "close" } ] },
+      { "type": "panel", "stack": "row", "spacing": 4, "children": [
+        { "id": "vtab.buy", "type": "button", "style": "tab", "text": "Buy" },
+        { "id": "vtab.sell", "type": "button", "style": "tab", "text": "Sell" },
+        { "id": "vtab.buyback", "type": "button", "style": "tab", "text": "Buy back" } ] },
+      { "id": "vendor.hint", "type": "label", "style": "small", "text": "" },
+      { "id": "vendor.list", "type": "list", "stack": "column", "spacing": 3, "size": [500, 380] } ] } ] }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "character",
+  "layer": 2,
+  "root": { "id": "character", "type": "window", "style": "window", "anchor": "top", "offset": [0, 90], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "character", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Character" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "char.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (P)" } ] },
+      { "id": "char.body", "type": "panel", "stack": "column", "spacing": 6, "min": [520, 0] } ] } ] }
+}

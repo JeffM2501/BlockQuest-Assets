@@ -1,0 +1,12 @@
+{
+  "name": "party",
+  "layer": 1,
+  "root": { "id": "party", "type": "window", "style": "hud", "anchor": "left", "offset": [10, -80], "children": [
+    { "type": "panel", "stack": "column", "spacing": 4, "children": [
+      { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "party", "color": "#D4AF37" },
+        { "type": "label", "style": "heading", "text": "Party" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "party.leave", "type": "button", "style": "close", "text": "Leave", "font": "small" } ] },
+      { "id": "party.members", "type": "panel", "stack": "column", "spacing": 5 } ] } ] }
+}

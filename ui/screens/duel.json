@@ -1,0 +1,16 @@
+{
+  "name": "duel",
+  "layer": 4,
+  "root": { "type": "panel", "children": [
+    { "id": "duel.banner", "type": "panel", "style": "toast", "anchor": "top", "offset": [0, 120], "visible": false, "pass_through": true,
+      "children": [ { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "type": "icon", "icon": "swords", "color": "#FFAA78" },
+        { "id": "duel.text", "type": "label", "font": "bold", "color": "#FFAA78", "text": "" } ] } ] },
+    { "id": "duel.ask", "type": "window", "style": "parchment", "anchor": "top", "offset": [0, 260], "draggable": false, "visible": false, "children": [
+      { "type": "panel", "stack": "column", "spacing": 10, "align": "center", "children": [
+        { "id": "duel.ask.text", "type": "label", "font": "bold", "color": "#3A2A18", "text": "" },
+        { "type": "panel", "stack": "row", "spacing": 10, "children": [
+          { "id": "duel.fight", "type": "button", "style": "button", "text": "Fight", "size": [110, 0] },
+          { "id": "duel.decline", "type": "button", "style": "button", "text": "Decline", "size": [110, 0] } ] } ] } ] }
+  ] }
+}

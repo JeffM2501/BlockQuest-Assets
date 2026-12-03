@@ -1,0 +1,10 @@
+{
+  "name": "party_invite",
+  "layer": 6,
+  "root": { "id": "party_invite", "type": "window", "style": "parchment", "anchor": "top", "offset": [0, 220], "draggable": false, "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "align": "center", "children": [
+      { "id": "invite.text", "type": "label", "font": "bold", "color": "#3A2A18", "text": "" },
+      { "type": "panel", "stack": "row", "spacing": 10, "children": [
+        { "id": "invite.accept", "type": "button", "style": "button", "text": "Accept", "size": [110, 0] },
+        { "id": "invite.decline", "type": "button", "style": "button", "text": "Decline", "size": [110, 0] } ] } ] } ] }
+}

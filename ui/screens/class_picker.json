@@ -1,0 +1,13 @@
+{
+  "name": "class_picker",
+  "layer": 4,
+  "root": { "id": "class_picker", "type": "window", "style": "parchment", "anchor": "center", "offset": [0, -40], "draggable": false, "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "label", "font": "title", "color": "#5A3A10", "text": "Choose your class" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "picker.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Decide later (P opens the Character window)" } ] },
+      { "id": "picker.intro", "type": "label", "wrap": true, "size": [600, 0], "color": "#3A2A18", "text": "" },
+      { "id": "picker.list", "type": "panel", "stack": "column", "spacing": 10 },
+      { "type": "label", "style": "small", "color": "#6A5030", "text": "Close to decide later: weapon attacks work without a class." } ] } ] }
+}

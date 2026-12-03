@@ -1,0 +1,13 @@
+{
+  "name": "actions",
+  "layer": 2,
+  "root": { "id": "actions", "type": "window", "style": "window", "anchor": "top", "offset": [0, 80], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "actions", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Abilities & actions" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "actions.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (K)" } ] },
+      { "type": "label", "style": "small", "text": "Drag onto the action bar, or click to add to the first empty button." },
+      { "id": "actions.list", "type": "list", "stack": "column", "spacing": 4, "size": [520, 420] } ] } ] }
+}

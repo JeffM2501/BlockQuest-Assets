@@ -1,0 +1,41 @@
+{
+  "name": "hud",
+  "layer": 0,
+  "root": { "type": "panel", "children": [
+    { "id": "target", "type": "panel", "style": "hud", "anchor": "top", "offset": [0, 12], "visible": false,
+      "children": [ { "type": "panel", "stack": "column", "spacing": 3, "children": [
+        { "id": "target.name", "type": "label", "font": "bold", "text": "Target" },
+        { "id": "target.health", "type": "bar", "style": "bar", "size": [280, 16], "color": "#B8312F" },
+        { "id": "target.cast", "type": "bar", "style": "bar", "size": [280, 12], "color": "#D4AF37", "visible": false },
+        { "id": "target.statuses", "type": "panel", "stack": "row", "spacing": 3 },
+        { "id": "target.dps", "type": "label", "style": "small", "visible": false }
+      ] } ] },
+
+    { "id": "toasts", "type": "panel", "anchor": "top", "offset": [0, 120], "stack": "column", "spacing": 4, "align": "center", "pass_through": true },
+
+    { "id": "player", "type": "panel", "style": "hud", "anchor": "bottom", "offset": [0, -70],
+      "children": [ { "type": "panel", "stack": "column", "spacing": 3, "children": [
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "id": "player.level", "type": "label", "font": "bold", "text": "Lv 1" },
+          { "id": "player.xp", "type": "bar", "style": "bar", "size": [240, 9], "color": "#7B4FB8", "tooltip": "Experience" } ] },
+        { "id": "player.health", "type": "bar", "style": "bar", "size": [340, 18], "color": "#B8312F" },
+        { "type": "panel", "stack": "row", "spacing": 4, "children": [
+          { "id": "player.stamina", "type": "bar", "style": "bar", "size": [168, 11], "color": "#C9A227", "tooltip": "Stamina" },
+          { "id": "player.mana", "type": "bar", "style": "bar", "size": [168, 11], "color": "#2E6FC0", "tooltip": "Mana" } ] }
+      ] } ] },
+    { "id": "statuses", "type": "panel", "anchor": "bottom", "offset": [-200, -88], "pivot": [1, 1], "stack": "row", "spacing": 4 },
+
+    { "id": "cast", "type": "bar", "style": "bar", "anchor": "bottom", "offset": [0, -168], "size": [280, 18], "color": "#D4AF37", "visible": false },
+    { "id": "gather", "type": "bar", "style": "bar", "anchor": "bottom", "offset": [0, -192], "size": [220, 14], "color": "#6CC36C", "visible": false },
+
+    { "id": "actionbar", "type": "panel", "style": "hud", "anchor": "bottom", "offset": [0, -8], "stack": "row", "spacing": 4 },
+
+    { "id": "gold", "type": "panel", "style": "hud", "anchor": "bottom_right", "offset": [-10, -8], "stack": "row", "spacing": 6, "align": "center",
+      "children": [ { "type": "icon", "icon": "coins", "color": "#D4AF37" }, { "id": "gold.text", "type": "label", "font": "bold", "color": "#F2D27A", "text": "0" } ] },
+    { "id": "menu", "type": "panel", "anchor": "bottom_right", "offset": [-10, -52], "stack": "row", "spacing": 4, "children": [
+      { "id": "menu.inventory", "type": "button", "style": "close", "icon": "bag", "tooltip": "Inventory (I)" },
+      { "id": "menu.crafting", "type": "button", "style": "close", "icon": "anvil", "tooltip": "Crafting (C)" },
+      { "id": "menu.character", "type": "button", "style": "close", "icon": "character", "tooltip": "Character (P)" },
+      { "id": "menu.actions", "type": "button", "style": "close", "icon": "actions", "tooltip": "Actions (K)" } ] }
+  ] }
+}

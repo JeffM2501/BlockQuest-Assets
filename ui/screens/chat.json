@@ -1,0 +1,10 @@
+{
+  "name": "chat",
+  "layer": 1,
+  "root": { "id": "chat", "type": "window", "style": "chat", "anchor": "bottom_left", "offset": [10, -72], "children": [
+    { "type": "panel", "stack": "column", "spacing": 4, "children": [
+      { "id": "chat.lines", "type": "list", "stack": "column", "spacing": 1, "size": [420, 170] },
+      { "type": "panel", "stack": "row", "spacing": 4, "align": "center", "children": [
+        { "id": "chat.channel", "type": "button", "style": "tab", "text": "Say", "size": [70, 0], "tooltip": "Where plain text goes (click to change)" },
+        { "id": "chat.input", "type": "input", "style": "input", "size": [346, 0], "text": "Enter to chat, / for commands (/help)", "max_length": 200 } ] } ] } ] }
+}

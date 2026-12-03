@@ -1,0 +1,39 @@
+{
+  "name": "trade",
+  "layer": 3,
+  "root": { "id": "trade", "type": "window", "style": "window", "anchor": "center", "offset": [0, -60], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "trade", "color": "#D4AF37" },
+        { "id": "trade.title", "type": "label", "style": "title", "text": "Trade" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "trade.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Cancel the trade" } ] },
+      { "id": "trade.prompt", "type": "panel", "stack": "column", "spacing": 8, "visible": false, "children": [
+        { "id": "trade.prompt.text", "type": "label", "text": "" },
+        { "type": "panel", "stack": "row", "spacing": 8, "children": [
+          { "id": "trade.respond.yes", "type": "button", "style": "button", "text": "Accept" },
+          { "id": "trade.respond.no", "type": "button", "style": "button", "text": "Decline" } ] } ] },
+      { "id": "trade.open", "type": "panel", "stack": "column", "spacing": 8, "children": [
+        { "type": "panel", "stack": "row", "spacing": 16, "children": [
+          { "type": "panel", "style": "panel", "size": [300, 250], "stack": "column", "spacing": 6, "children": [
+            { "type": "label", "style": "heading", "text": "Your offer" },
+            { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "children": [
+              { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+              { "id": "trade.gold", "type": "input", "style": "input", "size": [120, 0], "text": "0", "max_length": 10,
+                "tooltip": "Type the gold to give, then press Enter" },
+              { "id": "trade.have", "type": "label", "style": "small", "text": "" } ] },
+            { "id": "trade.mine", "type": "list", "stack": "column", "spacing": 3, "fill": "both" },
+            { "id": "trade.mine.state", "type": "label", "style": "small", "text": "" } ] },
+          { "type": "panel", "style": "panel", "size": [300, 250], "stack": "column", "spacing": 6, "children": [
+            { "id": "trade.theirs.title", "type": "label", "style": "heading", "text": "Their offer" },
+            { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "children": [
+              { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+              { "id": "trade.theirs.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "0" } ] },
+            { "id": "trade.theirs", "type": "list", "stack": "column", "spacing": 3, "fill": "both" },
+            { "id": "trade.theirs.state", "type": "label", "style": "small", "text": "" } ] } ] },
+        { "type": "label", "style": "small", "text": "Click a bag item to offer it (right click: offer part of a stack)." },
+        { "id": "trade.bag", "type": "panel", "stack": "column", "spacing": 3 },
+        { "type": "panel", "stack": "row", "spacing": 8, "children": [
+          { "id": "trade.accept", "type": "button", "style": "button", "text": "Accept trade", "size": [160, 0] },
+          { "id": "trade.cancel", "type": "button", "style": "button", "text": "Cancel" } ] } ] } ] } ] }
+}

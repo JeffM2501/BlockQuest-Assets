@@ -1,0 +1,12 @@
+{
+  "name": "player",
+  "layer": 1,
+  "root": { "id": "player_panel", "type": "window", "style": "hud", "anchor": "top", "offset": [330, 12], "children": [
+    { "type": "panel", "stack": "column", "spacing": 6, "children": [
+      { "id": "pp.name", "type": "label", "font": "bold", "color": "#DCF0FF", "text": "" },
+      { "type": "panel", "stack": "row", "spacing": 4, "children": [
+        { "id": "pp.invite", "type": "button", "style": "tab", "icon": "party", "text": "Invite" },
+        { "id": "pp.trade", "type": "button", "style": "tab", "icon": "trade", "text": "Trade" },
+        { "id": "pp.duel", "type": "button", "style": "tab", "icon": "swords", "text": "Duel" },
+        { "id": "pp.whisper", "type": "button", "style": "tab", "icon": "chat", "text": "Whisper" } ] } ] } ] }
+}

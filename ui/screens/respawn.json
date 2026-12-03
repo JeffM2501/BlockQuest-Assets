@@ -1,0 +1,9 @@
+{
+  "name": "respawn",
+  "layer": 5,
+  "root": { "type": "panel", "style": "death", "children": [
+    { "type": "panel", "anchor": "center", "offset": [0, -60], "stack": "column", "spacing": 14, "align": "center", "children": [
+      { "type": "label", "font": "banner", "color": "#FFD8D0", "text": "You died" },
+      { "type": "label", "text": "You'll respawn at the spawn point in a few seconds." },
+      { "id": "respawn.now", "type": "button", "style": "button", "text": "Respawn now", "size": [200, 36] } ] } ] }
+}
