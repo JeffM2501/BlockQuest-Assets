@@ -17,7 +17,7 @@
       "description": "Mends an undead ally. Interrupt it with a stun." },
     { "id": "bone_ward", "name": "Bone Ward", "kind": "self", "cooldown": 20, "self_statuses": ["bone_ward"], "color": "#D8D0B8",
       "description": "A shell of bone that absorbs damage." },
-    { "id": "cleaving_slam", "name": "Cleaving Slam", "kind": "ground_aoe", "cooldown": 9, "range": 18, "radius": 3.5, "delay": 1.5,
+    { "id": "cleaving_slam", "name": "Cleaving Slam", "anim": "slam", "kind": "ground_aoe", "cooldown": 9, "range": 18, "radius": 3.5, "delay": 1.5,
       "power": 28, "statuses": ["dazed"], "color": "#C04030",
       "description": "The Warden raises its blade and slams the ground where you stand. Move out of the red circle." },
     { "id": "bone_storm", "name": "Bone Storm", "kind": "ground_aoe", "global_cooldown": false, "range": 40, "radius": 3.0, "delay": 1.2,
