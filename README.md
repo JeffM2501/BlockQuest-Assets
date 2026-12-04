@@ -7,7 +7,7 @@ for binary files (see `.gitattributes`). Text data (JSON, Lua) stays in normal G
 |---|---|
 | `data/` | `game.json`, `blocks/*.json`, `items/*.json`, `worldgen/{world,biomes}.json` (recipes, classes, loot tables later) |
 | `scripts/` | Lua 5.4 gameplay scripts (sandboxed, server-authoritative) |
-| `stamps/<id>/` | POI stamps: `<id>.stamp.json` (metadata + text-layer body until the Stage 7 builder writes `<id>.bqstamp`) |
+| `stamps/<id>/` | POI stamps: `<id>.stamp.json` (metadata + text-layer body; the Stamp Builder writes a `<id>.bqstamp` body for stamps over 32,768 cells) |
 | `textures/`, `models/`, `animations/`, `audio/` | art content (LFS) |
 | `shaders/` | game shaders (HLSL); engine fallback shaders live in `code/shaders/` |
 
