@@ -9,7 +9,7 @@
     { "id": "sword", "icon": "sword", "name": "Sword", "slot": "weapon", "script": "assets:/scripts/gear/sword.lua",
       "stats": { "damage": 2, "attack_speed": 1.0 },
       "parts": [ { "name": "blade", "accepts": ["blade"] },
-                 { "name": "hilt", "accepts": ["hilt"] },
+                 { "name": "hilt", "accepts": ["hilt", "hide_wrap"] },
                  { "name": "guard", "accepts": ["guard"], "optional": true } ] },
     { "id": "wardens_edge", "icon": "relic-blade", "name": "Warden's Edge", "slot": "weapon",
       "stats": { "damage": 4, "attack_speed": 1.0 },

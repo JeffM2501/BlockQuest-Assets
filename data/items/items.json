@@ -35,6 +35,8 @@
     { "id": "forge", "icon": "forging",        "name": "Forge",        "category": "prop", "place_block": "forge",     "max_stack": 4, "color": "#5E5B57" },
     { "id": "runeforge", "icon": "circle-of-circles",    "name": "Runeforge",    "category": "prop", "place_block": "runeforge", "max_stack": 4, "color": "#6E4BA8" },
     { "id": "campfire_kit", "icon": "campfire", "name": "Campfire Kit", "category": "prop", "place_block": "campfire",  "max_stack": 8, "color": "#E0662A" },
-    { "id": "lantern_kit", "icon": "lantern-flame",  "name": "Lantern",      "category": "prop", "place_block": "lantern",   "max_stack": 8, "color": "#FFE7A0" }
+    { "id": "lantern_kit", "icon": "lantern-flame",  "name": "Lantern",      "category": "prop", "place_block": "lantern",   "max_stack": 8, "color": "#FFE7A0" },
+    { "id": "wolf_pelt", "icon": "pawprint", "name": "Wolf Pelt", "category": "material", "color": "#7B7F86" },
+    { "id": "wolf_leather", "icon": "hood", "name": "Wolf Leather", "category": "refined", "color": "#5E5A55" }
   ]
 }

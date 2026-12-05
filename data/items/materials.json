@@ -11,6 +11,8 @@
     { "id": "linen",    "name": "Linen",    "category": "cloth", "tier": 1, "multiplier": 0.9,  "color": "#E6DFCC", "item": "linen" },
     { "id": "ruby",     "name": "Ruby",     "category": "gem",   "tier": 3, "multiplier": 1.5,  "color": "#D2333F", "item": "ruby",           "bonus": { "damage": 2 } },
     { "id": "sapphire", "name": "Sapphire", "category": "gem",   "tier": 3, "multiplier": 1.5,  "color": "#2F5FD0", "item": "sapphire",       "bonus": { "light_radius": 1.5 } },
-    { "id": "amethyst", "name": "Amethyst", "category": "gem",   "tier": 2, "multiplier": 1.3,  "color": "#9B5DE5", "item": "amethyst_shard", "bonus": { "gather_speed": 0.1 } }
+    { "id": "amethyst", "name": "Amethyst", "category": "gem",   "tier": 2, "multiplier": 1.3,  "color": "#9B5DE5", "item": "amethyst_shard", "bonus": { "gather_speed": 0.1 } },
+    { "id": "wolf_leather", "name": "Wolf Leather", "category": "hide", "tier": 2, "multiplier": 1.2,
+      "color": "#5E5A55", "item": "wolf_leather", "bonus": { "attack_speed": 0.05 } }
   ]
 }

@@ -2,7 +2,7 @@
   "spawn_tables": [
     { "id": "bandit", "count": [2, 3], "spread": 2.5,
       "entries": [ { "creature": "bandit", "weight": 2 }, { "creature": "bandit_archer", "weight": 1 } ] },
-    { "id": "wolf", "count": 1, "entries": [ { "creature": "brute" } ] },
+    { "id": "wolf", "count": [2, 3], "spread": 3.0, "entries": [ { "creature": "wolf" } ] },
     { "id": "skeleton", "count": [2, 3], "spread": 2.0, "respawn_seconds": 120,
       "entries": [ { "creature": "skeleton", "weight": 2 }, { "creature": "skeleton_archer", "weight": 1 } ] },
 

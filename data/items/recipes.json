@@ -33,6 +33,8 @@
     { "id": "rune_steady",     "name": "Rune of Steadiness", "station": "runeforge",
       "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "leather", "count": 2 } ], "outputs": [ { "item": "rune_steady", "count": 1 } ] },
     { "id": "rune_woodsman",   "name": "Woodsman's Rune",    "station": "runeforge",
-      "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "pine_log", "count": 4 } ], "outputs": [ { "item": "rune_woodsman", "count": 1 } ] }
+      "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "pine_log", "count": 4 } ], "outputs": [ { "item": "rune_woodsman", "count": 1 } ] },
+    { "id": "wolf_leather", "name": "Wolf Leather", "station": "workbench",
+      "inputs": [ { "item": "wolf_pelt", "count": 2 } ], "outputs": [ { "item": "wolf_leather", "count": 1 } ] }
   ]
 }

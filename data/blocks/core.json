@@ -150,6 +150,8 @@
       "allow_partial": false, "allow_ramp": false,
       "light": { "color": [1.0, 0.8, 0.4], "radius": 3.0, "intensity": 0.6 } },
     { "id": 62, "name": "bone_pile",    "debug_color": "#D8D0B8", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false }
+      "allow_partial": false, "allow_ramp": false },
+    { "id": 63, "name": "slate", "debug_color": "#4E555E", "tint_noise": 0.05,
+      "textures": { "top": "slate_top", "sides": "slate", "bottom": "slate" } }
   ]
 }
