@@ -16,5 +16,23 @@
     "threshold": 0.075,
     "min_depth": 5,
     "floor_y": -56
+  },
+  "water": {
+    "enabled": true,
+    "block": "water",
+    "lake_bed": "sand",
+    "stream_bed": "gravel",
+    "lake_region": 128,
+    "lake_chance": 0.5,
+    "lake_radius": [8, 26],
+    "lake_depth": [2, 5],
+    "lake_max_relief": 6,
+    "rim_width": 3,
+    "stream_region": 128,
+    "stream_chance": 0.6,
+    "spring_min_height": 6,
+    "stream_max_length": 320,
+    "stream_width": 1.2,
+    "bank_width": 2.5
   }
 }

@@ -152,6 +152,8 @@
     { "id": 62, "name": "bone_pile",    "debug_color": "#D8D0B8", "solid": false, "render": "cross", "replaceable": true,
       "allow_partial": false, "allow_ramp": false },
     { "id": 63, "name": "slate", "debug_color": "#4E555E", "tint_noise": 0.05,
-      "textures": { "top": "slate_top", "sides": "slate", "bottom": "slate" } }
+      "textures": { "top": "slate_top", "sides": "slate", "bottom": "slate" } },
+    { "id": 64, "name": "water", "debug_color": "#2F6FB0", "tint_noise": 0, "render": "liquid",
+      "textures": { "all": "water" } }
   ]
 }

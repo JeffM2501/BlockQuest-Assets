@@ -6,6 +6,7 @@
   "tick_rate": 20,
   "world_seed": 1337,
   "player_model": "humanoid",
+  "breath_seconds": 10,
   "network": {
     "aoi_radius": 128,
     "snapshot_budget_bytes": 1100,

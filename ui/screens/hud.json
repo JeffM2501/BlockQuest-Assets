@@ -21,7 +21,8 @@
         { "id": "player.health", "type": "bar", "style": "bar", "size": [340, 18], "color": "#B8312F" },
         { "type": "panel", "stack": "row", "spacing": 4, "children": [
           { "id": "player.stamina", "type": "bar", "style": "bar", "size": [168, 11], "color": "#C9A227", "tooltip": "Stamina" },
-          { "id": "player.mana", "type": "bar", "style": "bar", "size": [168, 11], "color": "#2E6FC0", "tooltip": "Mana" } ] }
+          { "id": "player.mana", "type": "bar", "style": "bar", "size": [168, 11], "color": "#2E6FC0", "tooltip": "Mana" } ] },
+        { "id": "player.breath", "type": "bar", "style": "bar", "size": [340, 8], "color": "#7FD3F0", "tooltip": "Breath", "visible": false }
       ] } ] },
     { "id": "statuses", "type": "panel", "anchor": "bottom", "offset": [-200, -88], "pivot": [1, 1], "stack": "row", "spacing": 4 },
 
