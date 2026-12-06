@@ -2,6 +2,7 @@
   "sea_level": 28,
   "climate_scale": 700,
   "biome_blend": 0.35,
+  "biome_buffer": 0.3,
   "roll_scale": 220,
   "detail_scale": 40,
   "ridge_scale": 260,
