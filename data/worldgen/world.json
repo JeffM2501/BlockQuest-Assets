@@ -16,7 +16,13 @@
     "scale": 36,
     "threshold": 0.075,
     "min_depth": 5,
-    "floor_y": -56
+    "floor_y": -56,
+    "region": 128,
+    "edge_taper": 8,
+    "min_volume": 120,
+    "entrance_max_depth": 24,
+    "max_entrances": 4,
+    "spawn_clearance": 48
   },
   "water": {
     "enabled": true,
