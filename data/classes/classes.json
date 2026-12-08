@@ -11,7 +11,8 @@
       "stats": { "max_health": 40, "damage": 4, "armor": 5, "max_stamina": 20, "block_power": 0.1 },
       "per_level": { "max_health": 12, "damage": 1, "armor": 1.5 },
       "abilities": [ { "level": 1, "ability": "cleave" }, { "level": 2, "ability": "shield_bash" },
-                     { "level": 4, "ability": "charge" }, { "level": 6, "ability": "war_cry" } ] },
+                     { "level": 4, "ability": "charge" }, { "level": 6, "ability": "war_cry" },
+                     { "level": 8, "ability": "endurance" } ] },
     { "id": "mage", "name": "Mage", "tier": 1, "resource": "mana", "color": "#4F6FD0",
       "description": "Ranged spells from a distance. Mana fuels bolts, blinks and bursts of fire.",
       "stats": { "spell_power": 8, "max_mana": 50, "mana_regen": 2, "ward": 5 },
@@ -23,7 +24,8 @@
       "stats": { "max_health": 15, "healing_power": 8, "spell_power": 4, "max_mana": 40, "mana_regen": 2, "armor": 2 },
       "per_level": { "max_health": 9, "healing_power": 2, "spell_power": 1, "max_mana": 6 },
       "abilities": [ { "level": 1, "ability": "smite" }, { "level": 1, "ability": "heal" },
-                     { "level": 2, "ability": "renew" }, { "level": 4, "ability": "purify" } ] },
+                     { "level": 2, "ability": "renew" }, { "level": 4, "ability": "purify" },
+                     { "level": 6, "ability": "second_wind" } ] },
 
     { "id": "guardian", "name": "Guardian", "tier": 2, "parent": "fighter", "unlock_level": 10, "color": "#8A8F9A",
       "description": "The wall. Taunts enemies onto itself and shrugs off their blows.",
@@ -35,7 +37,7 @@
       "abilities": [ { "level": 10, "ability": "whirlwind" }, { "level": 12, "ability": "rage" } ] },
     { "id": "duelist", "name": "Duelist", "tier": 2, "parent": "fighter", "unlock_level": 10, "color": "#D08A3A",
       "description": "Precise and quick: parries that strike back, lunges that leave wounds.",
-      "stats": { "damage": 3, "crit_chance": 0.1, "stamina_regen": 4 }, "per_level": { "damage": 0.2, "crit_chance": 0.003 },
+      "stats": { "damage": 3, "crit_chance": 0.1, "stamina_regen": 4, "sprint_cost": -0.2 }, "per_level": { "damage": 0.2, "crit_chance": 0.003 },
       "abilities": [ { "level": 10, "ability": "riposte" }, { "level": 12, "ability": "lunge" } ] },
 
     { "id": "pyromancer", "name": "Pyromancer", "tier": 2, "parent": "mage", "unlock_level": 10, "color": "#E0602A",
@@ -57,11 +59,11 @@
       "abilities": [ { "level": 10, "ability": "holy_shield" }, { "level": 12, "ability": "prayer_of_healing" } ] },
     { "id": "druid", "name": "Druid", "tier": 2, "parent": "healer", "unlock_level": 10, "color": "#5AA050",
       "description": "Healing over time and roots that hold enemies down.",
-      "stats": { "healing_power": 5, "spell_power": 4, "mana_regen": 2 }, "per_level": { "healing_power": 0.4, "spell_power": 0.2 },
-      "abilities": [ { "level": 10, "ability": "entangle" }, { "level": 12, "ability": "rejuvenate" } ] },
+      "stats": { "healing_power": 5, "spell_power": 4, "mana_regen": 2, "climb_cost": -0.15 }, "per_level": { "healing_power": 0.4, "spell_power": 0.2 },
+      "abilities": [ { "level": 10, "ability": "entangle" }, { "level": 12, "ability": "rejuvenate" }, { "level": 14, "ability": "sure_grip" } ] },
     { "id": "warden", "name": "Warden", "tier": 2, "parent": "healer", "unlock_level": 10, "color": "#6A8AA0",
       "description": "Protective wards for the group and retribution for those who strike it.",
-      "stats": { "healing_power": 4, "armor": 10, "max_health": 40 }, "per_level": { "healing_power": 0.3, "max_health": 2 },
+      "stats": { "healing_power": 4, "armor": 10, "max_health": 40, "climb_cost": -0.25 }, "per_level": { "healing_power": 0.3, "max_health": 2 },
       "abilities": [ { "level": 10, "ability": "spirit_ward" }, { "level": 12, "ability": "retribution" } ] }
   ]
 }

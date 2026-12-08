@@ -41,6 +41,13 @@
     { "id": "bone_ward", "name": "Bone Ward", "harmful": false, "duration": 12, "absorb": 60, "color": "#D8D0B8",
       "description": "Absorbs damage." },
     { "id": "bone_aegis", "name": "Bone Aegis", "harmful": false, "duration": 60, "flat": { "damage_taken": -0.85 }, "color": "#9A6CFF",
-      "description": "The Warden takes 85% less damage while its archers live." }
+      "description": "The Warden takes 85% less damage while its archers live." },
+    { "id": "second_wind", "name": "Second Wind", "harmful": false, "duration": 10, "percent": { "stamina_regen": 1.0 }, "color": "#E8E0A0",
+      "description": "Stamina comes back twice as fast." },
+    { "id": "sure_grip", "name": "Sure Grip", "harmful": false, "duration": 60, "percent": { "climb_cost": -0.5 }, "color": "#80B060",
+      "description": "Climbing costs half the stamina." },
+    { "id": "endurance", "name": "Endurance", "harmful": false, "duration": 20, "flat": { "max_stamina": 30 },
+      "percent": { "sprint_cost": -0.3 }, "color": "#D09050",
+      "description": "30 more stamina, and sprinting costs 30% less." }
   ]
 }

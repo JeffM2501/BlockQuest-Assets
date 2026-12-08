@@ -1,0 +1,6 @@
+{
+  "zones": [
+    { "id": "crypt", "music": "music/crypt.ogg", "everywhere": true, "realm": "dungeon:crypt",
+      "priority": 10, "volume": 0.9, "fadeIn": 2, "fadeOut": 2 }
+  ]
+}

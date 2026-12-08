@@ -30,6 +30,12 @@
       "description": "Ward yourself and allies within 8 metres: healing over time and extra armor." },
     { "id": "retribution", "icon": "gavel", "name": "Retribution", "kind": "self", "resource": "mana", "cost": 15, "cooldown": 20,
       "self_statuses": ["retribution"], "script": "assets:/scripts/abilities/retribution.lua", "color": "#D0B060",
-      "description": "For 8 seconds, 30% of the damage you take strikes back at the attacker." }
+      "description": "For 8 seconds, 30% of the damage you take strikes back at the attacker." },
+    { "id": "second_wind", "icon": "feathered-wing", "name": "Second Wind", "kind": "targeted", "targets": "ally", "resource": "mana", "cost": 10,
+      "cooldown": 20, "range": 25, "statuses": ["second_wind"], "color": "#E8E0A0",
+      "description": "An ally (or yourself) gets stamina back twice as fast for 10 seconds." },
+    { "id": "sure_grip", "icon": "hand", "name": "Sure Grip", "kind": "targeted", "targets": "ally", "resource": "mana", "cost": 12,
+      "cooldown": 30, "range": 25, "statuses": ["sure_grip"], "color": "#80B060",
+      "description": "For a minute an ally (or yourself) climbs for half the stamina." }
   ]
 }

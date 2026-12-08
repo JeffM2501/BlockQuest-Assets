@@ -7,6 +7,12 @@
   "world_seed": 1337,
   "player_model": "humanoid",
   "breath_seconds": 10,
+  "stamina": {
+    "sprint_per_second": 6,
+    "climb_per_second": 12,
+    "hang_per_second": 6,
+    "recover_fraction": 0.2
+  },
   "network": {
     "aoi_radius": 128,
     "snapshot_budget_bytes": 1100,

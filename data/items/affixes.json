@@ -10,6 +10,14 @@
     { "id": "woodsman", "name": "Woodsman's", "script": "assets:/scripts/affixes/woodsman.lua",
       "slots": ["weapon"] },
     { "id": "lifedrinker", "name": "Lifedrinker", "script": "assets:/scripts/affixes/lifedrinker.lua",
-      "slots": ["weapon", "ring", "amulet"] }
+      "slots": ["weapon", "ring", "amulet"] },
+    { "id": "enduring", "name": "Enduring", "flat": { "max_stamina": 25 },
+      "slots": ["chest", "legs", "amulet"] },
+    { "id": "tireless", "name": "Tireless", "percent": { "stamina_regen": 0.25 },
+      "slots": ["boots", "ring", "amulet"] },
+    { "id": "climbers", "name": "Climber's", "percent": { "climb_cost": -0.25 },
+      "slots": ["boots", "ring"] },
+    { "id": "fleet", "name": "Fleet", "percent": { "sprint_cost": -0.25 },
+      "slots": ["boots", "legs"] }
   ]
 }

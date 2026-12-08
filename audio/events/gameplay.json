@@ -1,0 +1,24 @@
+{
+  "events": {
+    "anim.footstep": {
+      "sounds": ["sfx/footstep_1.wav", "sfx/footstep_2.wav", "sfx/footstep_3.wav", "sfx/footstep_4.wav"],
+      "volume": [0.25, 0.35], "pitch": [0.9, 1.1],
+      "spatial": true, "minDistance": 2, "maxDistance": 24, "maxInstances": 12
+    },
+    "anim.hit":          { "sound": "sfx/swing.wav", "volume": 0.45, "pitch": [0.9, 1.1], "spatial": true, "minDistance": 3, "maxDistance": 30, "maxInstances": 6 },
+    "anim.cast_release": { "sound": "sfx/cast_release.wav", "volume": 0.5, "pitch": [0.95, 1.05], "spatial": true, "minDistance": 3, "maxDistance": 36 },
+    "body_fall":         { "sound": "sfx/body_fall.wav", "volume": 0.6, "spatial": true, "minDistance": 3, "maxDistance": 32 },
+    "vfx.ground_slam":   { "sound": "sfx/ground_slam.wav", "volume": 0.9, "spatial": true, "minDistance": 6, "maxDistance": 60 },
+
+    "combat.hit":   { "sounds": ["sfx/hit_1.wav", "sfx/hit_2.wav"], "volume": 0.55, "pitch": [0.92, 1.08], "maxInstances": 4 },
+    "combat.crit":  { "sound": "sfx/crit.wav", "volume": 0.7, "maxInstances": 3 },
+    "combat.hurt":  { "sound": "sfx/hurt.wav", "volume": 0.6, "pitch": [0.95, 1.05], "maxInstances": 3 },
+    "combat.block": { "sound": "sfx/block.wav", "volume": 0.55, "pitch": [0.95, 1.05], "maxInstances": 3 },
+    "combat.miss":  { "sound": "sfx/miss.wav", "volume": 0.45, "maxInstances": 3 },
+    "combat.heal":  { "sound": "sfx/heal.wav", "volume": 0.4, "cooldown": 0.4 },
+
+    "gather.done":     { "sound": "sfx/gather_done.wav", "volume": 0.5 },
+    "player.levelup":  { "sound": "sfx/levelup.wav", "volume": 0.7 },
+    "realm.enter":     { "sound": "sfx/realm_enter.wav", "volume": 0.6 }
+  }
+}

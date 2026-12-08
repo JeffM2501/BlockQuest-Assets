@@ -29,6 +29,9 @@
       "description": "Parry for 1.5 seconds: blows mostly glance off and strike back at the attacker." },
     { "id": "lunge", "icon": "diving-dagger", "name": "Lunge", "kind": "dash", "resource": "stamina", "cost": 20, "cooldown": 10,
       "dash_distance": 6, "range": 8, "power": 8, "coeff": 1.0, "statuses": ["bleeding"], "color": "#D08A3A",
-      "description": "Dart forward and run the enemy through, leaving it bleeding." }
+      "description": "Dart forward and run the enemy through, leaving it bleeding." },
+    { "id": "endurance", "icon": "muscle-up", "name": "Endurance", "kind": "self", "resource": "none", "cooldown": 45,
+      "self_statuses": ["endurance"], "color": "#D09050",
+      "description": "Dig deep: 30 more stamina and cheaper sprinting for 20 seconds." }
   ]
 }

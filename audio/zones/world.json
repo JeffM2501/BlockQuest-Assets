@@ -1,0 +1,12 @@
+{
+  "zones": [
+    { "id": "outpost", "music": "music/town.ogg", "stamp": "outpost", "padding": 24,
+      "priority": 10, "volume": 0.8, "fadeIn": 3, "fadeOut": 5 },
+    { "id": "camp", "music": "music/town.ogg", "stamp": "camp_small", "padding": 16,
+      "priority": 8, "volume": 0.5, "fadeIn": 3, "fadeOut": 4 },
+    { "id": "shrine", "music": "music/shrine.ogg", "stamp": "shrine", "padding": 14,
+      "priority": 15, "volume": 0.8, "fadeIn": 4, "fadeOut": 4 },
+    { "id": "crypt_approach", "music": "music/crypt.ogg", "stamp": "crypt_entrance", "padding": 20,
+      "priority": 12, "volume": 0.6, "fadeIn": 5, "fadeOut": 5 }
+  ]
+}
