@@ -1,0 +1,118 @@
+{
+  "effects": {
+    "status.default.harmful": {
+      "comment": "Loops while an entity has a status. Played at the feet with radius = the entity's height, so shapes and offsets with scale_with_radius fit any size. \"tint\" = the status's colour.",
+      "emitters": [
+        { "name": "motes", "rate": 5, "shape": "box", "size_box": [0.35, 0.5, 0.35], "offset": [0, 0.55, 0], "scale_with_radius": true,
+          "velocity": [0, -0.35, 0], "life": [0.8, 1.2], "size": 0.1, "local": true, "color": "tint", "intensity": 1.5,
+          "alpha": [[0, 0], [0.3, 0.9], [1, 0]] }
+      ]
+    },
+    "status.default.helpful": {
+      "emitters": [
+        { "name": "motes", "rate": 6, "shape": "box", "size_box": [0.35, 0.5, 0.35], "offset": [0, 0.45, 0], "scale_with_radius": true,
+          "velocity": [0, 0.6, 0], "life": [0.8, 1.2], "size": [[0, 0.1], [1, 0.03]], "local": true, "color": "tint", "intensity": 2.5,
+          "alpha": [[0, 0], [0.3, 1], [1, 0]] }
+      ]
+    },
+
+    "status.burning": {
+      "light": { "color": "#FF7020", "radius": 4, "intensity": 1.3, "flicker": 0.5, "fade_in": 0.2, "fade_out": 0.4, "offset": [0, 1, 0] },
+      "emitters": [
+        { "name": "flames", "rate": 28, "shape": "box", "size_box": [0.3, 0.45, 0.3], "offset": [0, 0.45, 0], "scale_with_radius": true,
+          "velocity": [0, 1.3, 0], "life": [0.3, 0.55], "size": [[0, 0.28], [1, 0.06]], "sprite": "flame", "frames": 4, "blend": "emit",
+          "color": [[0, "#FFE090"], [0.4, "#FF7018"], [1, "#601000"]], "alpha": [[0, 0], [0.15, 1], [1, 0]], "intensity": 1.25 },
+        { "name": "smoke", "rate": 4, "shape": "box", "size_box": [0.2, 0.1, 0.2], "offset": [0, 0.95, 0], "scale_with_radius": true,
+          "velocity": [0, 1.2, 0], "life": [1.0, 1.6], "size": [[0, 0.3], [1, 0.9]], "sprite": "smoke", "blend": "alpha",
+          "rotation": [0, 360], "spin": [-40, 40], "color": "#3A3634", "alpha": [[0, 0], [0.2, 0.4], [1, 0]] }
+      ]
+    },
+    "status.chilled": {
+      "emitters": [
+        { "name": "flakes", "rate": 6, "shape": "box", "size_box": [0.4, 0.3, 0.4], "offset": [0, 0.8, 0], "scale_with_radius": true,
+          "velocity": [0, -0.4, 0], "life": [1.0, 1.6], "size": 0.1, "sprite": "snowflake", "rotation": [0, 360], "spin": [-90, 90],
+          "color": "#D8F0FF", "intensity": 2, "alpha": [[0, 0], [0.2, 1], [1, 0]] },
+        { "name": "mist", "rate": 3, "shape": "disc", "radius": 0.3, "scale_with_radius": true, "offset": [0, 0.05, 0], "angle": 60, "speed": 0.15,
+          "life": [1.2, 1.8], "size": [[0, 0.4], [1, 0.8]], "sprite": "smoke", "blend": "alpha", "local": true, "color": "#E0F4FF",
+          "alpha": [[0, 0], [0.3, 0.3], [1, 0]] }
+      ]
+    },
+    "status.frozen": {
+      "comment": "Ice crusted on the body for the root's three seconds, glinting.",
+      "light": { "color": "#A0D8FF", "radius": 3, "intensity": 0.8, "fade_out": 0.3, "offset": [0, 1, 0] },
+      "emitters": [
+        { "name": "crust", "burst": 22, "shape": "box", "size_box": [0.32, 0.5, 0.32], "surface": true, "offset": [0, 0.5, 0], "scale_with_radius": true,
+          "life": 3.2, "size": [[0, 0.1], [0.05, 0.3], [0.9, 0.3], [1, 0]], "size_scale": [0.7, 1.3], "sprite": "shard", "local": true,
+          "rotation": [-40, 40], "color": "#C8ECFF", "intensity": 1.4, "alpha": [[0, 0.9], [0.9, 0.9], [1, 0]] },
+        { "name": "glints", "rate": 5, "shape": "box", "size_box": [0.35, 0.5, 0.35], "offset": [0, 0.5, 0], "scale_with_radius": true,
+          "life": 0.4, "size": [[0, 0], [0.5, 0.18], [1, 0]], "sprite": "star", "local": true, "rotation": [0, 90], "color": "#FFFFFF", "intensity": 3 }
+      ]
+    },
+    "status.stunned": {
+      "emitters": [
+        { "name": "stars", "rate": 7, "shape": "ring", "radius": 0.22, "scale_with_radius": true, "offset": [0, 1.05, 0], "life": [0.5, 0.7],
+          "size": [[0, 0], [0.3, 0.16], [1, 0]], "sprite": "star", "local": true, "rotation": [0, 360], "spin": [-200, 200],
+          "color": "#FFE060", "intensity": 2.5 }
+      ]
+    },
+    "status.dazed": {
+      "emitters": [
+        { "name": "stars", "rate": 3, "shape": "ring", "radius": 0.2, "scale_with_radius": true, "offset": [0, 1.05, 0], "life": [0.5, 0.7],
+          "size": [[0, 0], [0.3, 0.12], [1, 0]], "sprite": "star", "local": true, "rotation": [0, 360], "spin": [-120, 120],
+          "color": "#D8C080", "intensity": 1.8 }
+      ]
+    },
+    "status.rooted": {
+      "emitters": [
+        { "name": "leaves", "rate": 6, "shape": "ring", "radius": 0.3, "scale_with_radius": true, "offset": [0, 0.05, 0], "speed": [-0.2, 0.2],
+          "velocity": [0, 0.5, 0], "gravity": 0.4, "life": [0.8, 1.2], "size": 0.14, "sprite": "leaf", "blend": "alpha", "local": true,
+          "rotation": [0, 360], "spin": [-180, 180], "color": [[0, "#70B048"], [1, "#4A7A30"]], "alpha": [[0, 0], [0.2, 1], [1, 0]] }
+      ]
+    },
+    "status.bleeding": {
+      "emitters": [
+        { "name": "drops", "rate": 4, "shape": "box", "size_box": [0.25, 0.3, 0.25], "offset": [0, 0.6, 0], "scale_with_radius": true,
+          "speed": [0.2, 0.6], "angle": 70, "gravity": 9, "life": [0.4, 0.6], "size": 0.07, "blend": "alpha", "color": "#901010",
+          "alpha": [[0, 0.9], [1, 0.6]] }
+      ]
+    },
+    "status.mana_shield": {
+      "comment": "A bubble round the body, with sparks on its skin.",
+      "emitters": [
+        { "name": "bubble", "rate": 2.5, "offset": [0, 0.52, 0], "scale_with_radius": true, "life": 1.2, "size": [[0, 1.9], [1, 2.1]],
+          "sprite": "bubble", "local": true, "color": "tint", "intensity": 1.1, "alpha": [[0, 0], [0.4, 0.55], [1, 0]] },
+        { "name": "skin", "rate": 14, "shape": "sphere", "radius": 0.52, "surface": true, "scale_with_radius": true, "offset": [0, 0.52, 0],
+          "life": [0.3, 0.5], "size": [[0, 0.08], [1, 0]], "local": true, "color": "tint", "intensity": 3 }
+      ]
+    },
+    "status.holy_shield": {
+      "emitters": [
+        { "name": "bubble", "rate": 2.5, "offset": [0, 0.52, 0], "scale_with_radius": true, "life": 1.2, "size": [[0, 1.9], [1, 2.1]],
+          "sprite": "bubble", "local": true, "color": "#FFF0B0", "intensity": 1.2, "alpha": [[0, 0], [0.4, 0.55], [1, 0]] },
+        { "name": "skin", "rate": 10, "shape": "sphere", "radius": 0.52, "surface": true, "scale_with_radius": true, "offset": [0, 0.52, 0],
+          "life": [0.4, 0.6], "size": [[0, 0.12], [1, 0]], "sprite": "star", "local": true, "rotation": [0, 90], "color": "#FFE890", "intensity": 2.5 }
+      ]
+    },
+    "status.renewing": {
+      "emitters": [
+        { "name": "plus", "rate": 2.5, "shape": "box", "size_box": [0.4, 0.4, 0.4], "offset": [0, 0.5, 0], "scale_with_radius": true,
+          "velocity": [0, 0.7, 0], "life": [0.9, 1.3], "size": 0.13, "sprite": "plus", "color": "#FFF0A0", "intensity": 2,
+          "alpha": [[0, 0], [0.25, 1], [1, 0]] }
+      ]
+    },
+    "status.rejuvenating": {
+      "emitters": [
+        { "name": "leaves", "rate": 3, "shape": "box", "size_box": [0.4, 0.5, 0.4], "offset": [0, 0.5, 0], "scale_with_radius": true,
+          "velocity": [0, 0.5, 0], "life": [1.0, 1.4], "size": 0.12, "sprite": "leaf", "rotation": [0, 360], "spin": [-120, 120],
+          "color": "#90E060", "intensity": 1.6, "alpha": [[0, 0], [0.25, 1], [1, 0]] }
+      ]
+    },
+    "status.enraged": {
+      "emitters": [
+        { "name": "embers", "rate": 10, "shape": "box", "size_box": [0.35, 0.5, 0.35], "offset": [0, 0.5, 0], "scale_with_radius": true,
+          "velocity": [0, 1.2, 0], "life": [0.5, 0.8], "size": [[0, 0.07], [1, 0.02]], "local": true, "color": "#FF4020", "intensity": 3.5,
+          "alpha": [[0, 0], [0.2, 1], [1, 0]] }
+      ]
+    }
+  }
+}

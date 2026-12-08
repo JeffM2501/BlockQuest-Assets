@@ -1,0 +1,255 @@
+{
+  "effects": {
+    "ability.default.cast": {
+      "comment": "Glowing hands while a cast or channel runs (both hands). \"tint\" = the ability's colour.",
+      "light": { "color": "tint", "radius": 3.5, "intensity": 0.9, "fade_in": 0.2, "fade_out": 0.2 },
+      "emitters": [
+        { "name": "glow", "rate": 16, "shape": "sphere", "radius": 0.06, "life": [0.25, 0.45], "velocity": [0, 0.5, 0],
+          "size": [[0, 0.16], [1, 0.04]], "alpha": [[0, 0], [0.2, 1], [1, 0]], "color": [[0, "#FFFFFF"], [0.4, "tint"]], "intensity": 3 },
+        { "name": "motes", "rate": 12, "shape": "sphere", "radius": 0.35, "surface": true, "speed": -0.8, "life": 0.4,
+          "size": 0.05, "alpha": [[0, 0], [0.3, 1], [1, 0]], "color": "tint", "intensity": 4 }
+      ]
+    },
+    "ability.default.release": {
+      "comment": "The moment a cast completes: a flash and sparks along the aim.",
+      "emitters": [
+        { "name": "flash", "burst": 1, "life": 0.12, "size": [[0, 0.3], [1, 0.7]], "alpha": [[0, 1], [1, 0]], "sprite": "glow",
+          "color": [[0, "#FFFFFF"], [1, "tint"]], "intensity": 3 },
+        { "name": "sparks", "burst": [8, 12], "shape": "cone", "angle": 35, "speed": [2, 4], "drag": 3, "life": [0.15, 0.3],
+          "size": 0.07, "sprite": "spark", "align": "velocity", "stretch": 0.04, "alpha": [[0, 1], [1, 0]], "color": "tint", "intensity": 4 }
+      ]
+    },
+    "ability.default.projectile": {
+      "comment": "A trail behind a spell projectile (dir points backwards along the flight).",
+      "cull_distance": 90,
+      "light": { "color": "tint", "radius": 4, "intensity": 1.2, "fade_out": 0.2 },
+      "emitters": [
+        { "name": "trail", "rate": 70, "shape": "sphere", "radius": 0.05, "speed": [0, 0.3], "life": [0.22, 0.38],
+          "size": [[0, 0.24], [1, 0]], "color": [[0, "#FFFFFF"], [0.3, "tint"], [1, "tint"]], "intensity": 3, "sprite": "soft" },
+        { "name": "sparks", "rate": 20, "shape": "cone", "angle": 40, "speed": [0.5, 1.5], "life": 0.3, "size": 0.05,
+          "sprite": "spark", "align": "velocity", "stretch": 0.05, "alpha": [[0, 1], [1, 0]], "color": "tint", "intensity": 4 }
+      ]
+    },
+    "ability.default.impact": {
+      "comment": "Where a spell hits: a flash and a spray of sparks.",
+      "light": { "color": "tint", "radius": 4.5, "intensity": 2, "fade_out": 0.3 },
+      "emitters": [
+        { "name": "flash", "burst": 1, "life": 0.18, "size": [[0, 0.3], [1, 1.2]], "alpha": [[0, 1], [1, 0]], "sprite": "glow",
+          "color": [[0, "#FFFFFF"], [1, "tint"]], "intensity": 3 },
+        { "name": "sparks", "burst": [12, 18], "shape": "sphere", "radius": 0.1, "speed": [3, 6], "drag": 3, "gravity": 4,
+          "life": [0.2, 0.45], "size": 0.08, "sprite": "spark", "align": "velocity", "stretch": 0.03,
+          "alpha": [[0, 1], [1, 0]], "color": [[0, "#FFFFFF"], [0.3, "tint"]], "intensity": 4 }
+      ]
+    },
+    "ability.default.area": {
+      "comment": "An area spell going off: a ring the size of its radius and light rising from the ground.",
+      "light": { "color": "tint", "radius": 9, "intensity": 2.5, "fade_out": 0.6 },
+      "emitters": [
+        { "name": "ring", "burst": 56, "shape": "ring", "radius": 1, "scale_with_radius": true, "speed": [0.5, 1.5],
+          "velocity": [0, 1.2, 0], "drag": 1, "life": [0.4, 0.8], "size": [[0, 0.3], [1, 0.05]], "sprite": "soft",
+          "alpha": [[0, 1], [1, 0]], "color": "tint", "intensity": 3 },
+        { "name": "rise", "burst": 40, "shape": "disc", "radius": 1, "scale_with_radius": true, "angle": 0, "speed": [1.5, 3],
+          "life": [0.3, 0.6], "size": 0.1, "sprite": "spark", "align": "velocity", "stretch": 0.06,
+          "alpha": [[0, 1], [1, 0]], "color": [[0, "#FFFFFF"], [0.3, "tint"]], "intensity": 3 }
+      ]
+    },
+
+    "ability.arcane_bolt.projectile": {
+      "cull_distance": 90,
+      "light": { "color": "tint", "radius": 4.5, "intensity": 1.4, "fade_out": 0.2 },
+      "emitters": [
+        { "name": "core", "rate": 50, "shape": "sphere", "radius": 0.04, "life": [0.2, 0.3], "size": [[0, 0.3], [1, 0.05]],
+          "sprite": "glow", "color": [[0, "#FFFFFF"], [0.5, "tint"]], "intensity": 3 },
+        { "name": "stars", "rate": 18, "shape": "sphere", "radius": 0.15, "speed": [0.2, 0.6], "life": [0.4, 0.7],
+          "size": [[0, 0.14], [1, 0]], "sprite": "star", "rotation": [0, 360], "spin": [-180, 180], "color": "#C0A8FF", "intensity": 3 }
+      ]
+    },
+    "ability.flame_burst.area": {
+      "comment": "Fire erupting in a ring around the caster.",
+      "light": { "color": "#FF8030", "radius": 10, "intensity": 3.5, "flicker": 0.3, "fade_out": 0.8 },
+      "emitters": [
+        { "name": "flames", "burst": 110, "shape": "ring", "radius": 1, "scale_with_radius": true, "speed": [-1.5, 1], "velocity": [0, 2.8, 0],
+          "life": [0.5, 0.9], "size": [[0, 0.65], [0.5, 0.5], [1, 0.15]], "sprite": "flame", "frames": 4, "blend": "emit",
+          "color": [[0, "#FFE090"], [0.4, "#FF7018"], [1, "#601000"]], "alpha": [[0, 1], [0.7, 1], [1, 0]], "intensity": 1.25 },
+        { "name": "inner", "burst": 40, "shape": "disc", "radius": 0.8, "scale_with_radius": true, "angle": 0, "speed": [1, 3],
+          "life": [0.3, 0.5], "size": [[0, 0.3], [1, 0.1]], "sprite": "flame", "frames": 4, "blend": "emit",
+          "color": [[0, "#FFE0A0"], [1, "#C03000"]], "alpha": [[0, 1], [1, 0]], "intensity": 1.25 },
+        { "name": "smoke", "burst": 18, "delay": 0.15, "shape": "ring", "radius": 0.8, "scale_with_radius": true, "velocity": [0, 1.4, 0],
+          "life": [1.2, 1.8], "size": [[0, 0.5], [1, 1.5]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-30, 30],
+          "color": "#4A4440", "alpha": [[0, 0], [0.2, 0.5], [1, 0]] }
+      ]
+    },
+    "ability.ignite.impact": {
+      "light": { "color": "#FF7020", "radius": 5, "intensity": 2.5, "flicker": 0.4, "fade_out": 0.5 },
+      "emitters": [
+        { "name": "flames", "burst": 24, "shape": "sphere", "radius": 0.3, "speed": [0.5, 1.5], "velocity": [0, 1.8, 0], "life": [0.3, 0.6],
+          "size": [[0, 0.35], [1, 0.08]], "sprite": "flame", "frames": 4, "blend": "emit", "color": [[0, "#FFF0C0"], [0.5, "#FF7020"], [1, "#501000"]],
+          "alpha": [[0, 1], [1, 0]], "intensity": 1.25 },
+        { "name": "embers", "burst": 12, "shape": "sphere", "radius": 0.2, "speed": [1, 3], "gravity": -1, "drag": 1, "life": [0.5, 1],
+          "size": 0.05, "color": "#FFA040", "intensity": 5, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.meteor.area": {
+      "comment": "The meteor landing: a fireball, flying rock and a smoke column.",
+      "cull_distance": 120,
+      "light": { "color": "#FF7030", "radius": 16, "intensity": 6, "flicker": 0.2, "fade_out": 1.2 },
+      "emitters": [
+        { "name": "flash", "burst": 1, "life": 0.3, "size": [[0, 1.5], [1, 5]], "sprite": "glow", "color": [[0, "#FFFFFF"], [1, "#FF8030"]],
+          "alpha": [[0, 1], [1, 0]], "intensity": 4 },
+        { "name": "fireball", "burst": 50, "shape": "sphere", "radius": 0.6, "speed": [2, 6], "drag": 2.5, "gravity": -1.5, "life": [0.5, 0.9],
+          "size": [[0, 1.2], [1, 2.4]], "size_scale": [0.7, 1.3], "sprite": "smoke", "blend": "emit", "rotation": [0, 360], "spin": [-60, 60],
+          "color": [[0, "#FFE8A0"], [0.3, "#FF8A28"], [0.75, "#A02808"], [1, "#301008"]], "alpha": [[0, 1], [0.6, 0.9], [1, 0]], "intensity": 1.2 },
+        { "name": "core", "burst": 12, "shape": "sphere", "radius": 0.4, "speed": [1, 3], "drag": 3, "life": [0.25, 0.45],
+          "size": [[0, 1.6], [1, 0.6]], "sprite": "glow", "color": "#FFC060", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] },
+        { "name": "rocks", "burst": 30, "shape": "cone", "angle": 60, "speed": [5, 10], "gravity": 16, "life": [0.8, 1.4],
+          "size": 0.18, "size_scale": [0.6, 1.4], "sprite": "chunk", "blend": "alpha", "rotation": [0, 360], "spin": [-540, 540], "color": "#3A3230" },
+        { "name": "embers", "burst": 60, "shape": "sphere", "radius": 0.5, "speed": [4, 10], "gravity": 3, "drag": 0.8, "life": [0.8, 1.6],
+          "size": 0.06, "sprite": "spark", "align": "velocity", "stretch": 0.03, "color": "#FFA040", "intensity": 5, "alpha": [[0, 1], [1, 0]] },
+        { "name": "smoke", "burst": 40, "delay": 0.2, "shape": "disc", "radius": 1, "scale_with_radius": true, "angle": 20, "speed": [1, 3],
+          "drag": 0.6, "life": [2.0, 3.0], "size": [[0, 1.0], [1, 3.0]], "sprite": "smoke", "blend": "alpha",
+          "rotation": [0, 360], "spin": [-20, 20], "color": "#3C3836", "alpha": [[0, 0], [0.15, 0.6], [1, 0]] },
+        { "name": "scorch", "burst": 48, "shape": "ring", "radius": 1, "scale_with_radius": true, "speed": [2, 4], "drag": 2, "velocity": [0, 0.4, 0],
+          "life": [0.5, 0.9], "size": [[0, 0.5], [1, 0.2]], "sprite": "flame", "frames": 4, "blend": "emit", "color": [[0, "#FFD080"], [1, "#802000"]],
+          "alpha": [[0, 1], [1, 0]], "intensity": 1.25 }
+      ]
+    },
+    "ability.frost_nova.area": {
+      "light": { "color": "#A0D8FF", "radius": 9, "intensity": 2.5, "fade_out": 0.8 },
+      "emitters": [
+        { "name": "flakes", "burst": 70, "shape": "ring", "radius": 0.4, "speed": [4, 7], "drag": 2.2, "velocity": [0, 0.4, 0], "life": [0.6, 1.0],
+          "size": [[0, 0.25], [1, 0.1]], "sprite": "snowflake", "rotation": [0, 360], "spin": [-240, 240],
+          "color": [[0, "#FFFFFF"], [1, "#90D0FF"]], "alpha": [[0, 1], [0.7, 1], [1, 0]], "intensity": 2.5 },
+        { "name": "mist", "burst": 24, "shape": "ring", "radius": 1, "scale_with_radius": true, "speed": [0.2, 0.6], "life": [1.0, 1.6],
+          "size": [[0, 0.6], [1, 1.4]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "color": "#E8F6FF", "alpha": [[0, 0], [0.2, 0.25], [1, 0]] }
+      ]
+    },
+    "ability.ice_lance.projectile": {
+      "cull_distance": 90,
+      "light": { "color": "#A0D8FF", "radius": 4, "intensity": 1.2, "fade_out": 0.2 },
+      "emitters": [
+        { "name": "core", "rate": 45, "life": [0.15, 0.25], "size": [[0, 0.22], [1, 0.04]], "sprite": "glow", "color": "#D0F0FF", "intensity": 2.5 },
+        { "name": "shards", "rate": 14, "shape": "sphere", "radius": 0.12, "speed": [0.3, 0.8], "gravity": 4, "life": [0.3, 0.5],
+          "size": 0.1, "sprite": "shard", "rotation": [0, 360], "spin": [-360, 360], "color": "#B8E4FF", "intensity": 2 },
+        { "name": "frost", "rate": 20, "shape": "sphere", "radius": 0.1, "speed": 0.2, "life": [0.4, 0.6], "size": [[0, 0.12], [1, 0.3]],
+          "sprite": "smoke", "blend": "alpha", "color": "#E0F4FF", "alpha": [[0, 0.5], [1, 0]] }
+      ]
+    },
+    "ability.ice_lance.impact": {
+      "light": { "color": "#A0D8FF", "radius": 4, "intensity": 2, "fade_out": 0.3 },
+      "emitters": [
+        { "name": "shards", "burst": 18, "shape": "sphere", "radius": 0.15, "speed": [2, 5], "gravity": 9, "drag": 1, "life": [0.4, 0.8],
+          "size": 0.14, "size_scale": [0.6, 1.3], "sprite": "shard", "rotation": [0, 360], "spin": [-540, 540], "color": "#C8ECFF", "intensity": 2 },
+        { "name": "flakes", "burst": 10, "shape": "sphere", "radius": 0.2, "speed": [0.5, 1.5], "gravity": 0.6, "life": [0.6, 1.0],
+          "size": 0.14, "sprite": "snowflake", "rotation": [0, 360], "spin": [-120, 120], "color": "#FFFFFF", "intensity": 2, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.blink.release": {
+      "emitters": [
+        { "name": "puff", "burst": 30, "shape": "sphere", "radius": 0.4, "speed": [0.5, 2], "drag": 3, "life": [0.3, 0.6],
+          "size": [[0, 0.2], [1, 0]], "sprite": "star", "rotation": [0, 360], "spin": [-200, 200], "color": "tint", "intensity": 3 },
+        { "name": "flash", "burst": 1, "life": 0.2, "size": [[0, 1.4], [1, 0.2]], "sprite": "glow", "color": "tint", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.blink.impact": {
+      "emitters": [
+        { "name": "puff", "burst": 24, "shape": "sphere", "radius": 0.6, "speed": -1.0, "life": [0.25, 0.4],
+          "size": [[0, 0.18], [1, 0]], "sprite": "star", "rotation": [0, 360], "color": "tint", "intensity": 3 }
+      ]
+    },
+    "ability.heal.impact": {
+      "comment": "Golden light rising around the one healed.",
+      "light": { "color": "#FFE890", "radius": 5, "intensity": 1.8, "fade_out": 0.6 },
+      "emitters": [
+        { "name": "motes", "burst": 30, "shape": "disc", "radius": 0.45, "angle": 10, "speed": [0.8, 1.8], "offset": [0, -0.8, 0],
+          "life": [0.6, 1.0], "size": [[0, 0.1], [1, 0.02]], "color": "#FFF0A0", "intensity": 3, "alpha": [[0, 0], [0.2, 1], [1, 0]] },
+        { "name": "column", "burst": 1, "life": 0.5, "size": [[0, 0.8], [1, 1.6]], "sprite": "glow", "color": "#FFE070", "intensity": 1.5,
+          "alpha": [[0, 0.8], [1, 0]] }
+      ]
+    },
+    "ability.prayer_of_healing.area": {
+      "light": { "color": "#FFF0B0", "radius": 9, "intensity": 2, "fade_out": 1.0 },
+      "emitters": [
+        { "name": "plus", "burst": 36, "shape": "disc", "radius": 1, "scale_with_radius": true, "angle": 5, "speed": [1, 2],
+          "life": [0.8, 1.3], "size": 0.18, "sprite": "plus", "color": "#FFF0A0", "intensity": 2, "alpha": [[0, 0], [0.2, 1], [1, 0]] },
+        { "name": "ring", "burst": 48, "shape": "ring", "radius": 1, "scale_with_radius": true, "velocity": [0, 0.8, 0], "life": [0.5, 0.9],
+          "size": 0.2, "color": "#FFE890", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.entangle.area": {
+      "emitters": [
+        { "name": "leaves", "burst": 40, "shape": "disc", "radius": 1, "scale_with_radius": true, "angle": 25, "speed": [1.5, 3], "gravity": 2.5,
+          "drag": 1, "life": [0.8, 1.4], "size": 0.16, "size_scale": [0.7, 1.3], "sprite": "leaf", "blend": "alpha",
+          "rotation": [0, 360], "spin": [-300, 300], "color": [[0, "#80C050"], [1, "#4A7A30"]] },
+        { "name": "motes", "burst": 30, "shape": "disc", "radius": 1, "scale_with_radius": true, "angle": 0, "speed": [0.5, 1.2],
+          "life": [0.6, 1.0], "size": 0.08, "color": "#A0F070", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.taunt.impact": {
+      "emitters": [
+        { "name": "ring", "burst": 24, "shape": "ring", "radius": 0.5, "speed": [2, 3], "drag": 3, "life": [0.3, 0.5], "size": 0.14,
+          "sprite": "spark", "align": "velocity", "stretch": 0.05, "color": "#FF5040", "intensity": 3, "alpha": [[0, 1], [1, 0]] },
+        { "name": "mark", "burst": 1, "offset": [0, 1.3, 0], "life": 0.8, "size": [[0, 0.2], [0.2, 0.5], [1, 0.4]], "sprite": "rune",
+          "color": "#FF4030", "intensity": 2, "alpha": [[0, 0], [0.15, 1], [1, 0]] }
+      ]
+    },
+    "ability.shoot.projectile": {
+      "comment": "Arrows: a faint streak, no glow.",
+      "emitters": [
+        { "name": "streak", "rate": 40, "life": [0.12, 0.2], "size": [[0, 0.05], [1, 0.02]], "blend": "alpha", "color": "#E8E0D0",
+          "alpha": [[0, 0.5], [1, 0]] }
+      ]
+    },
+    "ability.bandit_arrow.projectile": {
+      "emitters": [
+        { "name": "streak", "rate": 40, "life": [0.12, 0.2], "size": [[0, 0.05], [1, 0.02]], "blend": "alpha", "color": "#E8E0D0",
+          "alpha": [[0, 0.5], [1, 0]] }
+      ]
+    },
+    "ability.bone_arrow.projectile": {
+      "emitters": [
+        { "name": "streak", "rate": 40, "life": [0.12, 0.2], "size": [[0, 0.05], [1, 0.02]], "blend": "alpha", "color": "#E8E0D0",
+          "alpha": [[0, 0.5], [1, 0]] }
+      ]
+    },
+    "ability.shoot.impact": {
+      "emitters": [
+        { "name": "dust", "burst": 6, "shape": "sphere", "radius": 0.05, "speed": [0.5, 1.5], "drag": 3, "life": [0.3, 0.5],
+          "size": [[0, 0.1], [1, 0.3]], "sprite": "smoke", "blend": "alpha", "color": "#B8A890", "alpha": [[0, 0.6], [1, 0]] },
+        { "name": "chips", "burst": 5, "shape": "sphere", "speed": [1.5, 3], "gravity": 10, "life": [0.3, 0.5], "size": 0.05,
+          "sprite": "chunk", "blend": "alpha", "rotation": [0, 360], "spin": [-500, 500], "color": "#8A7050" }
+      ]
+    },
+    "ability.bandit_arrow.impact": {
+      "emitters": [
+        { "name": "dust", "burst": 6, "shape": "sphere", "radius": 0.05, "speed": [0.5, 1.5], "drag": 3, "life": [0.3, 0.5],
+          "size": [[0, 0.1], [1, 0.3]], "sprite": "smoke", "blend": "alpha", "color": "#B8A890", "alpha": [[0, 0.6], [1, 0]] }
+      ]
+    },
+    "ability.bone_arrow.impact": {
+      "emitters": [
+        { "name": "dust", "burst": 6, "shape": "sphere", "radius": 0.05, "speed": [0.5, 1.5], "drag": 3, "life": [0.3, 0.5],
+          "size": [[0, 0.1], [1, 0.3]], "sprite": "smoke", "blend": "alpha", "color": "#D8D0B8", "alpha": [[0, 0.6], [1, 0]] }
+      ]
+    },
+    "ability.strike.impact": {
+      "comment": "Weapon hits: a few bright sparks, no glow.",
+      "emitters": [
+        { "name": "sparks", "burst": [5, 8], "shape": "sphere", "radius": 0.1, "speed": [2, 4], "gravity": 6, "drag": 2, "life": [0.15, 0.3],
+          "size": 0.05, "sprite": "spark", "align": "velocity", "stretch": 0.04, "color": "#FFE8C0", "intensity": 3, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.cleave.impact": {
+      "emitters": [
+        { "name": "sparks", "burst": [6, 10], "shape": "sphere", "radius": 0.1, "speed": [2, 5], "gravity": 6, "drag": 2, "life": [0.15, 0.3],
+          "size": 0.06, "sprite": "spark", "align": "velocity", "stretch": 0.04, "color": "#FFD8A0", "intensity": 3, "alpha": [[0, 1], [1, 0]] }
+      ]
+    },
+    "ability.shield_bash.impact": {
+      "emitters": [
+        { "name": "flash", "burst": 1, "life": 0.15, "size": [[0, 0.4], [1, 0.9]], "sprite": "glow", "color": "#E0E8FF", "intensity": 2, "alpha": [[0, 1], [1, 0]] },
+        { "name": "stars", "burst": 6, "shape": "sphere", "radius": 0.2, "speed": [1, 2], "drag": 2, "life": [0.4, 0.6], "size": 0.14,
+          "sprite": "star", "rotation": [0, 360], "spin": [-300, 300], "color": "#FFF080", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] }
+      ]
+    }
+  }
+}
