@@ -1,0 +1,83 @@
+{
+  "id": "fountain",
+  "type": "town_part",
+  "size": [7, 7, 7],
+  "anchor": [3, 2, 3],
+  "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "stone_bricks" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "water", "tags": ["centerpiece", "fountain", "water"] },
+  "palette": {
+    ".": "air",
+    "#": "stone_bricks",
+    "A": "water",
+    "B": "marble_bricks",
+    "D": {"block": "stone_bricks", "shape": "partial", "height": 2},
+    "E": "lantern"
+  },
+  "layers": [
+    [
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######"
+    ],
+    [
+      "#######",
+      "#AAAAA#",
+      "#AAAAA#",
+      "#AABAA#",
+      "#AAAAA#",
+      "#AAAAA#",
+      "#######"
+    ],
+    [
+      "#DDDDD#",
+      "D.....D",
+      "D.....D",
+      "D..B..D",
+      "D.....D",
+      "D.....D",
+      "#DDDDD#"
+    ],
+    [
+      "E.....E",
+      ".......",
+      ".......",
+      "...B...",
+      ".......",
+      ".......",
+      "E.....E"
+    ],
+    [
+      ".......",
+      ".......",
+      ".......",
+      "...B...",
+      ".......",
+      ".......",
+      "......."
+    ],
+    [
+      ".......",
+      ".......",
+      "..BBB..",
+      "..BAB..",
+      "..BBB..",
+      ".......",
+      "......."
+    ],
+    [
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+    ]
+  ]
+}

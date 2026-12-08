@@ -1,0 +1,25 @@
+{
+  "id": "desert_town", "name": "Desert Town", "tier": "town",
+  "script": "walled_town",
+  "biomes": ["desert"], "weight": 1.0,
+  "radius": 94, "relief": [0, 14], "min_parts": 26,
+  "districts": ["temple", "market", "crafting", "farm", "guild", "guard", "wall", "house"],
+  "themes": { "*": "desert" },
+  "names": "desert",
+  "folk": { "pedestrians": 12, "pedestrian_creatures": ["villager", "villager_b", "villager_c", "villager_d"],
+            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19] },
+  "params": {
+    "market_half": 10, "rings": [15, 33], "wall": true, "wall_margin": 26,
+    "road": "sandstone_tiles", "paving": "sandstone_tiles",
+    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
+    "quarters": {
+      "NE": ["temple_small"],
+      "NW": ["smithy", "carpentry", "enchanter_tower"],
+      "SE": ["guild_adventurers", "guild_mages"],
+      "SW": ["guard_tower", "barracks"]
+    },
+    "water": [ { "id": "well", "w": 1 } ],
+    "houses": [ { "id": "desert_house", "w": 3 }, { "id": "desert_house_wide", "w": 2 }, { "id": "desert_house_tall", "w": 2 } ],
+    "farms": [ { "id": "field_wheat", "w": 2 }, { "id": "field_carrot", "w": 2 }, { "id": "desert_house", "w": 1 } ]
+  }
+}

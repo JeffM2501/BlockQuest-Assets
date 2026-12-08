@@ -1,0 +1,26 @@
+{
+  "id": "walled_town", "name": "Walled Town", "tier": "town",
+  "script": "walled_town",
+  "biomes": ["plains", "forest", "hills"], "weight": 1.0,
+  "radius": 100, "relief": [0, 16], "min_parts": 30,
+  "districts": ["temple", "market", "crafting", "farm", "guild", "guard", "wall", "house"],
+  "themes": { "forest": "forest", "hills": "hills" },
+  "names": "common",
+  "folk": { "pedestrians": 14, "pedestrian_creatures": ["villager", "villager_b", "villager_c", "villager_d"],
+            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19] },
+  "params": {
+    "market_half": 9, "rings": [16, 36], "wall": true, "wall_margin": 26,
+    "road": "gravel", "paving": "cobblestone",
+    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
+    "quarters": {
+      "NE": ["temple_small"],
+      "NW": ["smithy", "carpentry", "enchanter_tower"],
+      "SE": ["guild_adventurers", "inn"],
+      "SW": ["barracks", "guard_tower"]
+    },
+    "water": [ { "id": "well", "w": 3 }, { "id": "garden_pond", "w": 2 } ],
+    "houses": [ { "id": "house_small", "w": 3 }, { "id": "house_medium", "w": 3 }, { "id": "house_long", "w": 1 },
+                { "id": "house_tall", "w": 1 } ],
+    "farms": [ { "id": "field_wheat", "w": 3 }, { "id": "field_carrot", "w": 2 }, { "id": "farmhouse", "w": 1 }, { "id": "barn", "w": 1 } ]
+  }
+}

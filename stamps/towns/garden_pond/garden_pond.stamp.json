@@ -1,0 +1,58 @@
+{
+  "id": "garden_pond",
+  "type": "town_part",
+  "size": [9, 4, 7],
+  "anchor": [4, 2, 3],
+  "blend": { "foundation_depth": 2, "leveling_radius": 2, "use_ramps": true, "foundation_block": "dirt" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "water", "tags": ["pond", "water"] },
+  "palette": {
+    ".": "air",
+    "#": "dirt",
+    "A": "mossy_cobblestone",
+    "B": "grass",
+    "D": "water",
+    "E": "sedge",
+    "F": "fern",
+    "G": "forget_me_not"
+  },
+  "layers": [
+    [
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########"
+    ],
+    [
+      "ABAABAABA",
+      "ABDDDDDAA",
+      "BDDDDDDDA",
+      "ADDDDDDDB",
+      "ADDDDDDDA",
+      "BADDDDDAB",
+      "AABAABAAB"
+    ],
+    [
+      "...E.....",
+      "EF.......",
+      "........E",
+      ".........",
+      "F........",
+      ".......GF",
+      "......E.."
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  ]
+}

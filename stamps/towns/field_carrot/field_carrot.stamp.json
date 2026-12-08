@@ -1,0 +1,54 @@
+{
+  "id": "field_carrot",
+  "type": "town_part",
+  "size": [11, 3, 9],
+  "anchor": [5, 1, 4],
+  "blend": { "foundation_depth": 2, "leveling_radius": 2, "use_ramps": true, "foundation_block": "dirt" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 4 },
+  "markers": [],
+  "town": { "district": "farm", "tags": ["field", "carrot"] },
+  "palette": {
+    ".": "air",
+    "#": "dirt",
+    "A": "farmland",
+    "B": "gravel",
+    "D": {"block": "wood_planks", "shape": "partial", "height": 2},
+    "E": "carrot_crop",
+    "F": "torch"
+  },
+  "layers": [
+    [
+      "###########",
+      "#AAAAAAAAA#",
+      "#BBBBBBBBB#",
+      "#AAAAAAAAA#",
+      "#AAAAAAAAA#",
+      "#BBBBBBBBB#",
+      "#AAAAAAAAA#",
+      "#AAAAAAAAA#",
+      "###########"
+    ],
+    [
+      "DDDDDDDDDDD",
+      "DEEEEEEEEED",
+      "D.........D",
+      "DEEEEEEEEED",
+      "DEEEEEEEEED",
+      "D.........D",
+      "DEEEEEEEEED",
+      "DEEEEEEEEED",
+      "DDDDD.DDDDD"
+    ],
+    [
+      "F..........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+    ]
+  ]
+}

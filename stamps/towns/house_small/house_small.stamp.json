@@ -1,0 +1,104 @@
+{
+  "id": "house_small",
+  "type": "town_part",
+  "size": [9, 9, 7],
+  "anchor": [4, 1, 3],
+  "blend": { "foundation_depth": 3, "leveling_radius": 2, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "house", "tags": ["house"] },
+  "palette": {
+    ".": "air",
+    "#": "cobblestone",
+    "A": "planks_dark",
+    "B": "stripped_log",
+    "D": "wood_planks",
+    "E": "torch",
+    "F": {"block": "thatch", "shape": "ramp", "orient": "S"},
+    "G": {"block": "thatch", "shape": "ramp", "orient": "N"},
+    "H": {"block": "thatch", "shape": "partial", "height": 2}
+  },
+  "layers": [
+    [
+      "         ",
+      " ####### ",
+      " #AAAAA# ",
+      " #AAAAA# ",
+      " #AAAAA# ",
+      " ####### ",
+      "         "
+    ],
+    [
+      ".........",
+      ".BDDDDDB.",
+      ".DE....D.",
+      ".D.....D.",
+      ".D.....D.",
+      ".BDD.DDB.",
+      ".....E..."
+    ],
+    [
+      ".........",
+      ".BDDDDDB.",
+      ".D.....D.",
+      ".........",
+      ".D.....D.",
+      ".BDD.DDB.",
+      "........."
+    ],
+    [
+      ".........",
+      ".BDDDDDB.",
+      ".D.....D.",
+      ".D.....D.",
+      ".D.....D.",
+      ".BDDDDDB.",
+      "........."
+    ],
+    [
+      "FFFFFFFFF",
+      ".D.....D.",
+      ".D.....D.",
+      ".D.....D.",
+      ".D.....D.",
+      ".D.....D.",
+      "GGGGGGGGG"
+    ],
+    [
+      ".........",
+      "FFFFFFFFF",
+      ".D.....D.",
+      ".D.....D.",
+      ".D.....D.",
+      "GGGGGGGGG",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      "FFFFFFFFF",
+      ".D.....D.",
+      "GGGGGGGGG",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      "HHHHHHHHH",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  ]
+}

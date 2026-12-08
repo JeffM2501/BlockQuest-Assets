@@ -1,0 +1,20 @@
+{
+  "themes": [
+    { "id": "forest",
+      "swap": { "thatch": "planks_dark", "cobblestone": "mossy_cobblestone", "stone_bricks": "limestone_bricks",
+                "wood_planks": "beech_planks" } },
+    { "id": "hills",
+      "swap": { "thatch": "slate_tiles", "cobblestone": "granite_bricks", "wood_planks": "planks_dark" } },
+    { "id": "desert",
+      "swap": { "wood_planks": "sandstone", "planks_dark": "beech_planks", "stripped_log": "sandstone_bricks",
+                "thatch": "sandstone_tiles", "cobblestone": "sandstone_bricks", "stone_bricks": "sandstone_bricks",
+                "slate_tiles": "sandstone_tiles", "marble_bricks": "sandstone_bricks", "dirt": "sand" } },
+    { "id": "snow",
+      "swap": { "wood_planks": "planks_dark", "stripped_log": "pine_log", "thatch": "slate_tiles",
+                "cobblestone": "stone_bricks" } },
+    { "id": "city",
+      "swap": { "thatch": "slate_tiles", "cobblestone": "stone_bricks", "stone_bricks": "limestone_bricks" } },
+    { "id": "dwarven",
+      "swap": { "stone_bricks": "granite_bricks", "wood_planks": "planks_dark", "thatch": "slate_tiles" } }
+  ]
+}

@@ -33,6 +33,10 @@
 
     { "id": "gold", "type": "panel", "style": "hud", "anchor": "bottom_right", "offset": [-10, -8], "stack": "row", "spacing": 6, "align": "center",
       "children": [ { "type": "icon", "icon": "coins", "color": "#D4AF37" }, { "id": "gold.text", "type": "label", "font": "bold", "color": "#F2D27A", "text": "0" } ] },
+    { "id": "town.banner", "type": "panel", "anchor": "top", "offset": [0, 84], "stack": "column", "spacing": 2, "align": "center",
+      "visible": false, "pass_through": true, "children": [
+        { "id": "town.banner.name", "type": "label", "font": "banner", "color": "#F2E6C8", "text": "" },
+        { "id": "town.banner.kind", "type": "label", "font": "bold", "color": "#D8C8A0", "text": "" } ] },
     { "id": "menu", "type": "panel", "anchor": "bottom_right", "offset": [-10, -52], "stack": "row", "spacing": 4, "children": [
       { "id": "menu.inventory", "type": "button", "style": "close", "icon": "bag", "tooltip": "Inventory (I)" },
       { "id": "menu.crafting", "type": "button", "style": "close", "icon": "anvil", "tooltip": "Crafting (C)" },

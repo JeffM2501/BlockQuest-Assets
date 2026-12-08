@@ -1,0 +1,49 @@
+{
+  "styles": [
+    {
+      "id": "common",
+      "forms": ["{start}{end}", "{start}{end}", "{start}{end}", "{start}{end}", "{side} {start}{end}", "{start}{end} {tail}"],
+      "lists": {
+        "start": ["ash", "bram", "elder", "glen", "hollow", "oak", "raven", "stone", "thorn", "wil", "brook", "fair", "har", "lin",
+                  "marsh", "red", "swan", "amber", "briar", "cold", "dun", "fox", "gold", "hart", "ivy", "lark", "moor", "wren",
+                  "kestrel", "barley", "copper", "heather", "willow", "alder", "rowan", "hazel", "bright", "long"],
+        "end": ["ford", "bury", "wick", "stead", "ham", "ton", "field", "haven", "mere", "dale", "brook", "cross", "gate", "well",
+                "holm", "by", "worth", "barrow", "combe", "ley", "bridge", "hurst", "minster", "thorpe"],
+        "side": ["upper", "lower", "old", "great", "little", "north", "east", "south", "west"],
+        "tail": ["green", "market", "bridge", "hollow", "vale"]
+      }
+    },
+    {
+      "id": "desert",
+      "forms": ["{start}{mid}{end}", "{start}{mid}{end}", "{start}{end}", "{start}{end}", "{start}{mid}{end} {well}"],
+      "lists": {
+        "start": ["al", "ka", "sar", "zah", "tam", "qas", "mer", "ira", "sef", "har", "nub", "ras", "sul", "ya", "bel", "kes", "om",
+                  "tir", "dah", "jan"],
+        "mid": ["ra", "si", "ha", "ba", "mi", "ze", "la", "ru", "na", "di"],
+        "end": ["bir", "dun", "rah", "sha", "kesh", "mar", "ir", "eth", "zar", "at", "um", "ush", "ad", "ib"],
+        "well": ["wells", "oasis", "springs"]
+      }
+    },
+    {
+      "id": "northern",
+      "forms": ["{start}{end}", "{start}{end}", "{start}{end}", "{start}{end} {tail}"],
+      "lists": {
+        "start": ["frost", "ice", "rime", "snow", "white", "winter", "hail", "pine", "elk", "bear", "wolf", "grey", "storm", "kald",
+                  "skal", "hvit", "nor", "fell", "aur", "sval"],
+        "end": ["vik", "heim", "gard", "holm", "fjell", "by", "stad", "haven", "hollow", "crest", "rest", "watch", "mark", "lund"],
+        "tail": ["lodge", "post", "landing"]
+      }
+    },
+    {
+      "id": "hold",
+      "forms": ["{start}{end}", "{start}{end}", "{start}{end} {tail}", "{deep} {start}{end}"],
+      "lists": {
+        "start": ["bor", "dur", "grim", "kar", "thar", "bal", "mor", "dol", "gund", "zor", "brun", "ost", "kel", "rak", "hag", "ber",
+                  "tor", "vard"],
+        "end": ["dun", "grim", "mar", "rak", "del", "durn", "dok", "zan", "gath", "rund", "bek", "hal"],
+        "tail": ["hold", "halls", "deep", "forge"],
+        "deep": ["deep", "iron", "stone", "under"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "well",
+  "type": "town_part",
+  "size": [3, 6, 3],
+  "anchor": [1, 2, 1],
+  "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "water", "tags": ["well", "water"] },
+  "palette": {
+    ".": "air",
+    "#": "cobblestone",
+    "A": "water",
+    "B": "stone_bricks",
+    "D": "stripped_log",
+    "E": {"block": "wood_planks", "shape": "ramp", "orient": "S"},
+    "F": {"block": "wood_planks", "shape": "partial", "height": 2},
+    "G": {"block": "wood_planks", "shape": "ramp", "orient": "N"}
+  },
+  "layers": [
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "#A#",
+      "###"
+    ],
+    [
+      "BBB",
+      "B.B",
+      "BBB"
+    ],
+    [
+      "...",
+      "D.D",
+      "..."
+    ],
+    [
+      "EEE",
+      "FFF",
+      "GGG"
+    ],
+    [
+      "...",
+      "...",
+      "..."
+    ]
+  ]
+}

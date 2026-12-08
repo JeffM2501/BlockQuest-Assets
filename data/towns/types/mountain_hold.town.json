@@ -1,0 +1,16 @@
+{
+  "id": "mountain_hold", "name": "Mountain Hold", "tier": "town",
+  "script": "mountain_hold",
+  "biomes": ["mountains", "hills"], "weight": 1.0,
+  "radius": 96, "relief": [18, 120], "min_parts": 10,
+  "districts": ["temple", "market", "crafting", "farm", "guild", "guard", "house"],
+  "themes": { "*": "dwarven" },
+  "names": "hold",
+  "folk": { "pedestrians": 10, "pedestrian_creatures": ["villager", "villager_b", "villager_c", "villager_d"],
+            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19] },
+  "params": {
+    "hall": "hold_hall", "tunnel": "hold_tunnel_6", "corridor": "hold_corridor_8", "tunnels_max": 4, "cover": 3,
+    "rooms": ["hold_forge", "hold_temple", "hold_farm", "hold_barracks", "hold_guildhall", "hold_dwellings", "hold_dwellings"],
+    "road": "gravel", "surface_fields": 3
+  }
+}

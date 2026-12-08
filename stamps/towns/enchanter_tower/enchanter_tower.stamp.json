@@ -1,0 +1,192 @@
+{
+  "id": "enchanter_tower",
+  "type": "town_part",
+  "size": [9, 15, 9],
+  "anchor": [4, 1, 4],
+  "blend": { "foundation_depth": 3, "leveling_radius": 2, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [
+    { "type": "crafting_station", "pos": [4, 1, 2], "tag": "runeforge" },
+    { "type": "npc_anchor", "pos": [4, 1, 4], "tag": "enchanter_trainer" },
+    { "type": "npc_anchor", "pos": [2, 1, 5], "tag": "jeweler" }
+  ],
+  "town": { "district": "crafting", "tags": ["enchanter", "trainer", "tower"] },
+  "palette": {
+    ".": "air",
+    "#": "stone_bricks",
+    "A": "marble",
+    "B": "marble_bricks",
+    "D": "crystal",
+    "E": "lantern",
+    "F": {"block": "slate_tiles", "shape": "ramp", "orient": "S"},
+    "G": {"block": "slate_tiles", "shape": "ramp", "orient": "N"},
+    "H": {"block": "slate_tiles", "shape": "partial", "height": 2}
+  },
+  "layers": [
+    [
+      "#########",
+      "#AAAAAAA#",
+      "#AAAAAAA#",
+      "#AAAAAAA#",
+      "#AAAAAAA#",
+      "#AAAAAAA#",
+      "#AAAAAAA#",
+      "#AAAAAAA#",
+      "#########"
+    ],
+    [
+      "#BBBBBBB#",
+      "BD.....DB",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "BE......B",
+      "#BBB.BBB#"
+    ],
+    [
+      "#BBBBBBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBB.BBB#"
+    ],
+    [
+      "#BBBBBBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#BBB.BBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      ".........",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#BBBBBBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#BBBBBBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#BBB.BBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      ".........",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#BBBBBBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#BBBBBBB#",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "B.......B",
+      "#BBBBBBB#"
+    ],
+    [
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########",
+      "#########"
+    ],
+    [
+      "#.#.#.#.#",
+      ".FFFFFFF.",
+      "#.......#",
+      ".........",
+      "#.......#",
+      ".........",
+      "#.......#",
+      ".GGGGGGG.",
+      "#.#.#.#.#"
+    ],
+    [
+      ".........",
+      ".........",
+      ".FFFFFFF.",
+      ".........",
+      ".........",
+      ".........",
+      ".GGGGGGG.",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      ".FFFFFFF.",
+      ".........",
+      ".GGGGGGG.",
+      ".........",
+      ".........",
+      "........."
+    ],
+    [
+      ".........",
+      ".........",
+      ".........",
+      ".........",
+      ".HHHHHHH.",
+      ".........",
+      ".........",
+      ".........",
+      "........."
+    ]
+  ]
+}

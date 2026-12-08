@@ -1,0 +1,73 @@
+{
+  "id": "stall_general",
+  "type": "town_part",
+  "size": [7, 6, 6],
+  "anchor": [3, 1, 3],
+  "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 4 },
+  "markers": [
+    { "type": "npc_anchor", "pos": [3, 1, 1], "tag": "general_store" }
+  ],
+  "town": { "district": "market", "tags": ["stall", "general_store"] },
+  "palette": {
+    ".": "air",
+    "#": "cobblestone",
+    "A": "stripped_log",
+    "B": "wood_planks",
+    "D": {"block": "wood_planks", "shape": "partial", "height": 2},
+    "E": "lantern",
+    "F": {"block": "wood_planks", "shape": "partial", "height": 1},
+    "G": "cloth_red",
+    "H": {"block": "cloth_red", "shape": "ramp", "orient": "N"}
+  },
+  "layers": [
+    [
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######"
+    ],
+    [
+      "ABBBBBA",
+      ".......",
+      ".......",
+      ".DDDDD.",
+      "A.....A",
+      "......."
+    ],
+    [
+      "AEFFFFA",
+      ".......",
+      ".......",
+      ".......",
+      "A.....A",
+      "......."
+    ],
+    [
+      "A.....A",
+      ".......",
+      ".......",
+      ".......",
+      "A.....A",
+      "......."
+    ],
+    [
+      "GGGGGGG",
+      "GGGGGGG",
+      "HHHHHHH",
+      "HHHHHHH",
+      "HHHHHHH",
+      "......."
+    ],
+    [
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+    ]
+  ]
+}

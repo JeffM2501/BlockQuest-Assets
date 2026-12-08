@@ -1,0 +1,61 @@
+{
+  "id": "wall_3",
+  "type": "town_part",
+  "size": [3, 9, 3],
+  "anchor": [1, 1, 1],
+  "blend": { "foundation_depth": 3, "leveling_radius": 2, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 6 },
+  "markers": [],
+  "town": { "district": "wall", "tags": ["segment", "len3"] },
+  "palette": {
+    ".": "air",
+    "#": "stone_bricks"
+  },
+  "layers": [
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "###",
+      "###",
+      "###"
+    ],
+    [
+      "#.#",
+      "...",
+      "#.#"
+    ],
+    [
+      "...",
+      "...",
+      "..."
+    ]
+  ]
+}

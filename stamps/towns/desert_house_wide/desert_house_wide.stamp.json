@@ -1,0 +1,96 @@
+{
+  "id": "desert_house_wide",
+  "type": "town_part",
+  "size": [11, 7, 9],
+  "anchor": [5, 1, 4],
+  "blend": { "foundation_depth": 3, "leveling_radius": 2, "use_ramps": true, "foundation_block": "sandstone_bricks" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "house", "tags": ["house", "wide"], "biomes": ["desert"] },
+  "palette": {
+    ".": "air",
+    "#": "sandstone_bricks",
+    "A": "sandstone",
+    "B": "lantern",
+    "D": "sandstone_tiles"
+  },
+  "layers": [
+    [
+      "###########",
+      "###########",
+      "###########",
+      "###########",
+      "###########",
+      "###########",
+      "###########",
+      "###########",
+      "###########"
+    ],
+    [
+      "#AAAAAAAAA#",
+      "AB........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "#AAAA.AAAA#"
+    ],
+    [
+      "#AAAAAAAAA#",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "...........",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "#.AAA.AAA.#"
+    ],
+    [
+      "#AAAAAAAAA#",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "A.........A",
+      "#AAAAAAAAA#"
+    ],
+    [
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD",
+      "DDDDDDDDDDD"
+    ],
+    [
+      "#.#.#.#.#.#",
+      "...........",
+      "#.........#",
+      "...........",
+      "#.........#",
+      "...........",
+      "#.........#",
+      "...........",
+      "#.#.#.#.#.#"
+    ],
+    [
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "...........",
+      "..........."
+    ]
+  ]
+}

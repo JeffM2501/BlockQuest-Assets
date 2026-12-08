@@ -32,6 +32,96 @@
         { "item": "rune_glowing",   "stock": 3 },
         { "item": "rune_prospector", "stock": 2 },
         { "item": "runeforge",      "price": 150, "stock": 2 }
+      ] },
+
+    { "id": "general_store", "name": "General Goods", "creature": "merchant_npc",
+      "sell_rate": 0.35, "markup": 1.4, "restock_seconds": 300,
+      "buys": ["material", "refined", "part", "gear", "prop", "misc"],
+      "sells": [
+        { "item": "planks",       "count": 8 },
+        { "item": "pine_planks",  "count": 8 },
+        { "item": "oak_log",      "count": 8 },
+        { "item": "linen",        "count": 4 },
+        { "item": "leather",      "count": 4 },
+        { "item": "coal",         "count": 8 },
+        { "item": "campfire_kit", "price": 15 },
+        { "item": "lantern_kit",  "price": 12 },
+        { "item": "workbench",    "price": 40 }
+      ] },
+    { "id": "metal_merchant", "name": "Ore and Ingots", "creature": "merchant_npc",
+      "sell_rate": 0.35, "markup": 1.5, "restock_seconds": 300,
+      "buys": ["material", "refined"],
+      "sells": [
+        { "item": "copper_ore",   "count": 8 },
+        { "item": "iron_ore",     "count": 8 },
+        { "item": "coal",         "count": 8 },
+        { "item": "copper_ingot", "count": 4 },
+        { "item": "iron_ingot",   "count": 4, "stock": 30 },
+        { "item": "steel_ingot",  "count": 2, "stock": 10 }
+      ] },
+    { "id": "tailor", "name": "Tailor and Tanner", "creature": "merchant_npc",
+      "sell_rate": 0.35, "markup": 1.5, "restock_seconds": 300,
+      "buys": ["material", "refined", "part"],
+      "sells": [
+        { "item": "flax",         "count": 8 },
+        { "item": "linen",        "count": 4 },
+        { "item": "hide",         "count": 4 },
+        { "item": "leather",      "count": 4 },
+        { "item": "wolf_leather", "count": 2, "stock": 10 },
+        { "item": "lining",     "variant": "linen" },
+        { "item": "hide_wrap",  "variant": "leather" },
+        { "item": "boot_soles", "variant": "leather" },
+        { "item": "bowstring",  "variant": "linen" }
+      ] },
+    { "id": "jeweler", "name": "Jeweler", "creature": "merchant_npc",
+      "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
+      "buys": ["material", "rune"],
+      "sells": [
+        { "item": "amethyst_shard", "count": 2 },
+        { "item": "ruby",           "stock": 6 },
+        { "item": "sapphire",       "stock": 6 },
+        { "item": "gem_setting", "variant": "amethyst" },
+        { "item": "pendant",     "variant": "ruby", "stock": 2 },
+        { "item": "focus_gem",   "variant": "sapphire", "stock": 2 }
+      ] },
+    { "id": "smith_trainer", "name": "Master Smith", "creature": "smith_npc",
+      "sell_rate": 0.4, "markup": 1.5, "restock_seconds": 600,
+      "buys": ["material", "refined", "part", "gear"],
+      "sells": [
+        { "item": "iron_ingot", "count": 4 },
+        { "item": "coal",       "count": 8 },
+        { "item": "blade",      "variant": "iron" },
+        { "item": "guard",      "variant": "iron" },
+        { "item": "axe_head",   "variant": "iron" },
+        { "item": "pick_head",  "variant": "iron" },
+        { "item": "chest_plate", "variant": "iron", "stock": 2 },
+        { "item": "helm_shell", "variant": "iron", "stock": 2 },
+        { "item": "forge",      "price": 90, "stock": 3 }
+      ] },
+    { "id": "carpenter_trainer", "name": "Master Carpenter", "creature": "carpenter_npc",
+      "sell_rate": 0.4, "markup": 1.4, "restock_seconds": 600,
+      "buys": ["material", "refined", "part"],
+      "sells": [
+        { "item": "planks",      "count": 8 },
+        { "item": "pine_planks", "count": 8 },
+        { "item": "haft",        "variant": "oak" },
+        { "item": "hilt",        "variant": "oak" },
+        { "item": "bow_limbs",   "variant": "pine" },
+        { "item": "staff_shaft", "variant": "oak" },
+        { "item": "shield_face", "variant": "oak" },
+        { "item": "workbench",   "price": 40 }
+      ] },
+    { "id": "enchanter_trainer", "name": "Master Enchanter", "creature": "enchanter_npc",
+      "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
+      "buys": ["rune", "material"],
+      "sells": [
+        { "item": "amethyst_shard",  "count": 2 },
+        { "item": "rune_steady",     "stock": 3 },
+        { "item": "rune_swift",      "stock": 3 },
+        { "item": "rune_glowing",    "stock": 3 },
+        { "item": "rune_woodsman",   "stock": 2 },
+        { "item": "rune_prospector", "stock": 2 },
+        { "item": "runeforge",       "price": 150, "stock": 2 }
       ] }
   ]
 }

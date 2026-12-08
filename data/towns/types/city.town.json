@@ -1,0 +1,27 @@
+{
+  "id": "city", "name": "City", "tier": "city",
+  "script": "walled_town",
+  "biomes": ["plains", "hills"], "weight": 0.35,
+  "radius": 158, "relief": [0, 18], "min_parts": 60,
+  "districts": ["temple", "market", "crafting", "farm", "guild", "guard", "wall", "house"],
+  "themes": { "*": "city" },
+  "names": "common",
+  "folk": { "pedestrians": 24, "pedestrian_creatures": ["villager", "villager_b", "villager_c", "villager_d"],
+            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19] },
+  "params": {
+    "market_half": 13, "centerpiece": "fountain", "rings": [16, 38, 62, 86], "wall": true, "wall_margin": 34,
+    "road": "cobblestone", "paving": "stone_bricks",
+    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler",
+               "stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
+    "quarters": {
+      "NE": ["temple_large", "temple_small"],
+      "NW": ["smithy", "carpentry", "enchanter_tower", "tailor_shop", "smithy"],
+      "SE": ["guild_adventurers", "guild_mages", "inn", "inn"],
+      "SW": ["barracks", "guard_tower", "guard_tower", "barracks"]
+    },
+    "water": [ { "id": "well", "w": 2 }, { "id": "garden_pond", "w": 2 }, { "id": "fountain", "w": 1 } ],
+    "houses": [ { "id": "house_small", "w": 2 }, { "id": "house_medium", "w": 3 }, { "id": "house_long", "w": 2 },
+                { "id": "house_tall", "w": 3 } ],
+    "farms": [ { "id": "field_wheat", "w": 3 }, { "id": "field_carrot", "w": 3 }, { "id": "farmhouse", "w": 1 }, { "id": "barn", "w": 1 } ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "snow_village", "name": "Snow Village", "tier": "village",
+  "script": "walled_town",
+  "biomes": ["snow"], "weight": 1.0,
+  "radius": 76, "relief": [0, 30], "min_parts": 18,
+  "districts": ["temple", "market", "crafting", "farm", "guild", "guard", "wall", "house"],
+  "themes": { "*": "snow" },
+  "names": "northern",
+  "folk": { "pedestrians": 8, "pedestrian_creatures": ["villager", "villager_b", "villager_c", "villager_d"],
+            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19] },
+  "params": {
+    "market_half": 9, "rings": [18], "wall": true, "wall_margin": 26,
+    "road": "gravel", "paving": "stone_bricks", "centerpiece": "market_well",
+    "stalls": ["stall_general", "stall_metal", "stall_tailor"],
+    "quarters": {
+      "NE": ["temple_small"],
+      "NW": ["smithy", "carpentry"],
+      "SE": ["guild_adventurers"],
+      "SW": ["guard_tower"]
+    },
+    "water": [ { "id": "well", "w": 1 } ],
+    "houses": [ { "id": "snow_longhouse", "w": 3 }, { "id": "house_small", "w": 2 }, { "id": "house_medium", "w": 1 } ],
+    "farms": [ { "id": "field_carrot", "w": 2 }, { "id": "barn", "w": 1 }, { "id": "farmhouse", "w": 1 } ]
+  }
+}
