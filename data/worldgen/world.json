@@ -22,7 +22,8 @@
     "min_volume": 120,
     "entrance_max_depth": 24,
     "max_entrances": 4,
-    "spawn_clearance": 48
+    "min_height": 3,
+    "spawn_clearance": 64
   },
   "water": {
     "enabled": true,

@@ -1,0 +1,12 @@
+{
+  "_comment": "Final colour grade for the game and the Editor (code/docs/RENDERING_GRADE.md). Client-only: not part of the content hash. Saved changes re-grade a running Dev client live.",
+  "exposure": -0.15,
+  "white_balance": [0.97, 1.0, 1.03],
+  "contrast": 1.15,
+  "saturation": 0.95,
+  "curve": "neutral",
+  "lift": [0.0, 0.0, 0.0],
+  "gamma": 0.95,
+  "gain": [1.0, 1.0, 1.0],
+  "vignette": 0.15
+}
