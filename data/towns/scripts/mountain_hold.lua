@@ -63,6 +63,13 @@ local function layout(ctx)
   -- (It starts 2 m out so its rounded end stays off the hill over the gate.)
   ctx.road({ x1 = gmx + v[1] * (reach + 2), z1 = gmz + v[2] * (reach + 2), x2 = gmx + v[1] * (reach + 24),
              z2 = gmz + v[2] * (reach + 24), width = 3, block = P.road or "gravel" })
+  -- A signpost beside that road, on the right of a traveller walking up to the gate and facing
+  -- them; the client writes the hold's name on it (docs/TOWNS.md "Signposts").
+  if P.signs ~= false and ctx.part("town_sign") then
+    for d = reach + 18, reach + 8, -2 do
+      if ctx.place({ part = "town_sign", x = gmx + v[1] * d + v[2] * 4, z = gmz + v[2] * d - v[1] * 4, rot = rot, gap = 0, max_slope = 10 }) then break end
+    end
+  end
 
   -- 2. Tunnels into the rock until the hall fits under enough of it.
   local hallId = P.hall or "hold_hall"

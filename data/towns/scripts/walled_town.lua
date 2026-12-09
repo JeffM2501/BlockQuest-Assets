@@ -16,6 +16,8 @@
 --   farms_per_house farm parts wanted per house (default 1/6), at least farms_min (default 4):
 --                   bigger towns get more farms. They go along the main roads outside the wall,
 --                   then along a farm track that runs around the outside of the wall.
+--   signs           false: no signposts. Otherwise a town_sign stands by each main road where it
+--                   leaves the town, facing travellers coming in (the client writes the name on it)
 local T = require("townlib")
 
 local function layout(ctx)
@@ -50,6 +52,19 @@ local function layout(ctx)
     W = T.road(ctx, cx - mh - 1, cz, cx - edge, cz, 4, road),
     E = T.road(ctx, cx + mh + 1, cz, cx + edge, cz, 4, road),
   }
+  -- 3b. Signposts: one by each main road near the edge of the town, on the right of a traveller
+  -- coming in and facing them. The client writes the town's name on the board (docs/TOWNS.md).
+  if P.signs ~= false and ctx.part("town_sign") then
+    for _, s in ipairs({ { "N", 0, -1 }, { "E", 1, 0 }, { "S", 0, 1 }, { "W", -1, 0 } }) do
+      local dir, ox, oz = s[1], s[2], s[3]
+      local rx, rz = oz, -ox -- the traveller's right, walking in
+      for back = 0, 8, 2 do  -- nudged inwards where the edge is too steep
+        local d = edge - 3 - back
+        if ctx.place({ part = "town_sign", x = cx + ox * d + rx * 5, z = cz + oz * d + rz * 5, rot = ctx.facing(dir), gap = 0 }) then break end
+      end
+    end
+  end
+
   local ringRoads = {}
   for _, off in ipairs(rings) do
     local r = mh + off

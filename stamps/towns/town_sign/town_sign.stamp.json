@@ -1,0 +1,37 @@
+{
+  "id": "town_sign",
+  "type": "town_part",
+  "size": [5, 6, 1],
+  "anchor": [2, 1, 0],
+  "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "civic", "tags": ["sign"] },
+  "palette": {
+    ".": "air",
+    "#": "cobblestone",
+    "A": "stripped_log",
+    "B": "beech_planks",
+    "D": {"block": "planks_dark", "shape": "partial", "height": 1}
+  },
+  "layers": [
+    [
+      "#   #"
+    ],
+    [
+      "A...A"
+    ],
+    [
+      "A...A"
+    ],
+    [
+      "BBBBB"
+    ],
+    [
+      "BBBBB"
+    ],
+    [
+      "DDDDD"
+    ]
+  ]
+}
