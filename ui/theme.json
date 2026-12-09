@@ -79,8 +79,8 @@
     "good":       { "font": "small", "text": "good" },
     "bad":        { "font": "small", "text": "bad" },
     "menu_item":  { "frame_hover": "button_hover", "padding": [10, 3, 18, 4], "font": "small" },
-    "toast":      { "frame": "tooltip", "padding": [12, 6, 12, 7] },
-    "toast_error": { "frame": "tooltip", "padding": [12, 6, 12, 7], "text": "#FF9A8A" },
+    "toast":      { "frame": "tooltip", "padding": [16, 10, 16, 11] },
+    "toast_error": { "frame": "tooltip", "padding": [16, 10, 16, 11], "text": "#FF9A8A" },
     "status":     { "frame": "slot", "padding": 2, "font": "small" }
   }
 }
