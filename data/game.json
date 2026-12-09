@@ -14,6 +14,16 @@
     "hang_per_second": 6,
     "recover_fraction": 0.2
   },
+  "wandering_mobs": {
+    "per_player": 6,
+    "spawn_min": 28,
+    "spawn_max": 64,
+    "despawn": 112,
+    "interval": 6,
+    "town_margin": 48,
+    "roam": 12,
+    "cave_depth": 8
+  },
   "network": {
     "aoi_radius": 128,
     "snapshot_budget_bytes": 1100,

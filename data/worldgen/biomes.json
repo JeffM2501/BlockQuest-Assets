@@ -7,7 +7,17 @@
       "tree_density": 0.002, "lake_weight": 1.2, "stream_weight": 1.0,
       "neighbors": [],
       "stream_width": 1.6, "stream_depth": 2, "stream_max_length": 400,
-      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0
+      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
+      "mobs": { "density": 1.0,
+        "surface": [
+          { "creature": "wolf", "weight": 3, "count": [1, 3] },
+          { "creature": "bandit", "weight": 1, "count": [1, 2] },
+          { "creature": "bandit_archer", "weight": 1 }
+        ],
+        "cave": [
+          { "creature": "skeleton", "weight": 3, "count": [1, 2] },
+          { "creature": "brute", "weight": 1 }
+        ] }
     },
     {
       "name": "forest", "climate": [0.05, 0.55], "map_color": "#3F7F3A",
@@ -16,7 +26,16 @@
       "tree_density": 0.025, "lake_weight": 1.3, "stream_weight": 1.2,
       "neighbors": [],
       "stream_depth": 2,
-      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0
+      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
+      "mobs": { "density": 1.2,
+        "surface": [
+          { "creature": "wolf", "weight": 5, "count": [2, 3] },
+          { "creature": "bandit", "weight": 1, "count": [1, 2] }
+        ],
+        "cave": [
+          { "creature": "skeleton", "weight": 2, "count": [1, 2] },
+          { "creature": "brute", "weight": 1 }
+        ] }
     },
     {
       "name": "hills", "climate": [-0.3, 0.15], "map_color": "#7FA35A",
@@ -24,7 +43,18 @@
       "surface": "grass", "subsurface": "dirt", "subsurface_depth": 2,
       "tree_density": 0.006, "lake_weight": 0.8, "stream_weight": 1.4,
       "neighbors": [],
-      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0
+      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
+      "mobs": { "density": 1.0,
+        "surface": [
+          { "creature": "wolf", "weight": 3, "count": [2, 3] },
+          { "creature": "bandit", "weight": 2, "count": [1, 3] },
+          { "creature": "bandit_archer", "weight": 1 }
+        ],
+        "cave": [
+          { "creature": "skeleton", "weight": 3, "count": [1, 2] },
+          { "creature": "skeleton_archer", "weight": 1 },
+          { "creature": "brute", "weight": 1 }
+        ] }
     },
     {
       "name": "desert", "climate": [0.75, -0.55], "map_color": "#E2CC8C",
@@ -32,7 +62,17 @@
       "surface": "sand", "subsurface": "sandstone", "subsurface_depth": 4,
       "tree_density": 0, "lake_weight": 0, "stream_weight": 0,
       "neighbors": ["plains", "hills", "mountains"],
-      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0
+      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
+      "mobs": { "density": 0.7,
+        "surface": [
+          { "creature": "bandit", "weight": 3, "count": [1, 3] },
+          { "creature": "bandit_archer", "weight": 2 },
+          { "creature": "skeleton", "weight": 1, "count": [1, 2] }
+        ],
+        "cave": [
+          { "creature": "skeleton", "weight": 3, "count": [1, 2] },
+          { "creature": "bone_mage", "weight": 1 }
+        ] }
     },
     {
       "name": "mountains", "climate": [-0.55, -0.5], "map_color": "#9C9C9C",
@@ -41,7 +81,19 @@
       "tree_density": 0, "lake_weight": 0.3, "stream_weight": 1.0,
       "neighbors": [],
       "stream_width": 0.8, "stream_max_length": 200,
-      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0
+      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
+      "mobs": { "density": 0.8,
+        "surface": [
+          { "creature": "wolf", "weight": 2, "count": [1, 2] },
+          { "creature": "skeleton", "weight": 2, "count": [1, 2] },
+          { "creature": "skeleton_archer", "weight": 1 }
+        ],
+        "cave": [
+          { "creature": "skeleton", "weight": 2, "count": [1, 3] },
+          { "creature": "skeleton_archer", "weight": 1 },
+          { "creature": "bone_mage", "weight": 1 },
+          { "creature": "brute", "weight": 1 }
+        ] }
     },
     {
       "name": "snow", "climate": [-0.85, 0.55], "map_color": "#E8EEF4",
@@ -49,7 +101,16 @@
       "surface": "snow", "subsurface": "dirt", "subsurface_depth": 2,
       "tree_density": 0.008, "tree_log": "pine_log", "tree_leaves": "spruce_leaves", "lake_weight": 0.5, "stream_weight": 0.8,
       "neighbors": ["forest", "hills", "mountains"],
-      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0
+      "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
+      "mobs": { "density": 0.8,
+        "surface": [
+          { "creature": "wolf", "weight": 4, "count": [2, 4] },
+          { "creature": "skeleton", "weight": 1 }
+        ],
+        "cave": [
+          { "creature": "skeleton", "weight": 2, "count": [1, 2] },
+          { "creature": "bone_mage", "weight": 1 }
+        ] }
     }
   ]
 }
