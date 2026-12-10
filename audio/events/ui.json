@@ -3,6 +3,8 @@
     "ui.click":    { "sound": "sfx/ui_click.wav", "volume": 0.5, "pitch": [0.97, 1.03], "bus": "ui", "cooldown": 0.03 },
     "ui.error":    { "sound": "sfx/ui_error.wav", "volume": 0.6, "bus": "ui", "cooldown": 0.25 },
     "ui.notify":   { "sound": "sfx/ui_notify.wav", "volume": 0.6, "bus": "ui", "cooldown": 0.5 },
-    "chat.whisper": { "sound": "sfx/ui_notify.wav", "volume": 0.5, "pitch": 1.12, "bus": "ui", "cooldown": 1.0 }
+    "chat.whisper": { "sound": "sfx/ui_notify.wav", "volume": 0.5, "pitch": 1.12, "bus": "ui", "cooldown": 1.0 },
+    "quest.offer":  { "sound": "sfx/ui_notify.wav", "volume": 0.5, "pitch": 0.9, "bus": "ui", "cooldown": 0.5 },
+    "quest.complete": { "sound": "sfx/levelup.wav", "volume": 0.6, "pitch": 1.15, "bus": "ui", "cooldown": 1.0 }
   }
 }

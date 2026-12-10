@@ -1,0 +1,18 @@
+{
+  "name": "quest",
+  "layer": 4,
+  "root": { "id": "quest", "type": "window", "style": "parchment", "anchor": "top", "offset": [0, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "scroll-unfurled", "color": "#7A4E1C" },
+        { "id": "quest.giver", "type": "label", "style": "title", "color": "#3A2A18", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "quest.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Goodbye (Esc)" } ] },
+      { "id": "quest.choices", "type": "panel", "stack": "column", "spacing": 3 },
+      { "id": "quest.body", "type": "list", "stack": "column", "spacing": 6, "min": [460, 0], "max": [480, 360] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "id": "quest.accept", "type": "button", "style": "button", "text": "Accept", "size": [110, 0] },
+        { "id": "quest.complete", "type": "button", "style": "button", "text": "Complete", "size": [110, 0] },
+        { "id": "quest.trade", "type": "button", "style": "button", "text": "Trade", "size": [110, 0], "tooltip": "See what they sell" },
+        { "id": "quest.decline", "type": "button", "style": "button", "text": "Goodbye", "size": [110, 0] } ] } ] } ] }
+}

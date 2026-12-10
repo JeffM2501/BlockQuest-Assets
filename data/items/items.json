@@ -37,6 +37,7 @@
     { "id": "campfire_kit", "icon": "campfire", "name": "Campfire Kit", "category": "prop", "place_block": "campfire",  "max_stack": 8, "color": "#E0662A" },
     { "id": "lantern_kit", "icon": "lantern-flame",  "name": "Lantern",      "category": "prop", "place_block": "lantern",   "max_stack": 8, "color": "#FFE7A0" },
     { "id": "wolf_pelt", "icon": "pawprint", "name": "Wolf Pelt", "category": "material", "color": "#7B7F86" },
-    { "id": "wolf_leather", "icon": "hood", "name": "Wolf Leather", "category": "refined", "color": "#5E5A55" }
+    { "id": "wolf_leather", "icon": "hood", "name": "Wolf Leather", "category": "refined", "color": "#5E5A55" },
+    { "id": "weathered_letter", "icon": "scroll-unfurled", "name": "Weathered Letter", "category": "misc", "max_stack": 1, "color": "#E8D9B0" }
   ]
 }

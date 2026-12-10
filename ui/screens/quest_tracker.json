@@ -1,0 +1,7 @@
+{
+  "name": "quest_tracker",
+  "layer": 0,
+  "root": { "type": "panel", "children": [
+    { "id": "qt", "type": "panel", "style": "hud", "anchor": "right", "offset": [-12, -40], "pass_through": true, "visible": false, "children": [
+      { "id": "qt.list", "type": "panel", "stack": "column", "spacing": 3 } ] } ] }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "quests",
+  "layer": 2,
+  "root": { "id": "quests", "type": "window", "style": "window", "anchor": "top", "offset": [0, 90], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "book", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Quests" },
+        { "id": "quests.count", "type": "label", "style": "muted", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "quests.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (J)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 14, "align": "start", "children": [
+        { "id": "quests.list", "type": "list", "stack": "column", "spacing": 3, "min": [230, 300], "max": [240, 420] },
+        { "id": "quests.detail", "type": "list", "stack": "column", "spacing": 6, "min": [400, 300], "max": [420, 420] } ] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "id": "quests.abandon", "type": "button", "style": "button", "text": "Abandon", "size": [120, 0], "tooltip": "Drop this quest (its progress is lost)" } ] } ] } ] }
+}
