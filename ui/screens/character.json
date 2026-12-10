@@ -8,5 +8,9 @@
         { "type": "label", "style": "title", "text": "Character" },
         { "type": "spacer", "fill": "w" },
         { "id": "char.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (P)" } ] },
-      { "id": "char.body", "type": "panel", "stack": "column", "spacing": 6, "min": [520, 0] } ] } ] }
+      { "type": "panel", "stack": "row", "spacing": 16, "align": "start", "children": [
+        { "id": "char.body", "type": "list", "stack": "column", "spacing": 6, "min": [520, 0], "max": [540, 470] },
+        { "type": "panel", "stack": "column", "spacing": 6, "align": "center", "children": [
+          { "id": "char.portrait", "type": "image", "size": [128, 128], "tooltip": "Your face, as you change it" },
+          { "id": "char.look", "type": "list", "stack": "column", "spacing": 6, "min": [370, 0], "max": [390, 330] } ] } ] } ] } ] }
 }

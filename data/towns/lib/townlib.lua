@@ -123,35 +123,99 @@ end
 -- A square wall from (x1, z1) to (x2, z2) (the corner towers' centres), gates in the middle of
 -- the sides listed in `gates` (e.g. { N = true, S = true }). Pieces sit edge to edge (gap 0);
 -- each levels its own ground, so the wall steps over hills. Returns the gate positions by side.
+--
+-- The rampart walk is kept walkable all the way round. Wall pieces, gatehouses and towers all
+-- meet the walk on the same layer (the gatehouse and the towers have ramps up from it), so a
+-- piece is placed at most WALL_STEP above or below the piece, gatehouse or tower beside it: a
+-- step a player climbs without jumping. Where the ground climbs faster than that, long pieces
+-- are split into shorter ones, which may each step again.
+local WALL_STEP = 2
+local WALL_SPLIT = { [12] = { 6, 6 }, [6] = { 3, 3 }, [3] = { 1, 1, 1 } }
+
 function T.wall_ring(ctx, x1, z1, x2, z2, gates, extra)
   local tw = ctx.size("wall_tower")            -- the corner tower's side
   local gateW = ctx.size("wall_gate")          -- the gatehouse's length along the wall
   local opts = merged({ gap = 0, max_slope = 14 }, extra)
   local out = {}
-  for _, c in ipairs({ { x1, z1 }, { x2, z1 }, { x1, z2 }, { x2, z2 } }) do
-    ctx.place(merged({ part = "wall_tower", x = c[1], z = c[2], rot = 0 }, opts))
+  -- The towers, turned so their ramp sides (east and south as authored) face the two walls.
+  local towerY = {}
+  for _, c in ipairs({ { x1, z1, "S" }, { x2, z1, "W" }, { x1, z2, "E" }, { x2, z2, "N" } }) do
+    local t = ctx.place(merged({ part = "wall_tower", x = c[1], z = c[2], rot = ctx.facing(c[3]) }, opts))
+    if t then towerY[c[1] .. "," .. c[2]] = t.y end
   end
-  -- Fill [a, b] along one side with wall pieces of 12, 6, 3 and 1.
-  local function run(side, a, b, line)
+  -- Fill [a, b] along one side with wall pieces of 12, 6, 3 and 1, between neighbours standing
+  -- at yA (before a) and yB (after b); nil where there is none.
+  local function run(side, a, b, line, yA, yB)
     local along = side == "N" or side == "S"
-    local rot = along and 0 or 1
-    while a <= b do
-      local placed = false
-      for _, len in ipairs({ 12, 6, 3, 1 }) do
-        if b - a + 1 >= len then
-          local x, z
-          if along then x, z = a + len // 2, line else x, z = line, a + len // 2 end
-          if ctx.place(merged({ part = "wall_" .. len, x = x, z = z, rot = rot }, opts)) then
-            a = a + len
-            placed = true
-            break
-          end
+    local function call(at, len, y)
+      local t = { part = "wall_" .. len, rot = along and 0 or 1, y = y }
+      if along then t.x, t.z = at + len // 2, line else t.x, t.z = line, at + len // 2 end
+      return merged(t, opts)
+    end
+    local function natural(at, len)
+      local avg
+      if along then avg = ctx.ground(at, line - 1, at + len - 1, line + 1)
+      else avg = ctx.ground(line - 1, at, line + 1, at + len - 1) end
+      return math.floor(avg + 0.5)
+    end
+    -- Lay the pieces out; one that can't go anywhere leaves a breach, which splits the run.
+    local groups, cur, at = {}, nil, a
+    while at <= b do
+      local len
+      for _, l in ipairs({ 12, 6, 3, 1 }) do
+        if b - at + 1 >= l and ctx.fits(call(at, l)) then len = l break end
+      end
+      if len then
+        if not cur then
+          cur = { pieces = {}, from = at == a and yA or nil }
+          groups[#groups + 1] = cur
+        end
+        cur.pieces[#cur.pieces + 1] = { at = at, len = len }
+        cur.to = at + len - 1 == b and yB or nil
+        at = at + len
+      else
+        cur = nil
+        at = at + 1                         -- too steep or blocked: leave a breach
+      end
+    end
+    for _, g in ipairs(groups) do
+      -- Enough pieces to climb from one end to the other a step at a time.
+      while g.from and g.to and math.abs(g.from - g.to) > WALL_STEP * (#g.pieces + 1) do
+        local best
+        for i, p in ipairs(g.pieces) do
+          if p.len > 1 and (not best or p.len > g.pieces[best].len) then best = i end
+        end
+        if not best then break end
+        local p = table.remove(g.pieces, best)
+        local o = p.at
+        for k, l in ipairs(WALL_SPLIT[p.len]) do
+          table.insert(g.pieces, best + k - 1, { at = o, len = l })
+          o = o + l
         end
       end
-      if not placed then a = a + 1 end      -- too steep or blocked: leave a breach
+      -- Each piece as near its own ground as the step to its neighbours, and the room left to
+      -- reach the far end, allow.
+      local n, prev = #g.pieces, g.from
+      for i, p in ipairs(g.pieces) do
+        local lo, hi = -math.huge, math.huge
+        if g.from then lo, hi = g.from - WALL_STEP * i, g.from + WALL_STEP * i end
+        if g.to then
+          lo = math.max(lo, g.to - WALL_STEP * (n + 1 - i))
+          hi = math.min(hi, g.to + WALL_STEP * (n + 1 - i))
+        end
+        if prev then
+          lo = math.max(lo, prev - WALL_STEP)
+          hi = math.min(hi, prev + WALL_STEP)
+        end
+        local y = natural(p.at, p.len)
+        if lo <= hi then y = math.min(math.max(y, lo), hi)
+        else y = math.min(math.max(y, prev - WALL_STEP), prev + WALL_STEP) end
+        prev = y
+        ctx.place(call(p.at, p.len, y))
+      end
     end
   end
-  local function side(name, a, b, line)
+  local function side(name, a, b, line, ya, yb)
     local inner_a, inner_b = a + tw // 2 + 1, b - tw // 2 - 1
     if gates[name] then
       local mid = (a + b) // 2
@@ -160,17 +224,18 @@ function T.wall_ring(ctx, x1, z1, x2, z2, gates, extra)
       local g = ctx.place(merged({ part = "wall_gate", x = x, z = z, rot = ctx.facing(name) }, opts))
       if g then
         out[name] = { x = x, z = z, y = g.y }
-        run(name, inner_a, mid - gateW // 2 - 1, line)
-        run(name, mid + gateW // 2 + 1, inner_b, line)
+        run(name, inner_a, mid - gateW // 2 - 1, line, ya, g.y)
+        run(name, mid + gateW // 2 + 1, inner_b, line, g.y, yb)
         return
       end
     end
-    run(name, inner_a, inner_b, line)
+    run(name, inner_a, inner_b, line, ya, yb)
   end
-  side("N", x1, x2, z1)
-  side("S", x1, x2, z2)
-  side("W", z1, z2, x1)
-  side("E", z1, z2, x2)
+  local function ty(x, z) return towerY[x .. "," .. z] end
+  side("N", x1, x2, z1, ty(x1, z1), ty(x2, z1))
+  side("S", x1, x2, z2, ty(x1, z2), ty(x2, z2))
+  side("W", z1, z2, x1, ty(x1, z1), ty(x1, z2))
+  side("E", z1, z2, x2, ty(x2, z1), ty(x2, z2))
   return out
 end
 

@@ -1,0 +1,779 @@
+{
+  "target_faces": {
+    "head_front": {
+      "node": "head",
+      "face": 5
+    },
+    "head_back": {
+      "node": "head",
+      "face": 4
+    },
+    "head_top": {
+      "node": "head",
+      "face": 2
+    },
+    "head_side_r": {
+      "node": "head",
+      "face": 0
+    },
+    "head_side_l": {
+      "node": "head",
+      "face": 1
+    }
+  },
+  "species": {
+    "humanoid": {
+      "skin_palette": [
+        "#F4CCA8",
+        "#E0B48C",
+        "#C89268",
+        "#9E6A45",
+        "#6E462C"
+      ],
+      "hair_palette": [
+        "#6B4326",
+        "#D9B258",
+        "#A44628",
+        "#2B2932",
+        "#C9CED6",
+        "#506488"
+      ],
+      "eye_palette": [
+        "#4E392C",
+        "#3E78B8",
+        "#488C4A",
+        "#7A6A42",
+        "#8E58C8"
+      ],
+      "accent_palette": [
+        "#383A44",
+        "#B84236",
+        "#3E6AA8",
+        "#488246",
+        "#D4AE48",
+        "#8A4EC8"
+      ],
+      "base_skin": [
+        {
+          "id": "human_smooth",
+          "name": "Smooth",
+          "tint": "skin",
+          "faces": {
+            "head_front": "layers/skin/human_front",
+            "head_top": "layers/skin/human_top",
+            "head_side_l": "layers/skin/human_side",
+            "head_side_r": "layers/skin/human_side",
+            "head_back": "layers/skin/human_back"
+          }
+        }
+      ],
+      "complexion": [
+        {
+          "id": "freckles",
+          "name": "Freckles",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/freckles"
+          }
+        },
+        {
+          "id": "rosy",
+          "name": "Rosy Cheeks",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/rosy"
+          }
+        },
+        {
+          "id": "weathered",
+          "name": "Weathered",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/weathered"
+          }
+        },
+        {
+          "id": "dirt",
+          "name": "Trail Grime",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/dirt"
+          }
+        }
+      ],
+      "marking": [
+        {
+          "id": "scar_cheek",
+          "name": "Cheek Scar",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/marking/scar_cheek"
+          }
+        },
+        {
+          "id": "scar_eye",
+          "name": "Eye Scar",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/marking/scar_eye"
+          }
+        },
+        {
+          "id": "warpaint_stripes",
+          "name": "War Stripes",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/marking/warpaint_stripes"
+          }
+        },
+        {
+          "id": "arcane_rune",
+          "name": "Arcane Rune",
+          "tint": "accent",
+          "blend": "additive",
+          "faces": {
+            "head_front": "layers/marking/arcane_rune"
+          }
+        }
+      ],
+      "eyes": [
+        {
+          "id": "determined",
+          "name": "Determined",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/determined_sclera",
+              "tintable": "layers/eyes/determined_iris"
+            }
+          }
+        },
+        {
+          "id": "cheerful",
+          "name": "Cheerful",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/cheerful_sclera",
+              "tintable": "layers/eyes/cheerful_iris"
+            }
+          }
+        },
+        {
+          "id": "stern",
+          "name": "Stern",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/stern_sclera",
+              "tintable": "layers/eyes/stern_iris"
+            }
+          }
+        },
+        {
+          "id": "wide",
+          "name": "Wide",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/wide_sclera",
+              "tintable": "layers/eyes/wide_iris"
+            }
+          }
+        },
+        {
+          "id": "squint",
+          "name": "Rogue Squint",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/squint_sclera",
+              "tintable": "layers/eyes/squint_iris"
+            }
+          }
+        }
+      ],
+      "brows": [
+        {
+          "id": "classic",
+          "name": "Classic",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/classic"
+          }
+        },
+        {
+          "id": "thick",
+          "name": "Thick",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/thick"
+          }
+        },
+        {
+          "id": "arched",
+          "name": "Arched",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/arched"
+          }
+        },
+        {
+          "id": "furrowed",
+          "name": "Furrowed",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/furrowed"
+          }
+        },
+        {
+          "id": "thin",
+          "name": "Thin",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/thin"
+          }
+        }
+      ],
+      "mouth": [
+        {
+          "id": "neutral",
+          "name": "Neutral",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/neutral"
+          }
+        },
+        {
+          "id": "smile",
+          "name": "Smile",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/smile"
+          }
+        },
+        {
+          "id": "smirk",
+          "name": "Smirk",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/smirk"
+          }
+        },
+        {
+          "id": "grim",
+          "name": "Grim",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/grim"
+          }
+        },
+        {
+          "id": "scowl",
+          "name": "Scowl",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/scowl"
+          }
+        }
+      ],
+      "facial_hair": [
+        {
+          "id": "stubble",
+          "name": "Stubble",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/stubble_front"
+          }
+        },
+        {
+          "id": "mustache",
+          "name": "Mustache",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/mustache_front"
+          }
+        },
+        {
+          "id": "goatee",
+          "name": "Goatee",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/goatee_front"
+          }
+        },
+        {
+          "id": "full_beard",
+          "name": "Full Beard",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/full_beard_front",
+            "head_side_l": "layers/facial_hair/full_beard_side",
+            "head_side_r": "layers/facial_hair/full_beard_side"
+          }
+        },
+        {
+          "id": "elder_beard",
+          "name": "Elder Beard",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/elder_beard_front",
+            "head_side_l": "layers/facial_hair/elder_beard_side",
+            "head_side_r": "layers/facial_hair/elder_beard_side"
+          }
+        }
+      ],
+      "hair": [
+        {
+          "id": "bangs",
+          "name": "Layered Bangs",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/bangs_front",
+            "head_top": "layers/hair/bangs_top",
+            "head_side_l": "layers/hair/bangs_side",
+            "head_side_r": "layers/hair/bangs_side",
+            "head_back": "layers/hair/bangs_back"
+          }
+        },
+        {
+          "id": "spiky",
+          "name": "Spiky",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/spiky_front",
+            "head_top": "layers/hair/spiky_top",
+            "head_side_l": "layers/hair/spiky_side",
+            "head_side_r": "layers/hair/spiky_side",
+            "head_back": "layers/hair/spiky_back"
+          }
+        },
+        {
+          "id": "side_sweep",
+          "name": "Side Sweep",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/side_sweep_front",
+            "head_top": "layers/hair/side_sweep_top",
+            "head_side_l": "layers/hair/side_sweep_side",
+            "head_side_r": "layers/hair/side_sweep_side",
+            "head_back": "layers/hair/side_sweep_back"
+          }
+        },
+        {
+          "id": "bob",
+          "name": "Framed Bob",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/bob_front",
+            "head_top": "layers/hair/bob_top",
+            "head_side_l": "layers/hair/bob_side",
+            "head_side_r": "layers/hair/bob_side",
+            "head_back": "layers/hair/bob_back"
+          }
+        },
+        {
+          "id": "scholar",
+          "name": "Scholar Part",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/scholar_front",
+            "head_top": "layers/hair/scholar_top",
+            "head_side_l": "layers/hair/scholar_side",
+            "head_side_r": "layers/hair/scholar_side",
+            "head_back": "layers/hair/scholar_back"
+          }
+        },
+        {
+          "id": "mohawk",
+          "name": "Mohawk",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/mohawk_front",
+            "head_top": "layers/hair/mohawk_top",
+            "head_side_l": "layers/hair/mohawk_side",
+            "head_side_r": "layers/hair/mohawk_side",
+            "head_back": "layers/hair/mohawk_back"
+          }
+        },
+        {
+          "id": "shaved",
+          "name": "Buzz Cut",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/shaved_front",
+            "head_top": "layers/hair/shaved_top",
+            "head_side_l": "layers/hair/shaved_side",
+            "head_side_r": "layers/hair/shaved_side",
+            "head_back": "layers/hair/shaved_back"
+          }
+        },
+        {
+          "id": "bald",
+          "name": "Bald",
+          "faces": {}
+        }
+      ],
+      "accessory": [
+        {
+          "id": "glasses_round",
+          "name": "Round Glasses",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/accessories/glasses_round_front",
+            "head_side_l": "layers/accessories/glasses_round_side",
+            "head_side_r": "layers/accessories/glasses_round_side"
+          }
+        },
+        {
+          "id": "glasses_square",
+          "name": "Square Glasses",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/accessories/glasses_square_front",
+            "head_side_l": "layers/accessories/glasses_square_side",
+            "head_side_r": "layers/accessories/glasses_square_side"
+          }
+        },
+        {
+          "id": "monocle",
+          "name": "Gold Monocle",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/accessories/monocle_front"
+          }
+        },
+        {
+          "id": "eyepatch_l",
+          "name": "Eyepatch",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/accessories/eyepatch_l_front",
+            "head_side_l": "layers/accessories/eyepatch_l_side",
+            "head_side_r": "layers/accessories/eyepatch_l_side"
+          }
+        },
+        {
+          "id": "bandana_mask",
+          "name": "Outlaw Mask",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/accessories/bandana_mask_front",
+            "head_side_l": "layers/accessories/bandana_mask_side",
+            "head_side_r": "layers/accessories/bandana_mask_side"
+          }
+        },
+        {
+          "id": "headband",
+          "name": "Headband",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/accessories/headband_front",
+            "head_side_l": "layers/accessories/headband_side",
+            "head_side_r": "layers/accessories/headband_side",
+            "head_back": "layers/accessories/headband_side"
+          }
+        },
+        {
+          "id": "circlet",
+          "name": "Circlet",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/accessories/circlet_front",
+            "head_side_l": "layers/accessories/circlet_side",
+            "head_side_r": "layers/accessories/circlet_side"
+          }
+        }
+      ]
+    },
+    "brute": {
+      "skin_palette": [
+        "#7A9A50",
+        "#62823E",
+        "#8A9C5A",
+        "#5A7044"
+      ],
+      "hair_palette": [
+        "#2B2624",
+        "#4A3628",
+        "#5E5852"
+      ],
+      "eye_palette": [
+        "#E84832",
+        "#F2A838",
+        "#E6DE62"
+      ],
+      "accent_palette": [
+        "#E8E2D6",
+        "#C84232",
+        "#383430"
+      ],
+      "base_skin": [
+        {
+          "id": "brute_rough",
+          "name": "Brute",
+          "tint": "skin",
+          "faces": {
+            "head_front": "layers/skin/brute_front",
+            "head_top": "layers/skin/brute_top",
+            "head_side_l": "layers/skin/brute_side",
+            "head_side_r": "layers/skin/brute_side",
+            "head_back": "layers/skin/brute_back"
+          }
+        }
+      ],
+      "complexion": [
+        {
+          "id": "dirt",
+          "name": "Grime",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/dirt"
+          }
+        }
+      ],
+      "marking": [
+        {
+          "id": "warpaint_ash",
+          "name": "Ash Warpaint",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/marking/warpaint_ash"
+          }
+        },
+        {
+          "id": "warpaint_stripes",
+          "name": "War Stripes",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/marking/warpaint_stripes"
+          }
+        },
+        {
+          "id": "scar_eye",
+          "name": "Battle Scar",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/marking/scar_eye"
+          }
+        }
+      ],
+      "eyes": [
+        {
+          "id": "brute",
+          "name": "Fierce",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/brute_sclera",
+              "tintable": "layers/eyes/brute_iris"
+            }
+          }
+        }
+      ],
+      "brows": [
+        {
+          "id": "furrowed",
+          "name": "Furrowed",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/furrowed"
+          }
+        }
+      ],
+      "mouth": [
+        {
+          "id": "tusks",
+          "name": "Tusks",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/tusks"
+          }
+        },
+        {
+          "id": "scowl",
+          "name": "Snarl",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/scowl"
+          }
+        }
+      ],
+      "facial_hair": [
+        {
+          "id": "stubble",
+          "name": "Stubble",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/stubble_front"
+          }
+        }
+      ],
+      "hair": [
+        {
+          "id": "bald",
+          "name": "Bald",
+          "faces": {}
+        },
+        {
+          "id": "mohawk",
+          "name": "Mohawk",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/mohawk_front",
+            "head_top": "layers/hair/mohawk_top",
+            "head_side_l": "layers/hair/mohawk_side",
+            "head_side_r": "layers/hair/mohawk_side",
+            "head_back": "layers/hair/mohawk_back"
+          }
+        },
+        {
+          "id": "shaved",
+          "name": "Shaved",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/hair/shaved_front",
+            "head_top": "layers/hair/shaved_top",
+            "head_side_l": "layers/hair/shaved_side",
+            "head_side_r": "layers/hair/shaved_side",
+            "head_back": "layers/hair/shaved_back"
+          }
+        }
+      ],
+      "accessory": [
+        {
+          "id": "headband",
+          "name": "War Band",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/accessories/headband_front",
+            "head_side_l": "layers/accessories/headband_side",
+            "head_side_r": "layers/accessories/headband_side",
+            "head_back": "layers/accessories/headband_side"
+          }
+        },
+        {
+          "id": "eyepatch_l",
+          "name": "Eyepatch",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/accessories/eyepatch_l_front",
+            "head_side_l": "layers/accessories/eyepatch_l_side",
+            "head_side_r": "layers/accessories/eyepatch_l_side"
+          }
+        }
+      ]
+    },
+    "skeleton": {
+      "skin_palette": [
+        "#DED6BE",
+        "#C8BE9E",
+        "#C4D2B4",
+        "#B8B0DE"
+      ],
+      "hair_palette": [
+        "#585460"
+      ],
+      "eye_palette": [
+        "#2A2428",
+        "#9B64F5",
+        "#6CF0D8",
+        "#F0A840"
+      ],
+      "accent_palette": [
+        "#9B64F5",
+        "#6CF0D8",
+        "#7E3A32"
+      ],
+      "base_skin": [
+        {
+          "id": "skull_bone",
+          "name": "Bone",
+          "tint": "skin",
+          "faces": {
+            "head_front": "layers/skin/skeleton_front",
+            "head_top": "layers/skin/skeleton_top",
+            "head_side_l": "layers/skin/skeleton_side",
+            "head_side_r": "layers/skin/skeleton_side",
+            "head_back": "layers/skin/skeleton_back"
+          }
+        }
+      ],
+      "complexion": [
+        {
+          "id": "crypt_moss",
+          "name": "Crypt Moss",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/crypt_moss"
+          }
+        }
+      ],
+      "marking": [
+        {
+          "id": "skull_crack",
+          "name": "Cranial Crack",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/marking/skull_crack"
+          }
+        },
+        {
+          "id": "arcane_rune",
+          "name": "Arcane Brand",
+          "tint": "accent",
+          "blend": "additive",
+          "faces": {
+            "head_front": "layers/marking/arcane_rune"
+          }
+        }
+      ],
+      "eyes": [
+        {
+          "id": "skull",
+          "name": "Hollow Sockets",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/skull_sclera",
+              "tintable": "layers/eyes/skull_iris"
+            }
+          }
+        }
+      ],
+      "brows": [],
+      "mouth": [
+        {
+          "id": "skull_teeth",
+          "name": "Grin",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/skull_teeth"
+          }
+        }
+      ],
+      "facial_hair": [],
+      "hair": [],
+      "accessory": [
+        {
+          "id": "headband",
+          "name": "Tattered Band",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/accessories/headband_front",
+            "head_side_l": "layers/accessories/headband_side",
+            "head_side_r": "layers/accessories/headband_side",
+            "head_back": "layers/accessories/headband_side"
+          }
+        }
+      ]
+    }
+  }
+}
