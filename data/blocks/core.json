@@ -206,6 +206,9 @@
     { "id": 85, "name": "gate", "debug_color": "#9A7A50", "render": "model", "model": "props/gate", "connect": { "group": "fence" },
       "toggle": { "to": "gate_open", "revert_seconds": 8, "hint": "open the gate" } },
     { "id": 86, "name": "gate_open", "debug_color": "#9A7A50", "solid": false, "render": "model", "model": "props/gate_open", "connect": { "group": "fence" },
-      "toggle": { "to": "gate", "hint": "close the gate" } }
+      "toggle": { "to": "gate", "hint": "close the gate" } },
+    { "id": 87, "name": "alchemy_table", "debug_color": "#4F8A6A", "tint_noise": 0.05, "allow_partial": false, "allow_ramp": false,
+      "textures": { "top": "slate_tiles", "sides": "workbench_side", "bottom": "oak_planks" },
+      "light": { "color": [0.5, 1.0, 0.7], "radius": 5.0, "intensity": 0.9, "flicker": 0.1 } }
   ]
 }

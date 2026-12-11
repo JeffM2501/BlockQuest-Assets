@@ -7,6 +7,7 @@
   "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
   "markers": [
     { "type": "npc_anchor", "pos": [7, 1, 3], "tag": "guildmaster_npc" },
+    { "type": "npc_anchor", "pos": [11, 1, 5], "tag": "banker" },
     { "type": "loot_chest", "pos": [12, 1, 2], "tag": "loot_outpost_t1" }
   ],
   "town": { "district": "guild", "tags": ["guild", "adventurers"] },

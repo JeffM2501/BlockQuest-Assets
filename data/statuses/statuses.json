@@ -48,6 +48,8 @@
       "description": "Climbing costs half the stamina." },
     { "id": "endurance", "name": "Endurance", "harmful": false, "duration": 20, "flat": { "max_stamina": 30 },
       "percent": { "sprint_cost": -0.3 }, "color": "#D09050",
-      "description": "30 more stamina, and sprinting costs 30% less." }
+      "description": "30 more stamina, and sprinting costs 30% less." },
+    { "id": "well_fed", "name": "Well Fed", "harmful": false, "duration": 600, "flat": { "max_health": 20, "mana_regen": 1 },
+      "color": "#D8B850", "description": "20 more health and faster mana while the meal lasts." }
   ]
 }

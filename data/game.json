@@ -8,6 +8,8 @@
   "player_model": "humanoid",
   "breath_seconds": 10,
   "day": { "minutes": 24, "start_hour": 8 },
+  "bank": { "tab_prices": [500, 2500] },
+  "durability": { "enabled": true, "death_loss": 10, "repair_rate": 0.25 },
   "stamina": {
     "sprint_per_second": 6,
     "climb_per_second": 12,

@@ -1,7 +1,8 @@
 {
   "vendors": [
+    { "id": "banker", "name": "Banker", "creature": "merchant_npc", "bank": true },
     { "id": "outpost_trader", "name": "Outpost Trader", "creature": "trader_npc",
-      "sell_rate": 0.3, "markup": 1.5, "restock_seconds": 300,
+      "sell_rate": 0.3, "markup": 1.5, "restock_seconds": 300, "repairs": true,
       "buys": ["material", "refined", "part", "gear", "prop", "misc"],
       "sells": [
         { "item": "oak_log",      "count": 8 },
@@ -18,7 +19,11 @@
         { "item": "workbench",    "price": 40 },
         { "item": "forge",        "price": 90, "stock": 3 },
         { "item": "campfire_kit", "price": 15 },
-        { "item": "lantern_kit",  "price": 12 }
+        { "item": "lantern_kit",  "price": 12 },
+        { "item": "apple",        "count": 4 },
+        { "item": "cooked_meat",  "count": 2 },
+        { "item": "linen_bandage", "count": 2 },
+        { "item": "minor_healing_potion", "stock": 6 }
       ] },
     { "id": "shrine_keeper", "name": "Shrine Keeper", "creature": "keeper_npc",
       "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
@@ -36,7 +41,7 @@
 
     { "id": "general_store", "name": "General Goods", "creature": "merchant_npc",
       "sell_rate": 0.35, "markup": 1.4, "restock_seconds": 300,
-      "buys": ["material", "refined", "part", "gear", "prop", "misc"],
+      "buys": ["material", "refined", "part", "gear", "prop", "misc", "consumable"],
       "sells": [
         { "item": "planks",       "count": 8 },
         { "item": "pine_planks",  "count": 8 },
@@ -46,10 +51,17 @@
         { "item": "coal",         "count": 8 },
         { "item": "campfire_kit", "price": 15 },
         { "item": "lantern_kit",  "price": 12 },
-        { "item": "workbench",    "price": 40 }
+        { "item": "workbench",    "price": 40 },
+        { "item": "apple",        "count": 4 },
+        { "item": "raw_meat",     "count": 2 },
+        { "item": "clay_vial",    "count": 3 },
+        { "item": "cooked_meat",  "count": 2 },
+        { "item": "linen_bandage", "count": 2 },
+        { "item": "minor_healing_potion", "stock": 10 },
+        { "item": "alchemy_table", "price": 45, "stock": 3 }
       ] },
     { "id": "metal_merchant", "name": "Ore and Ingots", "creature": "merchant_npc",
-      "sell_rate": 0.35, "markup": 1.5, "restock_seconds": 300,
+      "sell_rate": 0.35, "markup": 1.5, "restock_seconds": 300, "repairs": true,
       "buys": ["material", "refined"],
       "sells": [
         { "item": "copper_ore",   "count": 8 },
@@ -85,7 +97,7 @@
         { "item": "focus_gem",   "variant": "sapphire", "stock": 2 }
       ] },
     { "id": "smith_trainer", "name": "Master Smith", "creature": "smith_npc",
-      "sell_rate": 0.4, "markup": 1.5, "restock_seconds": 600,
+      "sell_rate": 0.4, "markup": 1.5, "restock_seconds": 600, "repairs": true,
       "buys": ["material", "refined", "part", "gear"],
       "sells": [
         { "item": "iron_ingot", "count": 4 },

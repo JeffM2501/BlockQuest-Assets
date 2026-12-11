@@ -35,6 +35,27 @@
     { "id": "rune_woodsman",   "name": "Woodsman's Rune",    "station": "runeforge",
       "inputs": [ { "item": "amethyst_shard", "count": 1 }, { "item": "pine_log", "count": 4 } ], "outputs": [ { "item": "rune_woodsman", "count": 1 } ] },
     { "id": "wolf_leather", "name": "Wolf Leather", "station": "workbench",
-      "inputs": [ { "item": "wolf_pelt", "count": 2 } ], "outputs": [ { "item": "wolf_leather", "count": 1 } ] }
+      "inputs": [ { "item": "wolf_pelt", "count": 2 } ], "outputs": [ { "item": "wolf_leather", "count": 1 } ] },
+
+    { "id": "alchemy_table", "name": "Alchemy Table", "station": "workbench",
+      "inputs": [ { "item": "planks", "count": 4 }, { "item": "clay", "count": 2 }, { "item": "wildflower", "count": 2 } ], "outputs": [ { "item": "alchemy_table", "count": 1 } ] },
+    { "id": "linen_bandage", "name": "Linen Bandage", "station": "workbench",
+      "inputs": [ { "item": "linen", "count": 1 } ], "outputs": [ { "item": "linen_bandage", "count": 2 } ] },
+    { "id": "clay_vial", "name": "Clay Vial", "station": "forge",
+      "inputs": [ { "item": "clay", "count": 2 }, { "item": "coal", "count": 1 } ], "outputs": [ { "item": "clay_vial", "count": 3 } ] },
+
+    { "id": "cook_meat",   "name": "Cooked Meat", "station": "campfire",
+      "inputs": [ { "item": "raw_meat", "count": 1 } ], "outputs": [ { "item": "cooked_meat", "count": 1 } ] },
+    { "id": "bake_apple",  "name": "Baked Apple", "station": "campfire",
+      "inputs": [ { "item": "apple", "count": 2 } ], "outputs": [ { "item": "baked_apple", "count": 1 } ] },
+
+    { "id": "brew_healing", "name": "Minor Healing Potion", "station": "alchemy_table",
+      "inputs": [ { "item": "clay_vial", "count": 1 }, { "item": "wildflower", "count": 2 } ], "outputs": [ { "item": "minor_healing_potion", "count": 1 } ] },
+    { "id": "brew_mana",    "name": "Minor Mana Potion", "station": "alchemy_table",
+      "inputs": [ { "item": "clay_vial", "count": 1 }, { "item": "wildflower", "count": 1 }, { "item": "amethyst_shard", "count": 1 } ],
+      "outputs": [ { "item": "minor_mana_potion", "count": 2 } ] },
+    { "id": "brew_stamina", "name": "Stamina Tonic", "station": "alchemy_table",
+      "inputs": [ { "item": "clay_vial", "count": 1 }, { "item": "flax", "count": 2 }, { "item": "wildflower", "count": 1 } ],
+      "outputs": [ { "item": "stamina_tonic", "count": 1 } ] }
   ]
 }

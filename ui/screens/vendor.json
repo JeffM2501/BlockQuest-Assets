@@ -8,6 +8,7 @@
         { "id": "vendor.name", "type": "label", "style": "title", "text": "Merchant" },
         { "type": "spacer", "fill": "w" },
         { "id": "vendor.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "vendor.repair", "type": "button", "text": "Repair all", "visible": false, "tooltip": "Repairs what you wear and carry" },
         { "id": "vendor.close", "type": "button", "style": "close", "icon": "close" } ] },
       { "type": "panel", "stack": "row", "spacing": 4, "children": [
         { "id": "vtab.buy", "type": "button", "style": "tab", "text": "Buy" },

@@ -1,0 +1,26 @@
+{
+  "name": "bank",
+  "layer": 3,
+  "root": { "id": "bank", "type": "window", "style": "window", "anchor": "left", "offset": [24, -40], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "locked-fortress", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Bank" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "bank.used", "type": "label", "style": "small", "text": "" },
+        { "id": "bank.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 4, "align": "center", "fill": "w", "children": [
+        { "id": "btab.0", "type": "button", "style": "tab", "text": "Tab 1" },
+        { "id": "btab.1", "type": "button", "style": "tab", "text": "Tab 2" },
+        { "id": "btab.2", "type": "button", "style": "tab", "text": "Tab 3" },
+        { "id": "btab.3", "type": "button", "style": "tab", "text": "Tab 4" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "bank.buy", "type": "button", "text": "Buy tab", "tooltip": "Another tab of 36 slots" } ] },
+      { "id": "bank.grid", "type": "panel", "stack": "column", "spacing": 4 },
+      { "type": "panel", "stack": "row", "spacing": 10, "align": "center", "fill": "w", "children": [
+        { "id": "bank.hint", "type": "label", "style": "small",
+          "text": "Drag between bank and bag (shift: half). Double click: move it across." },
+        { "type": "spacer", "fill": "w" },
+        { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+        { "id": "bank.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "0" } ] } ] } ] }
+}
