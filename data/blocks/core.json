@@ -198,6 +198,14 @@
       "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/glowcap" },
       "light": { "color": [0.45, 0.95, 0.8], "radius": 4.0, "intensity": 0.8 } },
     { "id": 82, "name": "basalt_bricks", "climbable": true,   "debug_color": "#3A3A3E", "tint_noise": 0.06,
-      "textures": { "all": "basalt" } }
+      "textures": { "all": "basalt" } },
+    { "id": 83, "name": "hay_bale", "debug_color": "#D8B860", "tint_noise": 0.08,
+      "textures": { "top": "hay_top", "sides": "hay_side", "bottom": "hay_top" } },
+    { "id": 84, "name": "fence", "debug_color": "#8A6A44", "render": "model", "model": "props/fence_post",
+      "connect": { "model": "props/fence_rail", "group": "fence" } },
+    { "id": 85, "name": "gate", "debug_color": "#9A7A50", "render": "model", "model": "props/gate", "connect": { "group": "fence" },
+      "toggle": { "to": "gate_open", "revert_seconds": 8, "hint": "open the gate" } },
+    { "id": 86, "name": "gate_open", "debug_color": "#9A7A50", "solid": false, "render": "model", "model": "props/gate_open", "connect": { "group": "fence" },
+      "toggle": { "to": "gate", "hint": "close the gate" } }
   ]
 }

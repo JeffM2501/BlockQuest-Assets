@@ -20,6 +20,6 @@
     },
     "water": [ { "id": "well", "w": 1 } ],
     "houses": [ { "id": "desert_house", "w": 3 }, { "id": "desert_house_wide", "w": 2 }, { "id": "desert_house_tall", "w": 2 } ],
-    "farms": [ { "id": "field_wheat", "w": 2 }, { "id": "field_carrot", "w": 2 }, { "id": "desert_house", "w": 1 } ]
+    "farms": [ { "id": "field_wheat", "w": 2 }, { "id": "field_carrot", "w": 2 }, { "id": "desert_house", "w": 1 }, { "id": "ranch_horses", "w": 1 } ]
   }
 }

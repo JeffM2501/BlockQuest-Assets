@@ -20,6 +20,7 @@
     },
     "water": [ { "id": "well", "w": 1 } ],
     "houses": [ { "id": "snow_longhouse", "w": 3 }, { "id": "house_small", "w": 2 }, { "id": "house_medium", "w": 1 } ],
-    "farms": [ { "id": "field_carrot", "w": 2 }, { "id": "barn", "w": 1 }, { "id": "farmhouse", "w": 1 } ]
+    "farms": [ { "id": "field_carrot", "w": 2 }, { "id": "barn", "w": 1 }, { "id": "farmhouse", "w": 1 },
+               { "id": "ranch_sheep", "w": 1 }, { "id": "ranch_cows", "w": 1 } ]
   }
 }

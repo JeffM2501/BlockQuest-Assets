@@ -34,6 +34,21 @@
       "progress_text": "A letter for me? Let's have it, then.",
       "complete_text": "Finally! I've been waiting on this for weeks. Take these for your trouble.",
       "objectives": [ { "collect": "weathered_letter", "count": 1, "text": "Deliver the letter to the Master Smith" } ],
-      "rewards": { "xp": 80, "gold": 15, "items": [ { "item": "iron_ingot", "count": 3 } ] } }
+      "rewards": { "xp": 80, "gold": 15, "items": [ { "item": "iron_ingot", "count": 3 } ] } },
+
+    { "id": "into_the_crypt", "name": "Into the Crypt", "level": 2,
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "town_guard" },
+      "requires": [ "wolves_at_the_gate" ],
+      "text": "Travellers talk of old crypts out in the wilds, with stairs that go down further than they should. Find one, go down and see what's there, then come and tell me.",
+      "progress_text": "Found one yet? They're stone, half buried, usually far from the road.",
+      "complete_text": "Skeletons walking about down there? I'll warn the gate. Take this blade, it'll light your way next time.",
+      "objectives": [
+        { "visit": "crypt_entrance", "text": "Find a crypt entrance" },
+        { "script": "enter_crypt", "text": "Go down into the crypt" }
+      ],
+      "rewards": { "xp": 180, "gold": 20,
+        "gear": [ { "gear": "sword", "parts": { "blade": "blade:iron", "hilt": "hilt:oak", "guard": "guard:iron" },
+                    "affixes": [ "glowing" ], "upgrade": 1 } ] } }
   ]
 }
