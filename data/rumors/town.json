@@ -1,0 +1,42 @@
+{
+  "rumors": [
+    { "id": "wolves_take_sheep", "where": ["townsfolk", "tavern"],
+      "text": "Two more sheep gone from the Marrow farm last night. The guards say they'll deal with the wolves when they've the hands for it. Which is never.",
+      "if": { "quest": "wolves_at_the_gate", "state": "available" },
+      "lead": { "quest": "wolves_at_the_gate", "text": "The Town Guard at the gate wants help with the wolves." } },
+
+    { "id": "bandit_orders", "where": ["market", "tavern"],
+      "text": "Those bandits on the road aren't just brigands, you know. Somebody gives them orders. They carry them on them, written down.",
+      "if": { "level": 2, "quest": "the_bandits_orders", "state": "none" },
+      "lead": { "quest": "the_bandits_orders", "text": "Bandits on the roads carry written orders. Search one." } },
+
+    { "id": "crypt_lights", "where": ["townsfolk", "tavern"],
+      "text": "Green lights, out where the old crypts are. My cousin saw them from the road, and he doesn't drink. Much.",
+      "if": { "level": 2, "quest": "into_the_crypt", "state": "available" },
+      "lead": { "quest": "into_the_crypt", "text": "Ask a Town Guard about the old crypts and their lights." } },
+
+    { "id": "temple_needs_hands", "where": ["tavern", "market"],
+      "text": "The temple folk were in asking for anyone handy with a blade. Something about the dead not staying in their graves.",
+      "if": { "quest": "ashes_to_ashes", "state": "available" },
+      "lead": { "quest": "ashes_to_ashes", "text": "Any priest or shrine keeper of the Temple wants the crypts' dead laid to rest." } },
+
+    { "id": "guild_pays_for_runes", "where": ["market", "tavern"],
+      "text": "The Mages Guild pays good coin for anything the bone mages leave behind. Wouldn't catch me down there, mind.",
+      "if": { "quest": "the_guilds_errand", "state": "available" },
+      "lead": { "quest": "the_guilds_errand", "text": "The Mages Guild wants the bone mages stopped. Ask an enchanter or a guildmaster." } },
+
+    { "id": "guards_trust_friends", "where": ["townsfolk", "tavern"],
+      "text": "The guard captain only trusts folk who've done right by the town. Do enough for us and they'll ask you to break the bandit camps for good.",
+      "if": { "quest": "the_guards_trust", "state": "none", "not": { "standing": { "faction": "townsfolk", "tier": "friendly" } } },
+      "lead": { "quest": "the_guards_trust", "text": "Earn the town's friendship and the Town Guard will trust you with the bandit camps." } },
+
+    { "id": "desert_caravan", "where": ["market", "tavern"],
+      "text": "A caravan came in from the desert yesterday with half its guards missing. Nobody's saying what happened to them." },
+
+    { "id": "early_snow", "where": ["townsfolk"],
+      "text": "Snow on the high passes already, they say. It'll be a hard winter for the mountain holds." },
+
+    { "id": "smith_waits_for_ore", "where": ["market"],
+      "text": "The Master Smith's been in a foul mood for weeks. Waiting on a letter about some ore, apparently." }
+  ]
+}

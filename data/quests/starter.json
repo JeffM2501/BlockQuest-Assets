@@ -80,6 +80,20 @@
       "progress_text": "Nothing yet? Mind their spells.",
       "complete_text": "Fascinating. The Guild owes you, and pays its debts.",
       "objectives": [ { "kill": "bone_mage", "count": 3 } ],
-      "rewards": { "reputation": { "mages_guild": 250 }, "xp": 400, "gold": 55, "items": [ { "item": "rune_glowing", "count": 1 } ] } }
+      "rewards": { "reputation": { "mages_guild": 250 }, "xp": 400, "gold": 55, "items": [ { "item": "rune_glowing", "count": 1 } ] } },
+    { "id": "the_last_watch", "name": "The Last Watch", "level": 3,
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "town_guard" },
+      "requires": [ "into_the_crypt" ],
+      "time_limit_seconds": 900,
+      "text": "The dead you saw in that crypt are climbing out at night now. Put five of them back in the ground before the watch changes: fifteen minutes, no more, or they'll be at the gate.",
+      "progress_text": "The watch changes soon. Hurry.",
+      "complete_text": "Just in time. The gate holds, thanks to you. Take your pick from the armoury's spare stock.",
+      "objectives": [ { "kill": "skeleton", "count": 5 } ],
+      "rewards": { "reputation": { "townsfolk": 300 }, "xp": 320, "gold": 35,
+        "choose_one": [ { "item": "minor_healing_potion", "count": 5 }, { "item": "minor_mana_potion", "count": 5 }, { "item": "rune_steady", "count": 1 } ] } }
+  ],
+  "chains": [
+    { "id": "the_guards_watch", "name": "The Guard's Watch", "quests": [ "wolves_at_the_gate", "into_the_crypt", "the_last_watch" ] }
   ]
 }
