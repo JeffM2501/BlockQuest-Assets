@@ -1,0 +1,21 @@
+{
+  "max_level": 50,
+  "xp": { "first": 50, "growth": 1.1 },
+  "part_xp_per_tier": 6,
+  "tier_levels": [1, 1, 3, 5, 8],
+  "xp_falloff": { "grace": 5, "per_level": 0.1 },
+  "perks": { "speed_per_level": 0.01, "max_speed": 0.4, "yield_per_level": 0.01, "max_yield": 0.3, "masterwork_per_level": 0.01, "max_masterwork": 0.2 },
+  "upgrade": { "skill": "smithing", "xp": 15, "levels": [1, 2, 4, 6, 8] },
+  "affix": { "skill": "enchanting", "xp": 15 },
+  "skills": [
+    { "id": "mining",      "name": "Mining",      "kind": "gathering", "icon": "mine-wagon" },
+    { "id": "woodcutting", "name": "Woodcutting", "kind": "gathering", "icon": "axe" },
+    { "id": "foraging",    "name": "Foraging",    "kind": "gathering", "icon": "flowers" },
+    { "id": "smithing",    "name": "Smithing",    "kind": "crafting",  "icon": "anvil", "materials": ["metal", "relic"] },
+    { "id": "carpentry",   "name": "Carpentry",   "kind": "crafting",  "icon": "hand-saw", "materials": ["wood"] },
+    { "id": "tailoring",   "name": "Tailoring",   "kind": "crafting",  "icon": "knife", "materials": ["cloth", "hide"] },
+    { "id": "enchanting",  "name": "Enchanting",  "kind": "crafting",  "icon": "rune-stone", "materials": ["gem"] },
+    { "id": "cooking",     "name": "Cooking",     "kind": "crafting",  "icon": "campfire" },
+    { "id": "alchemy",     "name": "Alchemy",     "kind": "crafting",  "icon": "round-bottom-flask" }
+  ]
+}

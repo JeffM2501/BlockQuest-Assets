@@ -1,0 +1,21 @@
+{
+  "name": "worldmap",
+  "layer": 3,
+  "root": { "id": "worldmap", "type": "window", "style": "window", "anchor": "center", "pivot": [0.5, 0.5], "children": [
+    { "type": "panel", "stack": "column", "spacing": 6, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "compass", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "World Map" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "wmap.where", "type": "label", "style": "small", "text": "" },
+        { "id": "wmap.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (M or Esc)" } ] },
+      { "id": "wmap.image", "type": "image", "image": "worldmap", "size": [880, 560] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "id": "wmap.zoom_out", "type": "button", "style": "close", "text": "-", "tooltip": "Zoom out (mouse wheel)" },
+        { "id": "wmap.zoom_in", "type": "button", "style": "close", "text": "+", "tooltip": "Zoom in (mouse wheel)" },
+        { "id": "wmap.centre", "type": "button", "style": "tab", "text": "Centre on me" },
+        { "id": "wmap.clear_pins", "type": "button", "style": "tab", "text": "Clear pins", "tooltip": "Remove every pin you placed" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "wmap.hint", "type": "label", "style": "small", "text": "Drag to move. Right-click: place or remove a pin." },
+        { "id": "wmap.coords", "type": "label", "style": "small", "text": "" } ] } ] } ] }
+}

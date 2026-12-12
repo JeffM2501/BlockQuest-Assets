@@ -10,6 +10,9 @@
     { "id": "bolt", "icon": "lightning-bolt", "name": "Bolt", "kind": "projectile", "weapon": "staff", "global_cooldown": false,
       "resource": "mana", "cost": 4, "range": 26, "speed": 32, "damage_type": "magic",
       "power": 6, "coeff": 0.8, "cooldown": 1.2, "color": "#8070E0",
-      "description": "A bolt of force from your staff." }
+      "description": "A bolt of force from your staff." },
+    { "id": "recall", "icon": "castle-emblem", "name": "Recall", "kind": "self", "targets": "self", "global_cooldown": false,
+      "cast_time": 10, "cooldown": 1800, "effect": "recall", "breaks_on_damage": true, "color": "#80A8E0",
+      "description": "Ten seconds of stillness take you home to where you bound (an inn or temple). Moving or getting hit breaks it. Once every 30 minutes." }
   ]
 }

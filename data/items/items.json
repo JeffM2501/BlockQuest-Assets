@@ -42,6 +42,11 @@
     { "id": "clay_vial", "icon": "vial", "name": "Clay Vial", "category": "refined", "color": "#B89878" },
     { "id": "wolf_pelt", "icon": "pawprint", "name": "Wolf Pelt", "category": "material", "color": "#7B7F86" },
     { "id": "wolf_leather", "icon": "hood", "name": "Wolf Leather", "category": "refined", "color": "#5E5A55" },
+    { "id": "recipe_gravesteel", "icon": "scroll-unfurled", "name": "Recipe: Gravesteel Ingot", "category": "misc", "max_stack": 5, "color": "#6F7A8C", "value": 120, "teaches": "smelt_gravesteel" },
+    { "id": "recipe_prospector", "icon": "scroll-unfurled", "name": "Recipe: Prospector's Rune", "category": "misc", "max_stack": 5, "color": "#9B5DE5", "value": 60, "teaches": "rune_prospector" },
+    { "id": "recipe_woodsman", "icon": "scroll-unfurled", "name": "Recipe: Woodsman's Rune", "category": "misc", "max_stack": 5, "color": "#9B5DE5", "value": 60, "teaches": "rune_woodsman" },
+    { "id": "recipe_mana_potion", "icon": "scroll-unfurled", "name": "Recipe: Minor Mana Potion", "category": "misc", "max_stack": 5, "color": "#2F5FD0", "value": 40, "teaches": "brew_mana" },
+    { "id": "recipe_stamina_tonic", "icon": "scroll-unfurled", "name": "Recipe: Stamina Tonic", "category": "misc", "max_stack": 5, "color": "#E8E0A0", "value": 40, "teaches": "brew_stamina" },
     { "id": "weathered_letter", "icon": "scroll-unfurled", "name": "Weathered Letter", "category": "misc", "max_stack": 1, "color": "#E8D9B0" }
   ]
 }

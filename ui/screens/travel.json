@@ -1,0 +1,14 @@
+{
+  "name": "travel",
+  "layer": 3,
+  "root": { "id": "travel", "type": "window", "style": "window", "anchor": "top", "offset": [0, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "compass", "color": "#D4AF37" },
+        { "id": "travel.title", "type": "label", "style": "title", "text": "Caravans" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "travel.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "travel.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "travel.hint", "type": "label", "style": "small", "text": "Towns you have visited. The fare goes by the distance." },
+      { "id": "travel.list", "type": "list", "stack": "column", "spacing": 3, "size": [460, 240] } ] } ] }
+}

@@ -5,7 +5,7 @@
     { "id": "map", "type": "panel", "style": "hud", "anchor": "top_right", "offset": [-12, 12], "stack": "column", "spacing": 4, "align": "center",
       "children": [
         { "id": "map.title", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
-        { "id": "map.image", "type": "image", "image": "minimap", "size": [160, 160], "tooltip": "Map (M to hide)" },
+        { "id": "map.image", "type": "image", "image": "minimap", "size": [160, 160], "tooltip": "Click or M: world map. Shift+M hides this" },
         { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
           { "id": "map.zoom_out", "type": "button", "style": "close", "text": "-", "tooltip": "Zoom out" },
           { "id": "map.coords", "type": "label", "style": "small", "text": "0, 0" },

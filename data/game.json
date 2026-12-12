@@ -9,6 +9,8 @@
   "breath_seconds": 10,
   "day": { "minutes": 24, "start_hour": 8 },
   "bank": { "tab_prices": [500, 2500] },
+  "gathering": { "shared_seconds": 60 },
+  "travel": { "master": "caravan_master", "base_fee": 5, "fee_per_100m": 1, "max_fee": 250 },
   "durability": { "enabled": true, "death_loss": 10, "repair_rate": 0.25 },
   "stamina": {
     "sprint_per_second": 6,
