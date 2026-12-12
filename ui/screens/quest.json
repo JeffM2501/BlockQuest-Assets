@@ -16,5 +16,6 @@
         { "id": "quest.trade", "type": "button", "style": "button", "text": "Trade", "size": [110, 0], "tooltip": "See what they sell" },
         { "id": "quest.bind", "type": "button", "style": "button", "text": "Bind here", "size": [110, 0], "visible": false, "tooltip": "Come back here when you die" },
         { "id": "quest.travel", "type": "button", "style": "button", "text": "Travel", "size": [110, 0], "visible": false, "tooltip": "Ride a caravan to a town you've visited" },
+        { "id": "quest.heal", "type": "button", "style": "button", "text": "Heal", "size": [110, 0], "visible": false, "tooltip": "Restore your health and mana and lift harmful effects (free, once a minute)" },
         { "id": "quest.decline", "type": "button", "style": "button", "text": "Goodbye", "size": [110, 0] } ] } ] } ] }
 }

@@ -1,0 +1,13 @@
+{
+  "name": "dialogue",
+  "layer": 4,
+  "root": { "id": "dialogue", "type": "window", "style": "parchment", "anchor": "top", "offset": [0, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "speech-bubbles", "color": "#7A4E1C" },
+        { "id": "dialogue.speaker", "type": "label", "style": "title", "color": "#3A2A18", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "dialogue.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Goodbye (Esc)" } ] },
+      { "id": "dialogue.body", "type": "list", "stack": "column", "spacing": 6, "min": [460, 0], "max": [480, 240] },
+      { "id": "dialogue.choices", "type": "panel", "stack": "column", "spacing": 3 } ] } ] }
+}

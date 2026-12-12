@@ -1,0 +1,73 @@
+{
+  "dialogues": [
+    { "id": "villager_chatter", "npcs": ["villager", "villager_b", "villager_c", "villager_d", "farmhand"],
+      "start": [ { "if": { "hours": [22, 6] }, "node": "late" }, { "node": "greet" } ],
+      "nodes": {
+        "greet": { "text": "Oh, hello, {name}. Lovely day for it, whatever it is you're doing.",
+          "choices": [
+            { "text": "Any news?", "next": "news" },
+            { "text": "Where can I find work?", "next": "work" },
+            { "text": "Goodbye." } ] },
+        "news": { "text": "The wolves have come down out of the hills again. Took two of old Marrow's sheep last week. And there's talk of lights in the old crypts at night, but there's always talk.",
+          "choices": [
+            { "text": "Lights in the crypts?", "if": { "level": 2 }, "next": "crypts" },
+            { "text": "Let me ask you something else.", "next": "greet" },
+            { "text": "Goodbye." } ] },
+        "crypts": { "text": "Green ones. My cousin saw them from the road. He won't go that way any more, and neither will I. The priests at the temple know more about it than they let on.",
+          "choices": [
+            { "text": "Let me ask you something else.", "next": "greet" },
+            { "text": "Goodbye." } ] },
+        "work": { "text": "Ask the guards at the gate. They never have enough hands for the wolves. The temple pays too, if you're not squeamish about the dead.",
+          "choices": [
+            { "text": "Let me ask you something else.", "next": "greet" },
+            { "text": "Goodbye." } ] },
+        "late": { "text": "It's late, friend. Decent folk are abed, or at the tavern at least.",
+          "choices": [ { "text": "Sorry to bother you." } ] } } },
+
+    { "id": "innkeeper_talk", "npcs": ["innkeeper_npc"],
+      "start": "greet",
+      "nodes": {
+        "greet": { "text": "Come in, {name}, come in! There's stew on, and the beds are dry, which is more than most inns between here and the mountains can say.",
+          "choices": [
+            { "text": "What's the news?", "next": "news" },
+            { "text": "I'd like a room.", "do": ["services"] },
+            { "text": "Goodbye." } ] },
+        "news": { "text": "A caravan came in from the desert yesterday, half its guards gone. Bandits, they said. And the temple folk have been in here asking after anyone handy with a blade.",
+          "choices": [
+            { "text": "What does the temple want?", "if": { "quest": "ashes_to_ashes", "state": "available" }, "next": "temple" },
+            { "text": "Back to the stew.", "next": "greet" },
+            { "text": "Goodbye." } ] },
+        "temple": { "text": "Something about the dead not staying put. Any priest or shrine keeper will tell you more. They're there day and night, those people.",
+          "choices": [
+            { "text": "I'll go and see them.", "next": "greet" },
+            { "text": "Goodbye." } ] } } },
+
+    { "id": "farmer_talk", "npcs": ["farmer_npc"],
+      "start": "greet",
+      "nodes": {
+        "greet": { "text": "Mind the furrows. Something I can do for you?",
+          "choices": [
+            { "text": "Need a hand with anything?", "do": ["services"] },
+            { "text": "How's the harvest?", "next": "harvest" },
+            { "text": "Goodbye." } ] },
+        "harvest": { "text": "Good enough, if the wolves leave the sheep alone and the rain holds off till we've got it in. It never does.",
+          "choices": [
+            { "text": "Need a hand with anything?", "do": ["services"] },
+            { "text": "Goodbye." } ] } } },
+
+    { "id": "guildmaster_talk", "npcs": ["guildmaster_npc"],
+      "start": [ { "if": { "level": 7 }, "node": "seasoned" }, { "node": "greet" } ],
+      "nodes": {
+        "greet": { "text": "The guilds don't take on just anyone, {name}. Prove yourself around town first. Then we'll talk.",
+          "choices": [
+            { "text": "Have you any work for me?", "do": ["services"] },
+            { "text": "Goodbye." } ] },
+        "seasoned": { "text": "You've made a name for yourself. The Mages Guild has been asking after someone who can handle the crypts' bone mages. Shall I put yours forward?",
+          "choices": [
+            { "text": "Put my name forward.", "if": { "quest": "the_guilds_errand", "state": "available" }, "do": [ { "accept_quest": "the_guilds_errand" } ], "next": "accepted" },
+            { "text": "Have you any other work for me?", "do": ["services"] },
+            { "text": "Not now. Goodbye." } ] },
+        "accepted": { "text": "Done. Any of the Guild's enchanters will take what you bring back. Mind their spells.",
+          "choices": [ { "text": "I will." } ] } } }
+  ]
+}

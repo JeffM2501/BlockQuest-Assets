@@ -12,6 +12,8 @@
   "gathering": { "shared_seconds": 60 },
   "travel": { "master": "caravan_master", "base_fee": 5, "fee_per_100m": 1, "max_fee": 250 },
   "durability": { "enabled": true, "death_loss": 10, "repair_rate": 0.25 },
+  "priests": { "cooldown_seconds": 60 },
+  "shifts": { "day_start": 6, "night_start": 18, "tavern_until": 22, "handover_limit_seconds": 90 },
   "stamina": {
     "sprint_per_second": 6,
     "climb_per_second": 12,

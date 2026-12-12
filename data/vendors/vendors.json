@@ -111,7 +111,7 @@
       "sell_rate": 0.4, "markup": 1.5, "restock_seconds": 600, "repairs": true,
       "buys": ["material", "refined", "part", "gear"],
       "sells": [
-        { "item": "recipe_gravesteel", "stock": 2 },
+        { "item": "recipe_gravesteel", "stock": 2, "requires": "friendly" },
         { "item": "iron_ingot", "count": 4 },
         { "item": "coal",       "count": 8 },
         { "item": "blade",      "variant": "iron" },
@@ -139,8 +139,8 @@
       "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
       "buys": ["rune", "material"],
       "sells": [
-        { "item": "recipe_prospector", "stock": 2 },
-        { "item": "recipe_woodsman", "stock": 2 },
+        { "item": "recipe_prospector", "stock": 2, "requires": "friendly" },
+        { "item": "recipe_woodsman", "stock": 2, "requires": "friendly" },
         { "item": "amethyst_shard",  "count": 2 },
         { "item": "rune_steady",     "stock": 3 },
         { "item": "rune_swift",      "stock": 3 },

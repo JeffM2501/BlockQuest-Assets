@@ -10,7 +10,7 @@
         { "kill": "wolf", "count": 4 },
         { "collect": "wolf_pelt", "count": 2 }
       ],
-      "rewards": { "xp": 150, "gold": 25, "items": [ { "item": "leather", "count": 2 } ] } },
+      "rewards": { "reputation": { "townsfolk": 150 }, "xp": 150, "gold": 25, "items": [ { "item": "leather", "count": 2 } ] } },
 
     { "id": "the_bandits_orders", "name": "The Bandit's Orders", "level": 2,
       "giver": { "creature": "bandit" },
@@ -19,7 +19,7 @@
       "progress_text": "Show me what you found.",
       "complete_text": "At dusk, eh? We'll be waiting for them. Thank you.",
       "objectives": [ { "talk": "town_guard", "text": "Show the note to a Town Guard" } ],
-      "rewards": { "xp": 120, "gold": 30 } },
+      "rewards": { "reputation": { "townsfolk": 100 }, "xp": 120, "gold": 30 } },
 
     { "id": "rest_for_the_restless", "name": "Rest for the Restless",
       "giver": { "block": "bone_pile" },
@@ -47,8 +47,39 @@
         { "visit": "crypt_entrance", "text": "Find a crypt entrance" },
         { "script": "enter_crypt", "text": "Go down into the crypt" }
       ],
-      "rewards": { "xp": 180, "gold": 20,
+      "rewards": { "reputation": { "townsfolk": 250 }, "xp": 180, "gold": 20,
         "gear": [ { "gear": "sword", "parts": { "blade": "blade:iron", "hilt": "hilt:oak", "guard": "guard:iron" },
-                    "affixes": [ "glowing" ], "upgrade": 1 } ] } }
+                    "affixes": [ "glowing" ], "upgrade": 1 } ] } },
+
+    { "id": "the_guards_trust", "name": "The Guard's Trust", "level": 3,
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "town_guard" },
+      "requires_standing": { "faction": "townsfolk", "tier": "friendly" },
+      "text": "You've done right by this town, so I'll trust you with this. The bandits who wrote that note still camp out on the roads. Break them up for good.",
+      "progress_text": "The roads aren't safe yet. Keep at it.",
+      "complete_text": "The traders are moving again, and they know who to thank. So does the council.",
+      "objectives": [ { "kill": "bandit", "count": 6 } ],
+      "rewards": { "reputation": { "townsfolk": 300, "bounty_hunters_guild": 100 }, "xp": 260, "gold": 45 } },
+
+    { "id": "ashes_to_ashes", "name": "Ashes to Ashes", "level": 5,
+      "giver": { "org": "temple" },
+      "turn_in": { "org": "temple" },
+      "text": "The dead don't stay down in the old crypts. Lay some of them to rest and bring back their dust, and any priest or shrine keeper of the Temple will bless it and see you paid.",
+      "progress_text": "The crypts are still restless. The Temple's doors are open day and night when you're done.",
+      "complete_text": "We'll scatter this on holy ground. The Temple remembers those who help it.",
+      "objectives": [
+        { "kill": "skeleton", "count": 6 },
+        { "collect": "bone_dust", "count": 4 }
+      ],
+      "rewards": { "reputation": { "temple": 250, "townsfolk": 50 }, "xp": 320, "gold": 40 } },
+
+    { "id": "the_guilds_errand", "name": "The Guild's Errand", "level": 7,
+      "giver": { "org": "mages_guild" },
+      "turn_in": { "org": "mages_guild" },
+      "text": "The bone mages in the crypts draw on runes we would very much like to study. Stop a few of them and bring back what they leave behind. Any of the Guild's enchanters can take it from you.",
+      "progress_text": "Nothing yet? Mind their spells.",
+      "complete_text": "Fascinating. The Guild owes you, and pays its debts.",
+      "objectives": [ { "kill": "bone_mage", "count": 3 } ],
+      "rewards": { "reputation": { "mages_guild": 250 }, "xp": 400, "gold": 55, "items": [ { "item": "rune_glowing", "count": 1 } ] } }
   ]
 }

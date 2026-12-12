@@ -1,0 +1,30 @@
+{
+  "standing": { "min": -3000, "max": 3000, "tiers": [
+    { "id": "hostile", "name": "Hostile", "from": -3000, "service": false },
+    { "id": "neutral", "name": "Neutral", "from": -1000 },
+    { "id": "friendly", "name": "Friendly", "from": 500, "discount": 0.05 },
+    { "id": "honored", "name": "Honored", "from": 1500, "discount": 0.10 },
+    { "id": "exalted", "name": "Exalted", "from": 2500, "discount": 0.15 } ] },
+  "factions": [
+    { "id": "townsfolk", "name": "Townsfolk", "players": "neutral", "enemies": ["wild_beasts", "bandits", "undead"],
+      "description": "The people of the towns and villages: merchants, crafters, priests, guards and farmers." },
+    { "id": "wild_beasts", "name": "Wild Beasts", "players": "hostile", "reputation": false, "kill_reputation": {"townsfolk": 2, "bounty_hunters_guild": 1},
+      "description": "Wolves and other animals of the wilds that hunt anything that walks." },
+    { "id": "bandits", "name": "Bandits", "players": "hostile", "reputation": false, "kill_reputation": {"townsfolk": 5, "bounty_hunters_guild": 3},
+      "description": "Outlaws and brutes who rob travellers on the roads and in their camps." },
+    { "id": "undead", "name": "The Restless Dead", "players": "hostile", "reputation": false, "kill_reputation": {"townsfolk": 5, "mages_guild": 2, "temple": 3},
+      "description": "Skeletons and the cults that raise them, in crypts and ruins." },
+    { "id": "training", "name": "Training Grounds", "players": "hostile", "reputation": false,
+      "description": "Practice targets: they can be attacked and never start a fight." },
+    { "id": "artificers_guild", "name": "Artificers Guild", "players": "neutral",
+      "description": "Makers who turn vouchers and rare materials into fine gear." },
+    { "id": "bounty_hunters_guild", "name": "Bounty Hunters Guild", "players": "neutral",
+      "description": "Posts contracts on the beasts and outlaws that trouble the towns." },
+    { "id": "temple", "name": "The Temple", "players": "neutral",
+      "description": "The priests and shrine keepers who tend the sick and lay the dead to rest." },
+    { "id": "mages_guild", "name": "Mages Guild", "players": "neutral",
+      "description": "Scholars of runes and the arcane." },
+    { "id": "thieves_guild", "name": "Thieves Guild", "players": "neutral",
+      "description": "A quiet network of fences and informants in the larger towns." }
+  ]
+}

@@ -10,7 +10,8 @@
         { "id": "char.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (P)" } ] },
       { "id": "char.tabs", "type": "panel", "stack": "row", "spacing": 4, "children": [
         { "id": "char.tab.character", "type": "button", "style": "tab_active", "text": "Character", "tooltip": "Class, level and look" },
-        { "id": "char.tab.skills", "type": "button", "style": "tab", "text": "Skills", "tooltip": "Gathering and crafting skills (Shift+P)" } ] },
+        { "id": "char.tab.skills", "type": "button", "style": "tab", "text": "Skills", "tooltip": "Gathering and crafting skills (Shift+P)" },
+        { "id": "char.tab.reputation", "type": "button", "style": "tab", "text": "Reputation", "tooltip": "Your standing with each faction" } ] },
       { "type": "panel", "stack": "row", "spacing": 16, "align": "start", "children": [
         { "id": "char.body", "type": "list", "stack": "column", "spacing": 6, "min": [520, 0], "max": [540, 470] },
         { "id": "char.side", "type": "panel", "stack": "column", "spacing": 6, "align": "center", "children": [

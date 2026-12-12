@@ -7,7 +7,8 @@
   "themes": { "forest": "forest", "hills": "hills" },
   "names": "common",
   "folk": { "pedestrians": 14, "pedestrian_creatures": ["villager", "villager_b", "villager_c", "villager_d"],
-            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19] },
+            "farm_workers": 1, "farm_worker_creatures": ["farmhand"], "work_hours": [7, 19],
+            "guards": 3, "guard_creatures": ["town_guard"] },
   "params": {
     "market_half": 9, "rings": [16, 36], "wall": true, "wall_margin": 26,
     "road": "gravel", "paving": "cobblestone",
