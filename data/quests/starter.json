@@ -91,9 +91,27 @@
       "complete_text": "Just in time. The gate holds, thanks to you. Take your pick from the armoury's spare stock.",
       "objectives": [ { "kill": "skeleton", "count": 5 } ],
       "rewards": { "reputation": { "townsfolk": 300 }, "xp": 320, "gold": 35,
-        "choose_one": [ { "item": "minor_healing_potion", "count": 5 }, { "item": "minor_mana_potion", "count": 5 }, { "item": "rune_steady", "count": 1 } ] } }
+        "choose_one": [ { "item": "minor_healing_potion", "count": 5 }, { "item": "minor_mana_potion", "count": 5 }, { "item": "rune_steady", "count": 1 } ] } },
+    { "id": "the_pilgrims_road", "name": "The Pilgrim's Road", "level": 3,
+      "giver": { "org": "temple" },
+      "turn_in": { "org": "temple" },
+      "text": "A pilgrim here wants to pray at the nearest shrine, but wolves hunt the way. Walk with the pilgrim and keep them safe. If anything goes wrong, come back to any of us and they'll try again.",
+      "progress_text": "Did the pilgrim make it? If not, speak to me and they'll set out with you again.",
+      "complete_text": "The pilgrim sent word from the shrine. The Temple thanks you.",
+      "objectives": [ { "script": "escort_pilgrim", "party": true, "text": "Escort the pilgrim to a shrine" } ],
+      "rewards": { "reputation": { "temple": 200, "townsfolk": 50 }, "xp": 220, "gold": 30 } },
+    { "id": "vigil_at_the_shrine", "name": "Vigil at the Shrine", "level": 5,
+      "giver": { "org": "temple" },
+      "turn_in": { "org": "temple" },
+      "requires": [ "the_pilgrims_road" ],
+      "text": "The pilgrim means to keep a night's vigil at a shrine, and the restless dead are drawn to prayer. Go to any shrine and speak to its keeper, then hold them off until the prayers are done.",
+      "progress_text": "Speak to a shrine keeper to begin. Don't let the dead reach the pilgrim.",
+      "complete_text": "Three waves of them, and the prayers never stopped. You have the Temple's gratitude.",
+      "objectives": [ { "script": "shrine_vigil", "party": true, "text": "Guard the pilgrim's vigil at a shrine" } ],
+      "rewards": { "reputation": { "temple": 300 }, "xp": 380, "gold": 45, "items": [ { "item": "minor_healing_potion", "count": 3 } ] } }
   ],
   "chains": [
-    { "id": "the_guards_watch", "name": "The Guard's Watch", "quests": [ "wolves_at_the_gate", "into_the_crypt", "the_last_watch" ] }
+    { "id": "the_guards_watch", "name": "The Guard's Watch", "quests": [ "wolves_at_the_gate", "into_the_crypt", "the_last_watch" ] },
+    { "id": "the_pilgrims_way", "name": "The Pilgrim's Way", "quests": [ "the_pilgrims_road", "vigil_at_the_shrine" ] }
   ]
 }

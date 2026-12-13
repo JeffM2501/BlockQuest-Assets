@@ -14,6 +14,8 @@
   "durability": { "enabled": true, "death_loss": 10, "repair_rate": 0.25 },
   "priests": { "cooldown_seconds": 60 },
   "rumors": { "cooldown_seconds": 180, "range": 8 },
+  "artificer": { "voucher": "artificer_voucher" },
+  "bounties": { "rotation_minutes": 24, "min": 3, "max": 5 },
   "shifts": { "day_start": 6, "night_start": 18, "tavern_until": 22, "handover_limit_seconds": 90 },
   "stamina": {
     "sprint_per_second": 6,

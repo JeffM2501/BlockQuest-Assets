@@ -1,0 +1,21 @@
+{
+  "name": "artificer",
+  "layer": 3,
+  "root": { "id": "artificer", "type": "window", "style": "window", "anchor": "top", "offset": [0, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "anvil", "color": "#D4AF37" },
+        { "id": "art.title", "type": "label", "style": "title", "text": "Commission gear" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "art.vouchers", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "art.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "art.hint", "type": "label", "style": "small", "text": "One voucher buys one piece, made for your level. Pick what to make and one or two things it should be good at." },
+      { "type": "label", "font": "bold", "text": "Make" },
+      { "id": "art.slots", "type": "panel", "stack": "row", "spacing": 4 },
+      { "type": "label", "font": "bold", "text": "Focus (one or two)" },
+      { "id": "art.focus", "type": "panel", "stack": "column", "spacing": 3, "size": [520, 0] },
+      { "id": "art.note", "type": "label", "style": "small", "text": "" },
+      { "type": "panel", "stack": "row", "spacing": 8, "fill": "w", "children": [
+        { "type": "spacer", "fill": "w" },
+        { "id": "art.make", "type": "button", "style": "button", "text": "Commission (1 voucher)", "size": [200, 0], "tooltip": "Hand over a voucher; the piece goes to your bag" } ] } ] } ] }
+}
