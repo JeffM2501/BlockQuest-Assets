@@ -11,6 +11,7 @@
     { "type": "npc_anchor", "pos": [21, 1, 2], "tag": "metal_merchant" },
     { "type": "npc_anchor", "pos": [3, 1, 22], "tag": "tailor" },
     { "type": "npc_anchor", "pos": [21, 1, 22], "tag": "jeweler" },
+    { "type": "npc_anchor", "pos": [12, 1, 9], "tag": "hold_thane" },
     { "type": "custom", "pos": [12, 1, 15], "tag": "hall" }
   ],
   "town": { "district": "market", "tags": ["hold", "hall", "door_n", "door_e", "door_s", "door_w"], "biomes": ["mountains", "hills"], "underground": true },

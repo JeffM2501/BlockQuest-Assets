@@ -1,0 +1,34 @@
+{
+  "quests": [
+    { "id": "whispers_of_the_warden", "name": "Whispers of the Warden", "level": 6,
+      "giver": { "org": "mages_guild" }, "turn_in": { "org": "mages_guild" },
+      "text": "Our scryers hear a name whispered under the old crypts: the Bone Warden. Go down into a crypt and put its acolytes to rest, so we can listen without them drowning it out.",
+      "progress_text": "The whispers are still loud. Go down into the crypt.",
+      "complete_text": "The whispers are clear now. The Bone Warden guards the deepest vault. The Temple will want to hear this.",
+      "objectives": [
+        { "visit": "crypt_entrance", "text": "Find a crypt entrance" },
+        { "script": "enter_crypt", "text": "Go down into the crypt" },
+        { "kill": "grave_acolyte", "count": 2 }
+      ],
+      "rewards": { "xp": 450, "gold": 50, "reputation": { "mages_guild": 150 } } },
+
+    { "id": "the_wardens_fall", "name": "The Warden's Fall", "level": 8,
+      "giver": { "org": "temple" }, "turn_in": { "org": "temple" },
+      "requires": [ "whispers_of_the_warden" ],
+      "text": "The Bone Warden keeps the crypt's dead from their rest. Gather companions, go to the deepest vault and destroy it.",
+      "progress_text": "The Warden still stands in the vault.",
+      "complete_text": "The Warden is broken and the crypt's dead can rest. The Temple thanks you. Take one of these.",
+      "objectives": [
+        { "kill": "bone_warden", "text": "Destroy the Bone Warden in the crypt's deepest vault" }
+      ],
+      "rewards": { "xp": 900, "gold": 120, "reputation": { "temple": 300, "townsfolk": 100 },
+        "choose_one": [
+          { "item": "rune_lifedrinker", "count": 1 },
+          { "item": "grave_iron_ingot", "count": 4 },
+          { "item": "ruby", "count": 2 }
+        ] } }
+  ],
+  "chains": [
+    { "id": "the_warden_below", "name": "The Warden Below", "quests": [ "whispers_of_the_warden", "the_wardens_fall" ] }
+  ]
+}

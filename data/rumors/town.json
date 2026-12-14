@@ -37,6 +37,41 @@
       "text": "Snow on the high passes already, they say. It'll be a hard winter for the mountain holds." },
 
     { "id": "smith_waits_for_ore", "where": ["market"],
-      "text": "The Master Smith's been in a foul mood for weeks. Waiting on a letter about some ore, apparently." }
+      "text": "The Master Smith's been in a foul mood for weeks. Waiting on a letter about some ore, apparently." },
+
+    { "id": "reeve_wolves", "where": ["townsfolk", "market"],
+      "text": "The Village Reeve's set up at a stall in the market, asking after anyone who'll walk the fields at night.",
+      "if": { "quest": "wolves_in_the_wheat", "state": "available" },
+      "lead": { "quest": "wolves_in_the_wheat", "text": "The Village Reeve in the market wants the fields watched." } },
+
+    { "id": "forester_packs", "where": ["tavern", "townsfolk"],
+      "text": "The Forester came in from the woods white as a sheet. Says the packs out there are bigger than any she's seen.",
+      "if": { "level": 4, "quest": "tracks_in_the_moss", "state": "available" },
+      "lead": { "quest": "tracks_in_the_moss", "text": "The Forester at the market stall is worried about the wolves." } },
+
+    { "id": "warden_hills", "where": ["tavern"],
+      "text": "Nobody takes the hill road without an escort now. The Hill Warden's looking for someone who can handle a bow.",
+      "if": { "level": 7, "quest": "archers_in_the_heather", "state": "available" },
+      "lead": { "quest": "archers_in_the_heather", "text": "The Hill Warden at the market stall needs the hill road cleared." } },
+
+    { "id": "scout_raiders", "where": ["market", "tavern"],
+      "text": "The caravans from the desert towns come in half empty. Dune raiders. The scouts there pay well for help.",
+      "if": { "level": 10, "quest": "raiders_of_the_dunes", "state": "available" },
+      "lead": { "quest": "raiders_of_the_dunes", "text": "A Desert Scout in a desert town's market is hiring against the dune raiders." } },
+
+    { "id": "trapper_winter", "where": ["tavern"],
+      "text": "They say up in the snow villages the winter never ends any more. The trappers blame something in the peaks.",
+      "if": { "level": 13, "quest": "frost_wolves", "state": "available" },
+      "lead": { "quest": "frost_wolves", "text": "A Trapper in a snow village's market needs hunters." } },
+
+    { "id": "thane_oath", "where": ["tavern", "market"],
+      "text": "The thanes of the mountain holds have closed their passes. Reavers, they say, and worse in the old towers.",
+      "if": { "level": 16, "quest": "reavers_at_the_gate", "state": "available" },
+      "lead": { "quest": "reavers_at_the_gate", "text": "The Thane in a mountain hold's great hall is calling for fighters." } },
+
+    { "id": "warden_whispers", "where": ["tavern"],
+      "text": "The mages hear whispering under the crypts at night. A name, over and over: the Warden.",
+      "if": { "level": 6, "quest": "whispers_of_the_warden", "state": "available" },
+      "lead": { "quest": "whispers_of_the_warden", "text": "The Mages Guild wants someone to go down into a crypt." } }
   ]
 }

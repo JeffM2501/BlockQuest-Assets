@@ -13,7 +13,7 @@
     "market_half": 13, "centerpiece": "fountain", "rings": [16, 38, 62, 86], "wall": true, "wall_margin": 34,
     "road": "cobblestone", "paving": "stone_bricks",
     "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler",
-               "stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
+               "stall_general", "stall_metal", "stall_tailor", "stall_jeweler", "stall_wardens"],
     "quarters": {
       "NE": ["temple_large", "temple_small"],
       "NW": ["smithy", "carpentry", "enchanter_tower", "tailor_shop", "smithy"],

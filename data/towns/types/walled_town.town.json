@@ -12,7 +12,7 @@
   "params": {
     "market_half": 9, "rings": [16, 36], "wall": true, "wall_margin": 26,
     "road": "gravel", "paving": "cobblestone",
-    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
+    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler", "stall_wardens"],
     "quarters": {
       "NE": ["temple_small"],
       "NW": ["smithy", "carpentry", "enchanter_tower"],

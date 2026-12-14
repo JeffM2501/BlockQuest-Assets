@@ -1,0 +1,316 @@
+{
+  "quests": [
+    { "id": "wolves_in_the_wheat", "name": "Wolves in the Wheat",
+      "giver": { "npc": "village_reeve" }, "turn_in": { "npc": "village_reeve" },
+      "text": "Wolves have been slinking through the wheat at dusk. Walk the fields so folk see someone's watching, and put down any wolves you find.",
+      "progress_text": "The wheat still rustles at night. Keep at it.",
+      "complete_text": "Quiet nights at last. The farmers send their thanks, and so do I.",
+      "objectives": [
+        { "visit": "field_wheat", "text": "Walk a wheat field" },
+        { "kill": "wolf", "count": 3 }
+      ],
+      "rewards": { "xp": 120, "gold": 15, "reputation": { "townsfolk": 100 }, "items": [ { "item": "linen_bandage", "count": 3 } ] } },
+
+    { "id": "thieves_on_the_road", "name": "Thieves on the Road", "level": 2,
+      "giver": { "npc": "village_reeve" }, "turn_in": { "npc": "village_reeve" },
+      "requires": [ "wolves_in_the_wheat" ],
+      "text": "Bandits robbed the linen cart on the road to market. Get the cloth back, and teach a few of them some manners while you're at it.",
+      "progress_text": "No linen yet? The weavers are asking after it.",
+      "complete_text": "That's the weavers' cloth, sure enough. Here, for your trouble.",
+      "objectives": [
+        { "kill": "bandit", "count": 3 },
+        { "collect": "linen", "count": 3, "text": "Recover stolen linen" }
+      ],
+      "rewards": { "xp": 180, "gold": 25, "reputation": { "townsfolk": 100, "bounty_hunters_guild": 25 } } },
+
+    { "id": "the_shrine_road", "name": "The Shrine Road", "level": 3,
+      "giver": { "npc": "village_reeve" }, "turn_in": { "npc": "village_reeve" },
+      "requires": [ "thieves_on_the_road" ],
+      "text": "Pilgrims say archers watch the road to the old shrine. Go and see the shrine is safe, and drive the archers off.",
+      "progress_text": "Have you been out to the shrine?",
+      "complete_text": "The pilgrims can walk in peace again. You've done this village proud.",
+      "objectives": [
+        { "visit": "shrine", "text": "Check on a shrine" },
+        { "kill": "bandit_archer", "count": 2 }
+      ],
+      "rewards": { "xp": 240, "gold": 30, "reputation": { "townsfolk": 150 }, "items": [ { "item": "minor_healing_potion", "count": 3 } ] } },
+
+    { "id": "the_ringleader", "name": "The Ringleader", "level": 4,
+      "giver": { "npc": "village_reeve" }, "turn_in": { "npc": "village_reeve" },
+      "requires": [ "the_shrine_road" ],
+      "text": "All of it, the wolves let into the fields, the cart, the archers, traces back to one man: Rask. He holds a bandit camp not far from here. End it.",
+      "progress_text": "Rask still laughing at us from his camp?",
+      "complete_text": "Rask is done? Then the road is ours again. Choose what you like from the village chest.",
+      "objectives": [
+        { "kill": "bandit_ringleader", "text": "Defeat Rask the Ringleader at his camp" }
+      ],
+      "rewards": { "xp": 400, "gold": 60, "reputation": { "townsfolk": 250, "bounty_hunters_guild": 50 },
+        "choose_one": [
+          { "gear": "sword", "parts": { "blade": "blade:iron", "hilt": "hilt:leather" }, "affixes": [ "keen" ] },
+          { "gear": "bow", "parts": { "limbs": "bow_limbs:oak", "string": "bowstring:linen" }, "affixes": [ "keen" ] },
+          { "gear": "staff", "parts": { "shaft": "staff_shaft:oak", "focus": "focus_gem:amethyst" }, "affixes": [ "sages" ] }
+        ] } },
+
+    { "id": "tracks_in_the_moss", "name": "Tracks in the Moss", "level": 4,
+      "giver": { "npc": "forester" }, "turn_in": { "npc": "forester" },
+      "text": "The packs in the deep woods have grown bold. Thin them out, and bring me pelts so I can see how big they've become.",
+      "progress_text": "The woods are still too loud with howling.",
+      "complete_text": "These pelts are huge. Something is feeding these wolves well.",
+      "objectives": [
+        { "kill": "wolf", "count": 6 },
+        { "collect": "wolf_pelt", "count": 4 }
+      ],
+      "rewards": { "xp": 300, "gold": 30, "reputation": { "townsfolk": 150 }, "items": [ { "item": "wolf_leather", "count": 2 } ] } },
+
+    { "id": "the_den", "name": "The Den", "level": 5,
+      "giver": { "npc": "forester" }, "turn_in": { "npc": "forester" },
+      "requires": [ "tracks_in_the_moss" ],
+      "text": "The packs come out of a den in the forest. Find it. Mind the dire wolves; they're bigger than anything I've seen in these woods.",
+      "progress_text": "Found the den yet?",
+      "complete_text": "Dire wolves at the den. Then she's there, as I feared.",
+      "objectives": [
+        { "visit": "wolf_den", "text": "Find a wolf den" },
+        { "kill": "dire_wolf", "count": 2 }
+      ],
+      "rewards": { "xp": 380, "gold": 40, "reputation": { "townsfolk": 150 } } },
+
+    { "id": "poachers_in_the_pines", "name": "Poachers in the Pines", "level": 6,
+      "giver": { "npc": "forester" }, "turn_in": { "npc": "forester" },
+      "requires": [ "the_den" ],
+      "text": "Poachers are camped in the woods, killing for pelts and leaving carcasses that draw the packs. Find their camp and break them up.",
+      "progress_text": "The poachers still at it?",
+      "complete_text": "That camp won't be skinning anything again. Good.",
+      "objectives": [
+        { "visit": "camp_small", "text": "Find the poachers' camp" },
+        { "kill": "bandit", "count": 5 }
+      ],
+      "rewards": { "xp": 460, "gold": 50, "reputation": { "townsfolk": 150, "bounty_hunters_guild": 50 } } },
+
+    { "id": "the_grey_mother", "name": "The Grey Mother", "level": 7,
+      "giver": { "npc": "forester" }, "turn_in": { "npc": "forester" },
+      "requires": [ "poachers_in_the_pines" ],
+      "text": "The packs answer to a she-wolf the old folk call the Grey Mother. She lairs in a den near here. Put her down and the woods will settle.",
+      "progress_text": "She still hunts. I hear her at night.",
+      "complete_text": "The Grey Mother, gone. The woods will be quieter for a generation. Take something for the road.",
+      "objectives": [
+        { "kill": "grey_mother", "text": "Hunt down the Grey Mother at her den" }
+      ],
+      "rewards": { "xp": 700, "gold": 90, "reputation": { "townsfolk": 300 },
+        "choose_one": [
+          { "gear": "chestplate", "parts": { "plate": "chest_plate:wolf_leather", "lining": "lining:linen" }, "affixes": [ "stalwart" ] },
+          { "gear": "bow", "parts": { "limbs": "bow_limbs:pine", "string": "bowstring:wolf_leather" }, "affixes": [ "keen" ] },
+          { "gear": "helm", "parts": { "shell": "helm_shell:wolf_leather", "lining": "lining:linen" }, "affixes": [ "hale" ] }
+        ] } },
+
+    { "id": "archers_in_the_heather", "name": "Archers in the Heather", "level": 7,
+      "giver": { "npc": "hill_warden" }, "turn_in": { "npc": "hill_warden" },
+      "text": "Bandit archers pick off travellers from the hilltops. Climb up and clear them out, and look over the old watchtower ruins while you're there.",
+      "progress_text": "Still getting shot at on the hill road, I hear.",
+      "complete_text": "Clear hilltops and a look at the old tower. That's a good day's work.",
+      "objectives": [
+        { "visit": "ruined_tower", "text": "Look over a ruined tower" },
+        { "kill": "bandit_archer", "count": 4 }
+      ],
+      "rewards": { "xp": 500, "gold": 55, "reputation": { "townsfolk": 150, "bounty_hunters_guild": 25 } } },
+
+    { "id": "brute_strength", "name": "Brute Strength", "level": 8,
+      "giver": { "npc": "hill_warden" }, "turn_in": { "npc": "hill_warden" },
+      "requires": [ "archers_in_the_heather" ],
+      "text": "Brutes have come down from the high ground to raid the herds. Fight them off and bring back hides; the tanner pays for brute hide.",
+      "progress_text": "How goes it with the brutes?",
+      "complete_text": "That's thick hide. The tanner will be pleased, and so am I.",
+      "objectives": [
+        { "kill": "brute", "count": 4 },
+        { "collect": "hide", "count": 3 }
+      ],
+      "rewards": { "xp": 580, "gold": 65, "reputation": { "townsfolk": 150 } } },
+
+    { "id": "the_lost_outpost", "name": "The Lost Outpost", "level": 9,
+      "giver": { "npc": "hill_warden" }, "turn_in": { "npc": "hill_warden" },
+      "requires": [ "brute_strength" ],
+      "text": "Our outpost on the hills stopped sending word. Go and see. If bandits took it, take it back.",
+      "progress_text": "Any word from the outpost?",
+      "complete_text": "Bandits, as I thought. And they answer to someone: a warlord who calls himself Gorm.",
+      "objectives": [
+        { "visit": "outpost", "text": "Reach an outpost" },
+        { "kill": "bandit", "count": 6 }
+      ],
+      "rewards": { "xp": 660, "gold": 75, "reputation": { "townsfolk": 200, "bounty_hunters_guild": 50 } } },
+
+    { "id": "the_hill_warlord", "name": "The Hill Warlord", "level": 10,
+      "giver": { "npc": "hill_warden" }, "turn_in": { "npc": "hill_warden" },
+      "requires": [ "the_lost_outpost" ],
+      "text": "Gorm the Hill Warlord holds the hills by fear. He's dug in at an outpost or the old tower ruins nearby. Break him, and the hills are free.",
+      "progress_text": "Gorm still lords it over the hills?",
+      "complete_text": "Gorm is beaten? Then the hills are ours. Take your pick of the armoury.",
+      "objectives": [
+        { "kill": "hill_warlord", "text": "Defeat Gorm the Hill Warlord" }
+      ],
+      "rewards": { "xp": 1000, "gold": 140, "reputation": { "townsfolk": 300, "bounty_hunters_guild": 100 },
+        "choose_one": [
+          { "gear": "sword", "parts": { "blade": "blade:steel", "hilt": "hilt:leather", "guard": "guard:steel" }, "affixes": [ "brutal" ] },
+          { "gear": "shield", "parts": { "face": "shield_face:steel", "rim": "rim:steel" }, "affixes": [ "stalwart" ] },
+          { "gear": "staff", "parts": { "shaft": "staff_shaft:pine", "focus": "focus_gem:ruby" }, "affixes": [ "sages" ] }
+        ] } },
+
+    { "id": "raiders_of_the_dunes", "name": "Raiders of the Dunes", "level": 10,
+      "giver": { "npc": "desert_scout" }, "turn_in": { "npc": "desert_scout" },
+      "text": "Dune raiders hit the caravans every week now. Ride out and hit them back, swords and bows both.",
+      "progress_text": "The raiders are still out there.",
+      "complete_text": "The caravans will move again. But the raiders spoke of the dead walking in the sand...",
+      "objectives": [
+        { "kill": "dune_raider", "count": 5 },
+        { "kill": "dune_archer", "count": 3 }
+      ],
+      "rewards": { "xp": 700, "gold": 80, "reputation": { "townsfolk": 150, "bounty_hunters_guild": 50 } } },
+
+    { "id": "bones_in_the_sand", "name": "Bones in the Sand", "level": 11,
+      "giver": { "npc": "desert_scout" }, "turn_in": { "npc": "desert_scout" },
+      "requires": [ "raiders_of_the_dunes" ],
+      "text": "The dead rise from the dunes, each one carrying a sigil of the sun. Bring me their sigils; I want to know who marks them.",
+      "progress_text": "Any sigils yet?",
+      "complete_text": "The sigil of the old Sun Kings. Their priests must be at it again.",
+      "objectives": [
+        { "kill": "sand_revenant", "count": 5 },
+        { "collect": "sun_sigil", "count": 4 }
+      ],
+      "rewards": { "xp": 800, "gold": 90, "reputation": { "townsfolk": 150, "temple": 50 } } },
+
+    { "id": "the_sun_shrine", "name": "The Sun Shrine", "level": 12,
+      "giver": { "npc": "desert_scout" }, "turn_in": { "npc": "desert_scout" },
+      "requires": [ "bones_in_the_sand" ],
+      "text": "Sun priests gather at the desert shrines to call up the dead. Find a shrine and end their rites.",
+      "progress_text": "Are the priests still chanting?",
+      "complete_text": "Their rites are broken. But they were waking someone: the last Sun King himself.",
+      "objectives": [
+        { "visit": "shrine", "text": "Find a desert shrine" },
+        { "kill": "sun_priest", "count": 3 }
+      ],
+      "rewards": { "xp": 900, "gold": 100, "reputation": { "townsfolk": 150, "temple": 100 } } },
+
+    { "id": "the_sun_king", "name": "The Sun King", "level": 13,
+      "giver": { "npc": "desert_scout" }, "turn_in": { "npc": "desert_scout" },
+      "requires": [ "the_sun_shrine" ],
+      "text": "The Sun King walks again, at a shrine or an old outpost not far from here. Send him back under the sand, for good.",
+      "progress_text": "The Sun King still walks.",
+      "complete_text": "The Sun King is dust. The desert owes you, and so do I. Choose your reward.",
+      "objectives": [
+        { "kill": "sun_king", "text": "Defeat the Sun King" }
+      ],
+      "rewards": { "xp": 1500, "gold": 200, "reputation": { "townsfolk": 300, "temple": 150 },
+        "choose_one": [
+          { "gear": "ring", "parts": { "band": "band:steel", "gem": "gem_setting:ruby" }, "affixes": [ "brutal", "keen" ] },
+          { "gear": "amulet", "parts": { "chain": "chain:steel", "pendant": "pendant:ruby" }, "affixes": [ "wellspring" ] },
+          { "gear": "chestplate", "parts": { "plate": "chest_plate:steel", "lining": "lining:linen" }, "affixes": [ "enduring" ] }
+        ] } },
+
+    { "id": "frost_wolves", "name": "Frost Wolves", "level": 13,
+      "giver": { "npc": "snow_trapper" }, "turn_in": { "npc": "snow_trapper" },
+      "text": "The frost wolves are starving and bold. Hunt them before they come for the village, and bring me pelts for the winter.",
+      "progress_text": "The frost wolves still circle.",
+      "complete_text": "Good pelts. We'll be warmer this winter, thanks to you.",
+      "objectives": [
+        { "kill": "frost_wolf", "count": 6 },
+        { "collect": "frost_pelt", "count": 4 }
+      ],
+      "rewards": { "xp": 1000, "gold": 110, "reputation": { "townsfolk": 150 } } },
+
+    { "id": "the_frozen_dead", "name": "The Frozen Dead", "level": 14,
+      "giver": { "npc": "snow_trapper" }, "turn_in": { "npc": "snow_trapper" },
+      "requires": [ "frost_wolves" ],
+      "text": "The dead have come out of the ice, blue and cold. Put them back down before they reach the village.",
+      "progress_text": "More of the frozen dead walk.",
+      "complete_text": "Something is waking things up out there. Something big.",
+      "objectives": [
+        { "kill": "ice_revenant", "count": 6 }
+      ],
+      "rewards": { "xp": 1100, "gold": 120, "reputation": { "townsfolk": 150, "temple": 50 } } },
+
+    { "id": "ogre_tracks", "name": "Ogre Tracks", "level": 15,
+      "giver": { "npc": "snow_trapper" }, "turn_in": { "npc": "snow_trapper" },
+      "requires": [ "the_frozen_dead" ],
+      "text": "There are ogre tracks around the old outpost, and they're fresh. Go and see how many there are, and thin them out.",
+      "progress_text": "How many ogres did you find?",
+      "complete_text": "Frost ogres, and they follow a bigger one. The Winter Ogre. My grandmother told stories.",
+      "objectives": [
+        { "visit": "outpost", "text": "Search an outpost in the snow" },
+        { "kill": "frost_ogre", "count": 2 }
+      ],
+      "rewards": { "xp": 1200, "gold": 130, "reputation": { "townsfolk": 200 } } },
+
+    { "id": "heart_of_winter", "name": "Heart of Winter", "level": 16,
+      "giver": { "npc": "snow_trapper" }, "turn_in": { "npc": "snow_trapper" },
+      "requires": [ "ogre_tracks" ],
+      "text": "The Winter Ogre has come down from the peaks and made its lair in the ruins near here. Kill it and the long winter breaks.",
+      "progress_text": "The Winter Ogre still lives.",
+      "complete_text": "You killed the Winter Ogre? Then spring will come. Here, take the best we have.",
+      "objectives": [
+        { "kill": "winter_ogre", "text": "Slay the Winter Ogre in its lair" }
+      ],
+      "rewards": { "xp": 2000, "gold": 260, "reputation": { "townsfolk": 400 },
+        "choose_one": [
+          { "gear": "chestplate", "parts": { "plate": "chest_plate:gravesteel", "lining": "lining:wolf_leather" }, "affixes": [ "stalwart", "hale" ] },
+          { "gear": "helm", "parts": { "shell": "helm_shell:gravesteel", "lining": "lining:linen" }, "affixes": [ "hale" ] },
+          { "gear": "boots", "parts": { "soles": "boot_soles:wolf_leather", "lining": "lining:linen" }, "affixes": [ "swift", "tireless" ] }
+        ] } },
+
+    { "id": "reavers_at_the_gate", "name": "Reavers at the Gate", "level": 16,
+      "giver": { "npc": "hold_thane" }, "turn_in": { "npc": "hold_thane" },
+      "text": "Reavers raid the passes to the hold. Meet them on the mountain and send them running.",
+      "progress_text": "The reavers still hold the passes.",
+      "complete_text": "The passes are open. The hold is grateful.",
+      "objectives": [
+        { "kill": "mountain_reaver", "count": 5 },
+        { "kill": "reaver_archer", "count": 3 }
+      ],
+      "rewards": { "xp": 1400, "gold": 150, "reputation": { "townsfolk": 150, "bounty_hunters_guild": 50 } } },
+
+    { "id": "stone_and_sinew", "name": "Stone and Sinew", "level": 17,
+      "giver": { "npc": "hold_thane" }, "turn_in": { "npc": "hold_thane" },
+      "requires": [ "reavers_at_the_gate" ],
+      "text": "The reavers have crag brutes with them now. Kill the brutes and bring me the reavers' tokens; I'll know which clans have joined them.",
+      "progress_text": "Bring me those tokens.",
+      "complete_text": "These are old clan tokens. Every clan in the mountains bows to someone. The Barrow King.",
+      "objectives": [
+        { "kill": "crag_brute", "count": 4 },
+        { "collect": "reaver_token", "count": 4 }
+      ],
+      "rewards": { "xp": 1500, "gold": 160, "reputation": { "townsfolk": 150 } } },
+
+    { "id": "the_old_tower", "name": "The Old Tower", "level": 18,
+      "giver": { "npc": "hold_thane" }, "turn_in": { "npc": "hold_thane" },
+      "requires": [ "stone_and_sinew" ],
+      "text": "Wights haunt the old tower ruins in the mountains. The Barrow King's servants. Climb up and destroy them.",
+      "progress_text": "Are the wights still in the tower?",
+      "complete_text": "His servants are gone. Now he will come out himself.",
+      "objectives": [
+        { "visit": "ruined_tower", "text": "Climb to a ruined tower" },
+        { "kill": "barrow_wight", "count": 3 }
+      ],
+      "rewards": { "xp": 1700, "gold": 180, "reputation": { "townsfolk": 200, "temple": 100 } } },
+
+    { "id": "the_barrow_king", "name": "The Barrow King", "level": 19,
+      "giver": { "npc": "hold_thane" }, "turn_in": { "npc": "hold_thane" },
+      "requires": [ "the_old_tower" ],
+      "text": "The Barrow King has risen in the tower ruins near here. He was old when this hold was young. End him, and swear the hold's oath with me.",
+      "progress_text": "The Barrow King still rules the heights.",
+      "complete_text": "The Barrow King has fallen. You'll always have a seat in this hall. Choose from the hold's treasury.",
+      "objectives": [
+        { "kill": "barrow_king", "text": "Defeat the Barrow King" }
+      ],
+      "rewards": { "xp": 2600, "gold": 400, "reputation": { "townsfolk": 500, "temple": 200 }, "items": [ { "item": "artificer_voucher", "count": 1 } ],
+        "choose_one": [
+          { "gear": "sword", "parts": { "blade": "blade:gravesteel", "hilt": "hilt:leather", "guard": "guard:gravesteel" }, "affixes": [ "lifedrinker", "brutal" ], "upgrade": 2 },
+          { "gear": "axe", "parts": { "head": "axe_head:gravesteel", "haft": "haft:pine" }, "affixes": [ "keen", "brutal" ], "upgrade": 2 },
+          { "gear": "staff", "parts": { "shaft": "staff_shaft:pine", "focus": "focus_gem:sapphire" }, "affixes": [ "sages", "keen" ], "upgrade": 2 }
+        ] } }
+  ],
+  "chains": [
+    { "id": "the_reeves_troubles", "name": "The Reeve's Troubles", "quests": [ "wolves_in_the_wheat", "thieves_on_the_road", "the_shrine_road", "the_ringleader" ] },
+    { "id": "the_foresters_call", "name": "The Forester's Call", "quests": [ "tracks_in_the_moss", "the_den", "poachers_in_the_pines", "the_grey_mother" ] },
+    { "id": "the_hill_wardens_watch", "name": "The Hill Warden's Watch", "quests": [ "archers_in_the_heather", "brute_strength", "the_lost_outpost", "the_hill_warlord" ] },
+    { "id": "sands_of_the_sun", "name": "Sands of the Sun", "quests": [ "raiders_of_the_dunes", "bones_in_the_sand", "the_sun_shrine", "the_sun_king" ] },
+    { "id": "the_long_winter", "name": "The Long Winter", "quests": [ "frost_wolves", "the_frozen_dead", "ogre_tracks", "heart_of_winter" ] },
+    { "id": "the_thanes_oath", "name": "The Thane's Oath", "quests": [ "reavers_at_the_gate", "stone_and_sinew", "the_old_tower", "the_barrow_king" ] }
+  ]
+}

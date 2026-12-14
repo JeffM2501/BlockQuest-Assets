@@ -50,6 +50,73 @@
         { "item": "raw_meat",  "min": 1, "max": 2, "weight": 4 },
         { "item": "hide",      "min": 1, "max": 1, "weight": 3 },
         { "item": "bone_dust", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "ringleader_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [25, 45],
+      "entries": [
+        { "item": "iron_ingot", "min": 2, "max": 3, "weight": 4 },
+        { "item": "leather", "min": 2, "max": 4, "weight": 3 },
+        { "item": "rune_swift", "min": 1, "max": 1, "weight": 1 },
+        { "item": "rune_steady", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "grey_mother_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [30, 55],
+      "entries": [
+        { "item": "wolf_pelt", "min": 3, "max": 5, "weight": 5 },
+        { "item": "wolf_leather", "min": 2, "max": 3, "weight": 3 },
+        { "item": "amethyst_shard", "min": 1, "max": 2, "weight": 2 },
+        { "item": "rune_woodsman", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "warlord_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [50, 90],
+      "entries": [
+        { "item": "steel_ingot", "min": 2, "max": 3, "weight": 4 },
+        { "item": "iron_ingot", "min": 3, "max": 5, "weight": 3 },
+        { "item": "ruby", "min": 1, "max": 1, "weight": 1 },
+        { "item": "rune_steady", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "desert_drops", "rolls_min": 1, "rolls_max": 2, "gold": [8, 18],
+      "entries": [
+        { "item": "sun_sigil", "min": 1, "max": 1, "weight": 5 },
+        { "item": "steel_ingot", "min": 1, "max": 1, "weight": 2 },
+        { "item": "linen", "min": 1, "max": 2, "weight": 3 },
+        { "item": "ruby", "min": 1, "max": 1, "weight": 1 },
+        { "item": "coal", "min": 1, "max": 3, "weight": 2 }
+      ] },
+    { "id": "sun_king_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [80, 140],
+      "entries": [
+        { "item": "grave_iron_ingot", "min": 2, "max": 3, "weight": 4 },
+        { "item": "sun_sigil", "min": 3, "max": 5, "weight": 3 },
+        { "item": "ruby", "min": 1, "max": 2, "weight": 2 },
+        { "item": "rune_glowing", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "frost_drops", "rolls_min": 1, "rolls_max": 2, "gold": [10, 20],
+      "entries": [
+        { "item": "frost_pelt", "min": 1, "max": 1, "weight": 5 },
+        { "item": "steel_ingot", "min": 1, "max": 1, "weight": 2 },
+        { "item": "hide", "min": 1, "max": 2, "weight": 3 },
+        { "item": "sapphire", "min": 1, "max": 1, "weight": 1 },
+        { "item": "bone_dust", "min": 1, "max": 2, "weight": 2 }
+      ] },
+    { "id": "winter_ogre_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [100, 170],
+      "entries": [
+        { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 },
+        { "item": "frost_pelt", "min": 3, "max": 5, "weight": 3 },
+        { "item": "sapphire", "min": 1, "max": 2, "weight": 2 },
+        { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "reaver_drops", "rolls_min": 1, "rolls_max": 2, "gold": [14, 26],
+      "entries": [
+        { "item": "reaver_token", "min": 1, "max": 1, "weight": 5 },
+        { "item": "steel_ingot", "min": 1, "max": 2, "weight": 3 },
+        { "item": "grave_iron_ingot", "min": 1, "max": 1, "weight": 1 },
+        { "item": "amethyst_shard", "min": 1, "max": 2, "weight": 2 },
+        { "item": "coal", "min": 2, "max": 3, "weight": 2 }
+      ] },
+    { "id": "barrow_king_spoils", "rolls_min": 3, "rolls_max": 3, "gold": [140, 220],
+      "entries": [
+        { "item": "grave_iron_ingot", "min": 3, "max": 5, "weight": 4 },
+        { "item": "warden_core", "min": 1, "max": 1, "weight": 1 },
+        { "item": "ruby", "min": 1, "max": 2, "weight": 2 },
+        { "item": "sapphire", "min": 1, "max": 2, "weight": 2 },
+        { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 }
       ] }
   ]
 }

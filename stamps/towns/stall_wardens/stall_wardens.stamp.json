@@ -1,0 +1,75 @@
+{
+  "id": "stall_wardens",
+  "type": "town_part",
+  "size": [7, 6, 6],
+  "anchor": [3, 1, 3],
+  "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 4 },
+  "markers": [
+    { "type": "npc_anchor", "pos": [1, 1, 1], "tag": "village_reeve" },
+    { "type": "npc_anchor", "pos": [3, 1, 1], "tag": "forester" },
+    { "type": "npc_anchor", "pos": [5, 1, 1], "tag": "hill_warden" }
+  ],
+  "town": { "district": "market", "tags": ["stall", "quest_givers"] },
+  "palette": {
+    ".": "air",
+    "#": "cobblestone",
+    "A": "stripped_log",
+    "B": "wood_planks",
+    "D": {"block": "wood_planks", "shape": "partial", "height": 2},
+    "E": "lantern",
+    "F": {"block": "wood_planks", "shape": "partial", "height": 1},
+    "G": "cloth_green",
+    "H": {"block": "cloth_green", "shape": "ramp", "orient": "N"}
+  },
+  "layers": [
+    [
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######",
+      "#######"
+    ],
+    [
+      "ABBBBBA",
+      ".......",
+      ".......",
+      ".DDDDD.",
+      "A.....A",
+      "......."
+    ],
+    [
+      "AEFFFFA",
+      ".......",
+      ".......",
+      ".......",
+      "A.....A",
+      "......."
+    ],
+    [
+      "A.....A",
+      ".......",
+      ".......",
+      ".......",
+      "A.....A",
+      "......."
+    ],
+    [
+      "GGGGGGG",
+      "GGGGGGG",
+      "HHHHHHH",
+      "HHHHHHH",
+      "HHHHHHH",
+      "......."
+    ],
+    [
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+    ]
+  ]
+}
