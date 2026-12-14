@@ -1,7 +1,7 @@
 {
   "id": "city", "name": "City", "tier": "city",
   "script": "walled_town",
-  "biomes": ["plains", "hills", "forrest"], "weight": 0.35,
+  "biomes": ["plains", "hills", "forest"], "weight": 0.35,
   "radius": 158, "relief": [0, 18], "min_parts": 60,
   "districts": ["temple", "market", "crafting", "farm", "guild", "guard", "wall", "house"],
   "themes": { "*": "city" },
