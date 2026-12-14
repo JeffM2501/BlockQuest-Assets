@@ -12,11 +12,11 @@
   "params": {
     "market_half": 9, "rings": [16, 36], "wall": true, "wall_margin": 26,
     "road": "gravel", "paving": "cobblestone",
-    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler", "stall_wardens"],
+    "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
     "quarters": {
       "NE": ["temple_small"],
       "NW": ["smithy", "carpentry", "enchanter_tower"],
-      "SE": ["guild_adventurers", "inn"],
+      "SE": ["guild_adventurers", "inn", "stall_wardens"],
       "SW": ["barracks", "guard_tower"]
     },
     "water": [ { "id": "well", "w": 3 }, { "id": "garden_pond", "w": 2 } ],
