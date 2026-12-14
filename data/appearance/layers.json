@@ -112,14 +112,15 @@
   "species": {
     "humanoid": {
       "skin_palette": [
-        "#F4CCA8",
-        "#E0B48C",
+        "#F5D0B5",
+        "#EAC09E",
         "#C89268",
         "#9E6A45",
         "#6E462C"
       ],
       "hair_palette": [
         "#6B4326",
+        "#E27E22",
         "#D9B258",
         "#A44628",
         "#2B2932",
@@ -127,18 +128,18 @@
         "#506488"
       ],
       "eye_palette": [
-        "#4E392C",
         "#3E78B8",
-        "#488C4A",
+        "#2E9E56",
+        "#4E392C",
         "#7A6A42",
         "#8E58C8"
       ],
       "accent_palette": [
-        "#383A44",
+        "#244634",
         "#B84236",
         "#3E6AA8",
-        "#488246",
         "#D4AE48",
+        "#383A44",
         "#8A4EC8"
       ],
       "base_skin": [
@@ -393,7 +394,8 @@
           "tint": "hair",
           "faces": {
             "head_front": "layers/facial_hair/goatee_front"
-          }
+          },
+          "model": "hair/beard_goatee"
         },
         {
           "id": "full_beard",
@@ -403,7 +405,8 @@
             "head_front": "layers/facial_hair/full_beard_front",
             "head_side_l": "layers/facial_hair/full_beard_side",
             "head_side_r": "layers/facial_hair/full_beard_side"
-          }
+          },
+          "model": "hair/beard_full"
         },
         {
           "id": "elder_beard",
@@ -413,10 +416,43 @@
             "head_front": "layers/facial_hair/elder_beard_front",
             "head_side_l": "layers/facial_hair/elder_beard_side",
             "head_side_r": "layers/facial_hair/elder_beard_side"
-          }
+          },
+          "model": "hair/beard_elder"
         }
       ],
       "hair": [
+        {
+          "id": "tousled",
+          "name": "Tousled Hero",
+          "tint": "hair",
+          "model": "hair/tousled",
+          "faces": {
+            "head_top": "layers/hair/bangs_top",
+            "head_back": "layers/hair/bangs_back"
+          }
+        },
+        {
+          "id": "side_braid",
+          "name": "Side Braid",
+          "tint": "hair",
+          "model": "hair/side_braid",
+          "accent_tint": "accent",
+          "faces": {
+            "head_top": "layers/hair/bob_top",
+            "head_back": "layers/hair/bob_back"
+          }
+        },
+        {
+          "id": "ponytail",
+          "name": "Adventurer Tail",
+          "tint": "hair",
+          "model": "hair/ponytail",
+          "accent_tint": "accent",
+          "faces": {
+            "head_top": "layers/hair/side_sweep_top",
+            "head_back": "layers/hair/side_sweep_back"
+          }
+        },
         {
           "id": "bangs",
           "name": "Layered Bangs",
@@ -427,7 +463,8 @@
             "head_side_l": "layers/hair/bangs_side",
             "head_side_r": "layers/hair/bangs_side",
             "head_back": "layers/hair/bangs_back"
-          }
+          },
+          "model": "hair/bangs"
         },
         {
           "id": "spiky",
@@ -439,7 +476,8 @@
             "head_side_l": "layers/hair/spiky_side",
             "head_side_r": "layers/hair/spiky_side",
             "head_back": "layers/hair/spiky_back"
-          }
+          },
+          "model": "hair/spiky"
         },
         {
           "id": "side_sweep",
@@ -451,7 +489,8 @@
             "head_side_l": "layers/hair/side_sweep_side",
             "head_side_r": "layers/hair/side_sweep_side",
             "head_back": "layers/hair/side_sweep_back"
-          }
+          },
+          "model": "hair/side_sweep"
         },
         {
           "id": "bob",
@@ -463,7 +502,8 @@
             "head_side_l": "layers/hair/bob_side",
             "head_side_r": "layers/hair/bob_side",
             "head_back": "layers/hair/bob_back"
-          }
+          },
+          "model": "hair/bob"
         },
         {
           "id": "scholar",
@@ -475,7 +515,8 @@
             "head_side_l": "layers/hair/scholar_side",
             "head_side_r": "layers/hair/scholar_side",
             "head_back": "layers/hair/scholar_back"
-          }
+          },
+          "model": "hair/scholar"
         },
         {
           "id": "mohawk",
@@ -487,7 +528,8 @@
             "head_side_l": "layers/hair/mohawk_side",
             "head_side_r": "layers/hair/mohawk_side",
             "head_back": "layers/hair/mohawk_back"
-          }
+          },
+          "model": "hair/mohawk"
         },
         {
           "id": "shaved",
@@ -508,6 +550,14 @@
         }
       ],
       "accessory": [
+        {
+          "id": "cheek_plaster",
+          "name": "Cheek Bandage",
+          "tint": "none",
+          "model": "wearables/cheek_plaster",
+          "primary_tint": "none",
+          "faces": {}
+        },
         {
           "id": "glasses_round",
           "name": "Round Glasses",
@@ -576,6 +626,329 @@
             "head_side_l": "layers/accessories/circlet_side",
             "head_side_r": "layers/accessories/circlet_side"
           }
+        },
+        {
+          "id": "outlaw_mask_3d",
+          "name": "Bandit Mask",
+          "tint": "none",
+          "model": "wearables/bandit_mask",
+          "primary_tint": "none",
+          "player": false,
+          "faces": {}
+        }
+      ],
+      "body_types": [
+        {
+          "id": "male",
+          "name": "Athletic",
+          "model": "humanoid",
+          "female": false
+        },
+        {
+          "id": "female",
+          "name": "Curvy",
+          "model": "humanoid_female",
+          "female": true
+        }
+      ],
+      "primary_palette": [
+        "#4E78AD",
+        "#88C08E",
+        "#A63E38",
+        "#C89238",
+        "#6B8E23",
+        "#6E4E9E",
+        "#3C78B4",
+        "#4A505E"
+      ],
+      "secondary_palette": [
+        "#685040",
+        "#6E432A",
+        "#3E404A",
+        "#4C5840",
+        "#34445E",
+        "#2E2A28"
+      ],
+      "headgear": [
+        {
+          "id": "hat_trader",
+          "name": "Traveller Hat",
+          "model": "wearables/hat_trader",
+          "primary_tint": "secondary",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "hat_straw",
+          "name": "Straw Sunhat",
+          "model": "wearables/hat_straw",
+          "primary_tint": "none",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "hood_cloth",
+          "name": "Deep Hood",
+          "model": "wearables/hood_cloth",
+          "primary_tint": "primary",
+          "hides_hair": true,
+          "player": false
+        },
+        {
+          "id": "helm_guard",
+          "name": "Guard Helmet",
+          "model": "wearables/helm_guard",
+          "primary_tint": "none",
+          "hides_hair": true,
+          "player": false
+        },
+        {
+          "id": "scarf_neck",
+          "name": "Warm Scarf",
+          "model": "wearables/scarf_neck",
+          "primary_tint": "accent",
+          "player": false
+        }
+      ],
+      "top": [
+        {
+          "id": "tunic_laced",
+          "name": "Laced Tunic",
+          "model": "wearables/tunic_laced",
+          "female_model": "wearables/tunic_laced_f",
+          "primary_tint": "primary"
+        },
+        {
+          "id": "tunic_scoop",
+          "name": "Asymmetric Tunic",
+          "model": "wearables/tunic_scoop",
+          "female_model": "wearables/tunic_scoop_f",
+          "primary_tint": "primary"
+        },
+        {
+          "id": "vest_quilted",
+          "name": "Quilted Doublet",
+          "model": "wearables/vest_quilted",
+          "female_model": "wearables/vest_quilted_f",
+          "primary_tint": "primary"
+        },
+        {
+          "id": "tunic_ranger",
+          "name": "Ranger Jerkin",
+          "model": "wearables/tunic_ranger",
+          "female_model": "wearables/tunic_ranger_f",
+          "primary_tint": "primary"
+        },
+        {
+          "id": "overalls_farmer",
+          "name": "Work Overalls",
+          "model": "wearables/overalls_farmer",
+          "female_model": "wearables/overalls_farmer_f",
+          "primary_tint": "primary",
+          "accent_tint": "secondary",
+          "player": false
+        },
+        {
+          "id": "robe_keeper",
+          "name": "Mystic Robe",
+          "model": "wearables/robe_keeper",
+          "female_model": "wearables/robe_keeper_f",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "armor_guard",
+          "name": "Guard Plate",
+          "model": "wearables/armor_guard",
+          "female_model": "wearables/armor_guard_f",
+          "primary_tint": "none",
+          "accent_tint": "none",
+          "player": false
+        }
+      ],
+      "hands": [
+        {
+          "id": "wraps_and_gloves",
+          "name": "Wraps & Gloves",
+          "model": "wearables/wraps_and_gloves",
+          "female_model": "wearables/wraps_and_gloves_f"
+        },
+        {
+          "id": "bracer_and_gloves",
+          "name": "Bracer & Gloves",
+          "model": "wearables/bracer_and_gloves",
+          "female_model": "wearables/bracer_and_gloves_f"
+        },
+        {
+          "id": "fingerless_gloves",
+          "name": "Fingerless Gloves",
+          "model": "wearables/fingerless_gloves",
+          "female_model": "wearables/fingerless_gloves_f"
+        },
+        {
+          "id": "work_gloves",
+          "name": "Leather Work Gloves",
+          "model": "wearables/work_gloves",
+          "female_model": "wearables/work_gloves_f"
+        },
+        {
+          "id": "gauntlets_plate",
+          "name": "Steel Gauntlets",
+          "model": "wearables/gauntlets_plate",
+          "female_model": "wearables/gauntlets_plate_f",
+          "player": false
+        }
+      ],
+      "waist": [
+        {
+          "id": "belt_leather_pouch",
+          "name": "Pouch Belt",
+          "model": "wearables/belt_leather_pouch",
+          "female_model": "wearables/belt_leather_pouch_f",
+          "primary_tint": "none",
+          "accent_tint": "none"
+        },
+        {
+          "id": "belt_sash",
+          "name": "Woven Sash",
+          "model": "wearables/belt_sash",
+          "female_model": "wearables/belt_sash_f",
+          "primary_tint": "accent"
+        },
+        {
+          "id": "apron_leather",
+          "name": "Artisan Apron",
+          "model": "wearables/apron_leather",
+          "female_model": "wearables/apron_leather_f",
+          "primary_tint": "none",
+          "player": false
+        },
+        {
+          "id": "apron_cloth",
+          "name": "Linen Apron",
+          "model": "wearables/apron_cloth",
+          "female_model": "wearables/apron_cloth_f",
+          "primary_tint": "none",
+          "player": false
+        },
+        {
+          "id": "stole_liturgical",
+          "name": "Ceremonial Stole",
+          "model": "wearables/stole_liturgical",
+          "female_model": "wearables/stole_liturgical_f",
+          "primary_tint": "none",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "tabard_guard",
+          "name": "Guard Tabard",
+          "model": "wearables/tabard_guard",
+          "female_model": "wearables/tabard_guard_f",
+          "primary_tint": "none",
+          "player": false
+        }
+      ],
+      "legs": [
+        {
+          "id": "trousers_adventurer",
+          "name": "Adventurer Trousers",
+          "model": "wearables/trousers_adventurer",
+          "female_model": "wearables/trousers_adventurer_f",
+          "primary_tint": "secondary"
+        },
+        {
+          "id": "legs_chainmail",
+          "name": "Chainmail Chausses",
+          "model": "wearables/legs_chainmail",
+          "female_model": "wearables/legs_chainmail_f",
+          "primary_tint": "none",
+          "player": false
+        }
+      ],
+      "feet": [
+        {
+          "id": "boots_cuffed_grey",
+          "name": "Cuffed Grey Boots",
+          "model": "wearables/boots_cuffed_grey"
+        },
+        {
+          "id": "boots_buckled_brown",
+          "name": "Buckled Trail Boots",
+          "model": "wearables/boots_buckled_brown"
+        },
+        {
+          "id": "boots_simple",
+          "name": "Town Shoes",
+          "model": "wearables/boots_simple"
+        },
+        {
+          "id": "boots_plate",
+          "name": "Steel Sabatons",
+          "model": "wearables/boots_plate",
+          "player": false
+        }
+      ],
+      "back": [
+        {
+          "id": "pack_trader",
+          "name": "Merchant Pack",
+          "model": "wearables/pack_trader",
+          "player": false
+        },
+        {
+          "id": "quiver_arrows",
+          "name": "Arrow Quiver",
+          "model": "wearables/quiver_arrows",
+          "player": false
+        }
+      ],
+      "main_hand": [
+        {
+          "id": "prop_sword",
+          "name": "Steel Sword",
+          "model": "wearables/prop_sword",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_hoe",
+          "name": "Farm Hoe",
+          "model": "wearables/prop_hoe",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_hammer",
+          "name": "Forge Hammer",
+          "model": "wearables/prop_hammer",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_staff",
+          "name": "Focus Staff",
+          "model": "wearables/prop_staff",
+          "socket": "hand_r",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "off_hand": [
+        {
+          "id": "prop_shield",
+          "name": "Guard Shield",
+          "model": "wearables/prop_shield",
+          "socket": "hand_l",
+          "player": false
+        },
+        {
+          "id": "prop_bow",
+          "name": "Recurve Bow",
+          "model": "wearables/prop_bow",
+          "socket": "hand_l",
+          "player": false
         }
       ]
     },
@@ -779,6 +1152,17 @@
         "#6CF0D8",
         "#7E3A32"
       ],
+      "primary_palette": [
+        "#6A4228",
+        "#4A3A70",
+        "#3E5C48",
+        "#3A363C"
+      ],
+      "secondary_palette": [
+        "#3A2820",
+        "#2E2A36",
+        "#26342C"
+      ],
       "base_skin": [
         {
           "id": "skull_bone",
@@ -860,6 +1244,211 @@
             "head_side_r": "layers/accessories/headband_side",
             "head_back": "layers/accessories/headband_side"
           }
+        }
+      ],
+      "headgear": [
+        {
+          "id": "hood_cloth",
+          "name": "Deep Hood",
+          "model": "wearables/hood_cloth",
+          "primary_tint": "primary",
+          "hides_hair": true,
+          "player": false
+        },
+        {
+          "id": "helm_guard",
+          "name": "Guard Helmet",
+          "model": "wearables/helm_guard",
+          "primary_tint": "none",
+          "hides_hair": true,
+          "player": false
+        },
+        {
+          "id": "crown_warden",
+          "name": "Warden Crown",
+          "model": "wearables/crown_warden",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "top": [
+        {
+          "id": "armor_skeleton_raider",
+          "name": "Raider Pauldrons",
+          "model": "wearables/armor_skeleton_raider",
+          "primary_tint": "none",
+          "accent_tint": "none",
+          "player": false
+        },
+        {
+          "id": "tunic_ranger",
+          "name": "Ranger Tunic",
+          "model": "wearables/tunic_ranger",
+          "primary_tint": "primary",
+          "accent_tint": "secondary",
+          "player": false
+        },
+        {
+          "id": "robe_keeper",
+          "name": "Mystic Robe",
+          "model": "wearables/robe_keeper",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "armor_warden",
+          "name": "Warden Mantle",
+          "model": "wearables/armor_warden",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "hands": [
+        {
+          "id": "bracer_skeleton",
+          "name": "Strapped Bracers",
+          "model": "wearables/bracer_skeleton",
+          "primary_tint": "none",
+          "player": false
+        },
+        {
+          "id": "wraps_and_gloves",
+          "name": "Wraps & Gloves",
+          "model": "wearables/wraps_and_gloves",
+          "player": false
+        },
+        {
+          "id": "gauntlets_plate",
+          "name": "Steel Gauntlets",
+          "model": "wearables/gauntlets_plate",
+          "player": false
+        }
+      ],
+      "waist": [
+        {
+          "id": "belt_skeleton_skull",
+          "name": "Skull Buckle Belt",
+          "model": "wearables/belt_skeleton_skull",
+          "primary_tint": "none",
+          "player": false
+        },
+        {
+          "id": "belt_leather_pouch",
+          "name": "Pouch Belt",
+          "model": "wearables/belt_leather_pouch",
+          "primary_tint": "none",
+          "accent_tint": "none",
+          "player": false
+        },
+        {
+          "id": "stole_liturgical",
+          "name": "Ceremonial Stole",
+          "model": "wearables/stole_liturgical",
+          "primary_tint": "none",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "legs": [
+        {
+          "id": "legs_chainmail",
+          "name": "Chainmail Chausses",
+          "model": "wearables/legs_chainmail",
+          "primary_tint": "none",
+          "player": false
+        }
+      ],
+      "feet": [
+        {
+          "id": "boots_skeleton",
+          "name": "Strapped Boots",
+          "model": "wearables/boots_skeleton",
+          "primary_tint": "none",
+          "player": false
+        },
+        {
+          "id": "boots_cuffed_grey",
+          "name": "Cuffed Grey Boots",
+          "model": "wearables/boots_cuffed_grey",
+          "player": false
+        },
+        {
+          "id": "boots_plate",
+          "name": "Steel Sabatons",
+          "model": "wearables/boots_plate",
+          "player": false
+        }
+      ],
+      "back": [
+        {
+          "id": "quiver_arrows",
+          "name": "Arrow Quiver",
+          "model": "wearables/quiver_arrows",
+          "player": false
+        }
+      ],
+      "main_hand": [
+        {
+          "id": "prop_mace_iron",
+          "name": "Iron Mace",
+          "model": "wearables/prop_mace_iron",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_battleaxe_iron",
+          "name": "Iron Battleaxe",
+          "model": "wearables/prop_battleaxe_iron",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_warhammer_iron",
+          "name": "Iron Warhammer",
+          "model": "wearables/prop_warhammer_iron",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_sword",
+          "name": "Steel Sword",
+          "model": "wearables/prop_sword",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_staff",
+          "name": "Focus Staff",
+          "model": "wearables/prop_staff",
+          "socket": "hand_r",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "prop_censer",
+          "name": "Grave Censer",
+          "model": "wearables/prop_censer",
+          "socket": "hand_r",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "off_hand": [
+        {
+          "id": "prop_bow",
+          "name": "Recurve Bow",
+          "model": "wearables/prop_bow",
+          "socket": "hand_l",
+          "player": false
+        },
+        {
+          "id": "prop_shield",
+          "name": "Guard Shield",
+          "model": "wearables/prop_shield",
+          "socket": "hand_l",
+          "player": false
         }
       ]
     },
