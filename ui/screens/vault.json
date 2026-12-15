@@ -1,0 +1,33 @@
+{
+  "name": "vault",
+  "layer": 3,
+  "root": { "id": "vault", "type": "window", "style": "window", "anchor": "left", "offset": [24, -40], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "castle-emblem", "color": "#D4AF37" },
+        { "id": "vault.title", "type": "label", "style": "title", "text": "Company Vault" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "vault.used", "type": "label", "style": "small", "text": "" },
+        { "id": "vault.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 12, "children": [
+        { "type": "panel", "stack": "column", "spacing": 8, "children": [
+          { "type": "panel", "stack": "row", "spacing": 4, "align": "center", "fill": "w", "children": [
+            { "id": "vtab.0", "type": "button", "style": "tab", "text": "Tab 1" },
+            { "id": "vtab.1", "type": "button", "style": "tab", "text": "Tab 2" },
+            { "id": "vtab.2", "type": "button", "style": "tab", "text": "Tab 3" },
+            { "id": "vtab.3", "type": "button", "style": "tab", "text": "Tab 4" } ] },
+          { "id": "vault.grid", "type": "panel", "stack": "column", "spacing": 4 },
+          { "id": "vault.limits", "type": "label", "style": "small", "text": "" },
+          { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+            { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+            { "id": "vault.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "0" },
+            { "type": "spacer", "fill": "w" },
+            { "id": "vault.amount", "type": "input", "style": "input", "size": [110, 0], "text": "Gold", "max_length": 10 },
+            { "id": "vault.take", "type": "button", "style": "button", "text": "Take", "tooltip": "Take gold from the company purse" },
+            { "id": "vault.pay", "type": "button", "style": "button", "text": "Pay in", "tooltip": "Put gold in the company purse" } ] } ] },
+        { "type": "panel", "stack": "column", "spacing": 6, "children": [
+          { "type": "label", "font": "bold", "text": "Log" },
+          { "id": "vault.log", "type": "list", "stack": "column", "spacing": 2, "size": [330, 260] } ] } ] },
+      { "type": "label", "style": "small",
+        "text": "Drag between vault and bag (shift: half). Double click: move it across." } ] } ] }
+}
