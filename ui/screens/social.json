@@ -1,0 +1,20 @@
+{
+  "name": "social",
+  "layer": 3,
+  "root": { "id": "social", "type": "window", "style": "window", "anchor": "top_right", "offset": [-24, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "conversation", "color": "#D4AF37" },
+        { "id": "social.title", "type": "label", "style": "title", "text": "Social" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "social.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (O or Esc)" } ] },
+      { "id": "social.tabs", "type": "panel", "stack": "row", "spacing": 4, "children": [
+        { "id": "social.tab.who", "type": "button", "style": "tab_active", "text": "Who", "tooltip": "Who is online (/who)" },
+        { "id": "social.tab.friends", "type": "button", "style": "tab", "text": "Friends", "tooltip": "Your friends (/friend name)" },
+        { "id": "social.tab.ignore", "type": "button", "style": "tab", "text": "Ignore", "tooltip": "Players you ignore (/ignore name)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "id": "social.input", "type": "input", "style": "input", "size": [380, 0], "text": "", "max_length": 64 },
+        { "id": "social.go", "type": "button", "text": "Search" } ] },
+      { "id": "social.hint", "type": "label", "style": "small", "text": "" },
+      { "id": "social.list", "type": "list", "stack": "column", "spacing": 3, "size": [580, 300] } ] } ] }
+}
