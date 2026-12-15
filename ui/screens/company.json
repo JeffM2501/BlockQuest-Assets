@@ -16,6 +16,12 @@
         { "type": "spacer", "fill": "w" },
         { "id": "co.offline", "type": "checkbox", "text": "Show offline", "tooltip": "List members who are offline too" } ] },
       { "id": "co.list", "type": "list", "stack": "column", "spacing": 3, "size": [580, 300] },
+      { "id": "co.purse.row", "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+        { "id": "co.purse", "type": "label", "style": "small", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "co.deposit", "type": "button", "style": "button", "text": "Pay in", "tooltip": "Put some of your gold in the company purse" },
+        { "id": "co.release", "type": "button", "style": "button", "text": "Give up hall", "tooltip": "End the company's lease on its hall" } ] },
       { "id": "co.edit", "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
         { "id": "co.input", "type": "input", "style": "input", "size": [300, 0], "text": "", "max_length": 200 },
         { "id": "co.go", "type": "button", "style": "button", "text": "Invite" },

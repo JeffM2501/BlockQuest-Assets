@@ -1,0 +1,19 @@
+{
+  "name": "company_hall",
+  "layer": 4,
+  "root": { "id": "company_hall", "type": "window", "style": "parchment", "anchor": "center", "offset": [0, 60], "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "castle-emblem", "color": "#7A4E2D" },
+        { "id": "hall.title", "type": "label", "font": "title", "color": "#3A2A18", "text": "Company hall" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "hall.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "hall.status", "type": "label", "font": "bold", "color": "#3A2A18", "text": "" },
+      { "id": "hall.terms", "type": "label", "wrap": true, "size": [420, 0], "color": "#3A2A18", "text": "" },
+      { "id": "hall.problem", "type": "label", "style": "small", "wrap": true, "size": [420, 0], "color": "#9A3324", "text": "" },
+      { "type": "panel", "stack": "row", "spacing": 10, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+        { "id": "hall.purse", "type": "label", "color": "#3A2A18", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "hall.go", "type": "button", "style": "button", "text": "Lease it", "size": [130, 0] } ] } ] } ] }
+}

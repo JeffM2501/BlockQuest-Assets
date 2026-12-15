@@ -213,6 +213,8 @@
     { "id": 88, "name": "bounty_board", "debug_color": "#8A6A44", "tint_noise": 0.04, "allow_partial": false, "allow_ramp": false,
       "textures": { "top": "oak_planks", "sides": "workbench_side", "bottom": "oak_planks" } },
     { "id": 89, "name": "mailbox", "debug_color": "#B23A32", "tint_noise": 0.03, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "pine_planks", "sides": "cloth_red", "bottom": "pine_planks" } }
+      "textures": { "top": "pine_planks", "sides": "cloth_red", "bottom": "pine_planks" } },
+    { "id": 90, "name": "company_vault", "debug_color": "#6A6E78", "tint_noise": 0.03, "allow_partial": false, "allow_ramp": false,
+      "textures": { "top": "iron_door", "sides": "iron_door", "bottom": "pine_planks" } }
   ]
 }

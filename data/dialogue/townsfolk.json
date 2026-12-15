@@ -55,6 +55,18 @@
             { "text": "Need a hand with anything?", "do": ["services"] },
             { "text": "Goodbye." } ] } } },
 
+    { "id": "hall_clerk_talk", "npcs": ["hall_clerk"],
+      "start": [ { "node": "greet" } ],
+      "nodes": {
+        "greet": { "text": "Company halls, {name}, let by the week. Five hundred down, which covers the first week, then a hundred every week after, out of the company purse. Miss the rent and the hall goes back on the books.",
+          "choices": [
+            { "text": "Show me the ledger for this hall.", "do": ["hall"] },
+            { "text": "What does a hall give a company?", "next": "why" },
+            { "text": "Goodbye." } ] },
+        "why": { "text": "A roof over the company's head, and the vault in the back room that every member can reach. Only the leader signs the lease, mind. Anyone in the company can pay into the purse.",
+          "choices": [
+            { "text": "Show me the ledger.", "do": ["hall"] },
+            { "text": "Goodbye." } ] } } },
     { "id": "guildmaster_talk", "npcs": ["guildmaster_npc"],
       "start": [ { "if": { "level": 7 }, "node": "seasoned" }, { "node": "greet" } ],
       "nodes": {
