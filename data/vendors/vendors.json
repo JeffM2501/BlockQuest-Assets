@@ -25,7 +25,7 @@
         { "item": "linen_bandage", "count": 2 },
         { "item": "minor_healing_potion", "stock": 6 }
       ] },
-    { "id": "shrine_keeper", "name": "Shrine Keeper", "creature": "keeper_npc",
+    { "id": "shrine_keeper", "name": "Shrine Keeper", "creature": "keeper_npc", "faction": "temple",
       "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
       "buys": ["rune", "material"],
       "sells": [
@@ -135,7 +135,7 @@
         { "item": "shield_face", "variant": "oak" },
         { "item": "workbench",   "price": 40 }
       ] },
-    { "id": "enchanter_trainer", "name": "Master Enchanter", "creature": "enchanter_npc",
+    { "id": "enchanter_trainer", "name": "Master Enchanter", "creature": "enchanter_npc", "faction": "mages_guild",
       "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
       "buys": ["rune", "material"],
       "sells": [
