@@ -211,6 +211,8 @@
       "textures": { "top": "slate_tiles", "sides": "workbench_side", "bottom": "oak_planks" },
       "light": { "color": [0.5, 1.0, 0.7], "radius": 5.0, "intensity": 0.9, "flicker": 0.1 } },
     { "id": 88, "name": "bounty_board", "debug_color": "#8A6A44", "tint_noise": 0.04, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "oak_planks", "sides": "workbench_side", "bottom": "oak_planks" } }
+      "textures": { "top": "oak_planks", "sides": "workbench_side", "bottom": "oak_planks" } },
+    { "id": 89, "name": "mailbox", "debug_color": "#B23A32", "tint_noise": 0.03, "allow_partial": false, "allow_ramp": false,
+      "textures": { "top": "pine_planks", "sides": "cloth_red", "bottom": "pine_planks" } }
   ]
 }

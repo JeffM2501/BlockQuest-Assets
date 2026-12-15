@@ -1,0 +1,42 @@
+{
+  "name": "mail",
+  "layer": 3,
+  "root": { "id": "mail", "type": "window", "style": "window", "anchor": "center", "offset": [0, -40], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "quill-ink", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Mailbox" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "mail.count", "type": "label", "style": "small", "text": "" },
+        { "id": "mail.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 4, "children": [
+        { "id": "mail.tab.inbox", "type": "button", "style": "tab_active", "text": "Inbox", "tooltip": "Letters to you" },
+        { "id": "mail.tab.send", "type": "button", "style": "tab", "text": "Send", "tooltip": "Write a letter, with gold and items if you like" } ] },
+      { "id": "mail.inbox", "type": "panel", "stack": "row", "spacing": 12, "children": [
+        { "id": "mail.list", "type": "list", "stack": "column", "spacing": 3, "size": [300, 360] },
+        { "id": "mail.letter", "type": "panel", "style": "parchment", "stack": "column", "spacing": 6, "size": [400, 360] } ] },
+      { "id": "mail.send", "type": "panel", "stack": "column", "spacing": 6, "visible": false, "children": [
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "type": "label", "text": "To", "size": [70, 0] },
+          { "id": "mail.to", "type": "input", "style": "input", "size": [240, 0], "text": "", "max_length": 24 } ] },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "type": "label", "text": "Subject", "size": [70, 0] },
+          { "id": "mail.subject", "type": "input", "style": "input", "size": [500, 0], "text": "", "max_length": 60 } ] },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "type": "label", "text": "Message", "size": [70, 0] },
+          { "id": "mail.body", "type": "input", "style": "input", "size": [630, 0], "text": "", "max_length": 500 } ] },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "type": "label", "text": "Gold", "size": [70, 0] },
+          { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+          { "id": "mail.gold", "type": "input", "style": "input", "size": [120, 0], "text": "0", "max_length": 6,
+            "tooltip": "Gold to send with the letter" },
+          { "id": "mail.have", "type": "label", "style": "small", "text": "" } ] },
+        { "type": "label", "style": "heading", "text": "Attached" },
+        { "id": "mail.attached", "type": "list", "stack": "column", "spacing": 3, "size": [708, 96] },
+        { "type": "label", "style": "small", "text": "Click a bag item to attach it (right click: part of a stack). Up to 6." },
+        { "id": "mail.bag", "type": "panel", "stack": "column", "spacing": 3 },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+          { "id": "mail.postage", "type": "label", "style": "small", "text": "" },
+          { "type": "spacer", "fill": "w" },
+          { "id": "mail.go", "type": "button", "style": "button", "text": "Send", "size": [120, 0] } ] } ] } ] } ] }
+}

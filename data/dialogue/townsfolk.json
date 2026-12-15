@@ -61,11 +61,17 @@
         "greet": { "text": "The guilds don't take on just anyone, {name}. Prove yourself around town first. Then we'll talk.",
           "choices": [
             { "text": "Have you any work for me?", "do": ["services"] },
+            { "text": "I'd like to charter a company.", "next": "charter" },
             { "text": "Goodbye." } ] },
+        "charter": { "text": "A company of your own? The guild keeps the register. A hundred gold for the charter, and a name and tag nobody else has taken.",
+          "choices": [
+            { "text": "Let me fill in the charter.", "do": ["charter"] },
+            { "text": "Not today." } ] },
         "seasoned": { "text": "You've made a name for yourself. The Mages Guild has been asking after someone who can handle the crypts' bone mages. Shall I put yours forward?",
           "choices": [
             { "text": "Put my name forward.", "if": { "quest": "the_guilds_errand", "state": "available" }, "do": [ { "accept_quest": "the_guilds_errand" } ], "next": "accepted" },
             { "text": "Have you any other work for me?", "do": ["services"] },
+            { "text": "I'd like to charter a company.", "next": "charter" },
             { "text": "Not now. Goodbye." } ] },
         "accepted": { "text": "Done. Any of the Guild's enchanters will take what you bring back. Mind their spells.",
           "choices": [ { "text": "I will." } ] } } }

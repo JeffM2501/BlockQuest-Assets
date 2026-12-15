@@ -70,6 +70,12 @@ local function layout(ctx)
       if ctx.place({ part = "town_sign", x = gmx + v[1] * d + v[2] * 4, z = gmz + v[2] * d - v[1] * 4, rot = rot, gap = 0, max_slope = 10 }) then break end
     end
   end
+  -- The mailbox (docs/SOCIAL.md#mail): beside the road where visitors arrive, on the left.
+  if ctx.part("mailbox") then
+    for d = math.max(8, reach + 3), reach + 14, 2 do
+      if ctx.place({ part = "mailbox", x = gmx + v[1] * d - v[2] * 3, z = gmz + v[2] * d + v[1] * 3, rot = rot, gap = 0, max_slope = 10 }) then break end
+    end
+  end
 
   -- 2. Tunnels into the rock until the hall fits under enough of it.
   local hallId = P.hall or "hold_hall"

@@ -16,6 +16,7 @@
 --   farms_per_house farm parts wanted per house (default 1/6), at least farms_min (default 4):
 --                   bigger towns get more farms. They go along the main roads outside the wall,
 --                   then along a farm track that runs around the outside of the wall.
+--   (a mailbox stands beside the arrival spot when the part exists: docs/SOCIAL.md#mail)
 --   signs           false: no signposts. Otherwise a town_sign stands by each main road where it
 --                   leaves the town, facing travellers coming in (the client writes the name on it)
 local T = require("townlib")
@@ -37,7 +38,14 @@ local function layout(ctx)
   T.stalls_around(ctx, cx, cz, mh, P.stalls or { "stall_general", "stall_metal", "stall_tailor", "stall_jeweler" })
   -- Visitors arrive just south of the centrepiece (not in a fountain's pool).
   local centre = ctx.part(P.centerpiece or "market_well")
-  ctx.spawn_point(cx, cz + (centre and math.floor(math.max(centre.sx, centre.sz) / 2) + 2 or 3))
+  local arrive = centre and math.floor(math.max(centre.sx, centre.sz) / 2) + 2 or 3
+  ctx.spawn_point(cx, cz + arrive)
+  -- The mailbox (docs/SOCIAL.md#mail) beside where visitors arrive.
+  if ctx.part("mailbox") then
+    for _, off in ipairs({ { 3, 0 }, { -3, 0 }, { 3, 2 }, { -3, 2 }, { 4, -2 } }) do
+      if ctx.place({ part = "mailbox", x = cx + off[1], z = cz + arrive + off[2], rot = ctx.facing("S"), on_plaza = true, gap = 0 }) then break end
+    end
+  end
 
   -- 2. The wall first (roads then keep buildings off their lines; gates sit on the roads).
   if hasWall then

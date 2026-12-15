@@ -1,0 +1,25 @@
+{
+  "name": "company_charter",
+  "layer": 4,
+  "root": { "id": "company_charter", "type": "window", "style": "parchment", "anchor": "center", "offset": [0, 60], "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "scroll-unfurled", "color": "#7A4E2D" },
+        { "type": "label", "font": "title", "color": "#3A2A18", "text": "Company Charter" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "charter.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "type": "label", "style": "small", "color": "#6B5A44", "text": "A name and a tag nobody else has taken. Members show the tag before their names." },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "type": "label", "color": "#3A2A18", "text": "Name", "size": [60, 0] },
+        { "id": "charter.name", "type": "input", "style": "input", "size": [300, 0], "text": "", "max_length": 24 } ] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "type": "label", "color": "#3A2A18", "text": "Tag", "size": [60, 0] },
+        { "id": "charter.tag", "type": "input", "style": "input", "size": [90, 0], "text": "", "max_length": 4 },
+        { "id": "charter.preview", "type": "label", "font": "bold", "color": "#3A2A18", "text": "" } ] },
+      { "id": "charter.problem", "type": "label", "style": "small", "color": "#9A3324", "text": "" },
+      { "type": "panel", "stack": "row", "spacing": 10, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+        { "id": "charter.cost", "type": "label", "font": "bold", "color": "#3A2A18", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "charter.go", "type": "button", "style": "button", "text": "Charter it", "size": [130, 0] } ] } ] } ] }
+}

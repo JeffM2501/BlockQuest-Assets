@@ -1,0 +1,26 @@
+{
+  "id": "mailbox",
+  "type": "town_part",
+  "size": [1, 3, 1],
+  "anchor": [0, 1, 0],
+  "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "cobblestone" },
+  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "markers": [],
+  "town": { "district": "civic", "tags": ["mailbox"] },
+  "palette": {
+    "#": "cobblestone",
+    "A": "stripped_log",
+    "M": "mailbox"
+  },
+  "layers": [
+    [
+      "#"
+    ],
+    [
+      "A"
+    ],
+    [
+      "M"
+    ]
+  ]
+}
