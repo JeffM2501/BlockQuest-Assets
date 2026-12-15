@@ -88,7 +88,7 @@
     },
     {
       "id": "brute",
-      "model": "brute",
+      "model": "ork",
       "name": "Brute",
       "faction": "bandits",
       "level": 3,
@@ -112,42 +112,86 @@
       ],
       "color": "#5E7A3A",
       "appearance": {
-        "species": "brute",
-        "marking": [
+        "species": "ork",
+        "body_types": [
           {
-            "id": "warpaint_ash",
-            "w": 4
+            "id": "male",
+            "w": 5
           },
           {
-            "id": "warpaint_stripes",
-            "w": 3
+            "id": "female",
+            "w": 5
+          }
+        ],
+        "skin_colors": [
+          "#7E9A44",
+          "#7A9A50"
+        ],
+        "hair_colors": [
+          "#1E1C22"
+        ],
+        "eye_colors": [
+          "#D47828",
+          "#E6A832"
+        ],
+        "primary_colors": [
+          "#EAE2D6"
+        ],
+        "accent_colors": [
+          "#C87E34"
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 6
           },
           {
             "id": "scar_eye",
             "w": 2
           },
           {
-            "id": "none",
+            "id": "warpaint_ash",
             "w": 2
           }
         ],
+        "brows": [
+          "orc_arched",
+          "furrowed"
+        ],
+        "mouth": [
+          "orc_smirk",
+          "tusks"
+        ],
         "hair": [
-          "bald",
-          "mohawk",
-          "shaved"
+          "orc_wavy",
+          "mohawk"
         ],
         "accessory": [
+          "orc_hoop_earrings"
+        ],
+        "top": [
+          "ork_raider_top"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
           {
-            "id": "none",
-            "w": 5
+            "id": "prop_battleaxe_iron",
+            "w": 6
           },
           {
-            "id": "headband",
-            "w": 3
-          },
-          {
-            "id": "eyepatch_l",
-            "w": 2
+            "id": "prop_mace_iron",
+            "w": 4
           }
         ]
       }
@@ -3672,7 +3716,7 @@
     },
     {
       "id": "hill_warlord",
-      "model": "brute",
+      "model": "ork",
       "scale": 1.35,
       "name": "Gorm the Hill Warlord",
       "faction": "bandits",
@@ -3698,7 +3742,10 @@
       ],
       "color": "#6E5A3A",
       "appearance": {
-        "species": "brute",
+        "species": "ork",
+        "body_types": [
+          "male"
+        ],
         "skin_colors": [
           "#8E7A5A"
         ],
@@ -3717,12 +3764,30 @@
           }
         ],
         "hair": [
-          "bald",
-          "mohawk",
-          "shaved"
+          "orc_wavy",
+          "mohawk"
         ],
         "accessory": [
+          "orc_hoop_earrings",
           "headband"
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
         ]
       }
     },
@@ -4352,7 +4417,7 @@
     },
     {
       "id": "frost_ogre",
-      "model": "brute",
+      "model": "ork",
       "scale": 1.25,
       "name": "Frost Ogre",
       "faction": "wild_beasts",
@@ -4378,7 +4443,11 @@
       ],
       "color": "#A8C0D8",
       "appearance": {
-        "species": "brute",
+        "species": "ork",
+        "body_types": [
+          "male",
+          "female"
+        ],
         "skin_colors": [
           "#A8C0D8",
           "#98B0C8"
@@ -4415,12 +4484,30 @@
             "id": "eyepatch_l",
             "w": 2
           }
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
         ]
       }
     },
     {
       "id": "winter_ogre",
-      "model": "brute",
+      "model": "ork",
       "scale": 1.7,
       "name": "The Winter Ogre",
       "faction": "wild_beasts",
@@ -4446,7 +4533,10 @@
       ],
       "color": "#D8E8F8",
       "appearance": {
-        "species": "brute",
+        "species": "ork",
+        "body_types": [
+          "male"
+        ],
         "skin_colors": [
           "#D8E8F8"
         ],
@@ -4471,6 +4561,24 @@
         ],
         "accessory": [
           "none"
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
         ]
       }
     },
@@ -4775,7 +4883,7 @@
     },
     {
       "id": "crag_brute",
-      "model": "brute",
+      "model": "ork",
       "scale": 1.15,
       "name": "Crag Brute",
       "faction": "bandits",
@@ -4801,7 +4909,11 @@
       ],
       "color": "#7A7A7A",
       "appearance": {
-        "species": "brute",
+        "species": "ork",
+        "body_types": [
+          "male",
+          "female"
+        ],
         "skin_colors": [
           "#8A8A8A",
           "#7A7A7A"
@@ -4838,6 +4950,24 @@
             "id": "eyepatch_l",
             "w": 2
           }
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
         ]
       }
     },

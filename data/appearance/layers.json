@@ -952,27 +952,56 @@
         }
       ]
     },
-    "brute": {
+    "ork": {
+      "body_types": [
+        {
+          "id": "male",
+          "name": "Brawny",
+          "model": "ork",
+          "female": false
+        },
+        {
+          "id": "female",
+          "name": "Fierce",
+          "model": "ork_female",
+          "female": true
+        }
+      ],
       "skin_palette": [
+        "#7E9A44",
         "#7A9A50",
         "#62823E",
         "#8A9C5A",
         "#5A7044"
       ],
       "hair_palette": [
+        "#1E1C22",
         "#2B2624",
         "#4A3628",
         "#5E5852"
       ],
       "eye_palette": [
+        "#D47828",
+        "#E6A832",
         "#E84832",
-        "#F2A838",
-        "#E6DE62"
+        "#F2A838"
       ],
       "accent_palette": [
+        "#C87E34",
+        "#D89238",
         "#E8E2D6",
-        "#C84232",
-        "#383430"
+        "#C84232"
+      ],
+      "primary_palette": [
+        "#EAE2D6",
+        "#8E221E",
+        "#523828",
+        "#322824"
+      ],
+      "secondary_palette": [
+        "#322824",
+        "#442B22",
+        "#6A4228"
       ],
       "base_skin": [
         {
@@ -1040,6 +1069,14 @@
       ],
       "brows": [
         {
+          "id": "orc_arched",
+          "name": "Arched",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/orc_arched"
+          }
+        },
+        {
           "id": "furrowed",
           "name": "Furrowed",
           "tint": "hair",
@@ -1049,6 +1086,14 @@
         }
       ],
       "mouth": [
+        {
+          "id": "orc_smirk",
+          "name": "Confident Smirk",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/orc_smirk"
+          }
+        },
         {
           "id": "tusks",
           "name": "Tusks",
@@ -1077,6 +1122,13 @@
         }
       ],
       "hair": [
+        {
+          "id": "orc_wavy",
+          "name": "Wavy Locks",
+          "tint": "hair",
+          "faces": {},
+          "model": "hair/orc_wavy"
+        },
         {
           "id": "bald",
           "name": "Bald",
@@ -1109,6 +1161,16 @@
       ],
       "accessory": [
         {
+          "id": "orc_hoop_earrings",
+          "name": "Gold Hoops",
+          "tint": "none",
+          "faces": {},
+          "model": "wearables/ork_hoop_earrings",
+          "female_model": "wearables/ork_hoop_earrings_f",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
           "id": "headband",
           "name": "War Band",
           "tint": "accent",
@@ -1128,6 +1190,123 @@
             "head_side_l": "layers/accessories/eyepatch_l_side",
             "head_side_r": "layers/accessories/eyepatch_l_side"
           }
+        }
+      ],
+      "headgear": [
+        {
+          "id": "helm_guard",
+          "name": "Guard Helmet",
+          "model": "wearables/helm_guard",
+          "primary_tint": "none",
+          "hides_hair": true,
+          "player": false
+        },
+        {
+          "id": "hood_cloth",
+          "name": "Deep Hood",
+          "model": "wearables/hood_cloth",
+          "primary_tint": "primary",
+          "hides_hair": true,
+          "player": false
+        }
+      ],
+      "top": [
+        {
+          "id": "ork_raider_top",
+          "name": "Ork Raider Gear",
+          "model": "wearables/ork_raider_top",
+          "female_model": "wearables/ork_raider_top_f",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "player": false
+        },
+        {
+          "id": "ork_pauldron_harness",
+          "name": "Warlord Pauldrons",
+          "model": "wearables/ork_pauldron_harness",
+          "female_model": "wearables/ork_pauldron_harness_f",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "hands": [
+        {
+          "id": "ork_bracers",
+          "name": "Bronze-Trimmed Bracers",
+          "model": "wearables/ork_bracers",
+          "female_model": "wearables/ork_bracers_f",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "waist": [
+        {
+          "id": "ork_war_belt",
+          "name": "Skull Trophy War Belt",
+          "model": "wearables/ork_war_belt",
+          "female_model": "wearables/ork_war_belt_f",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "legs": [
+        {
+          "id": "ork_war_skirt",
+          "name": "Dark War Skirt",
+          "model": "wearables/ork_war_skirt",
+          "female_model": "wearables/ork_war_skirt_f",
+          "player": false
+        }
+      ],
+      "feet": [
+        {
+          "id": "ork_boots",
+          "name": "Cuffed War Boots",
+          "model": "wearables/ork_boots",
+          "female_model": "wearables/ork_boots_f",
+          "accent_tint": "accent",
+          "player": false
+        }
+      ],
+      "main_hand": [
+        {
+          "id": "prop_battleaxe_iron",
+          "name": "Iron Battleaxe",
+          "model": "wearables/prop_battleaxe_iron",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_warhammer_iron",
+          "name": "Iron Warhammer",
+          "model": "wearables/prop_warhammer_iron",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_mace_iron",
+          "name": "Iron Mace",
+          "model": "wearables/prop_mace_iron",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_sword",
+          "name": "Steel Sword",
+          "model": "wearables/prop_sword",
+          "socket": "hand_r",
+          "player": false
+        }
+      ],
+      "off_hand": [
+        {
+          "id": "prop_shield",
+          "name": "Guard Shield",
+          "model": "wearables/prop_shield",
+          "socket": "hand_l",
+          "player": false
         }
       ]
     },
