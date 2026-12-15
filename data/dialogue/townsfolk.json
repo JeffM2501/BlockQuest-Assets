@@ -74,6 +74,7 @@
           "choices": [
             { "text": "Have you any work for me?", "do": ["services"] },
             { "text": "I'd like to charter a company.", "next": "charter" },
+            { "text": "Tell me about the world guilds.", "next": "guilds" },
             { "text": "Goodbye." } ] },
         "charter": { "text": "A company of your own? The guild keeps the register. A hundred gold for the charter, and a name and tag nobody else has taken.",
           "choices": [
@@ -84,7 +85,23 @@
             { "text": "Put my name forward.", "if": { "quest": "the_guilds_errand", "state": "available" }, "do": [ { "accept_quest": "the_guilds_errand" } ], "next": "accepted" },
             { "text": "Have you any other work for me?", "do": ["services"] },
             { "text": "I'd like to charter a company.", "next": "charter" },
+            { "text": "Tell me about the world guilds.", "next": "guilds" },
             { "text": "Not now. Goodbye." } ] },
+        "guilds": { "text": "Four guilds keep halls across the realm: the Temple, the Mages Guild, the Bounty Hunters and the Artificers. Nobody signs up. They judge you by what you do for them, and the better they think of you, the more they'll do for you. Your standing with each is in your character window, under World Guilds.",
+          "choices": [
+            { "text": "The Temple?", "next": "guild_temple" },
+            { "text": "The Mages Guild?", "next": "guild_mages" },
+            { "text": "The Bounty Hunters?", "next": "guild_bounty" },
+            { "text": "The Artificers?", "next": "guild_artificers" },
+            { "text": "That's all. Goodbye." } ] },
+        "guild_temple": { "text": "The priests heal the hurt, cure what ails you and will bind you to their temple, so you wake there if you fall. They have no love for the restless dead: put a few skeletons back in the ground and they'll hear of it.",
+          "choices": [ { "text": "Tell me about another guild.", "next": "guilds" }, { "text": "Thank you. Goodbye." } ] },
+        "guild_mages": { "text": "Scholars of runes. Their Master Enchanters sell runes and teach the craft, and the Guild pays well for anyone who'll go down into the crypts after the bone mages.",
+          "choices": [ { "text": "Tell me about another guild.", "next": "guilds" }, { "text": "Thank you. Goodbye." } ] },
+        "guild_bounty": { "text": "Every town's bounty board is theirs. Take a contract, do the job, and bring word back here. They keep count of every wolf and bandit you put down.",
+          "choices": [ { "text": "Tell me about another guild.", "next": "guilds" }, { "text": "Thank you. Goodbye." } ] },
+        "guild_artificers": { "text": "Makers. Bring an artificer one of their vouchers and they'll make you a fine piece for the slot you choose. Bounty work and the harder quests pay out in vouchers.",
+          "choices": [ { "text": "Tell me about another guild.", "next": "guilds" }, { "text": "Thank you. Goodbye." } ] },
         "accepted": { "text": "Done. Any of the Guild's enchanters will take what you bring back. Mind their spells.",
           "choices": [ { "text": "I will." } ] } } }
   ]
