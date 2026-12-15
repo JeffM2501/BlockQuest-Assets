@@ -1818,6 +1818,99 @@
       }
     },
     {
+      "id": "hall_clerk",
+      "model": "humanoid",
+      "name": "Hall Clerk",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 20,
+      "size": [
+        0.7,
+        1.85,
+        0.6
+      ],
+      "color": "#4F7A4A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 5
+          },
+          {
+            "id": "female",
+            "w": 5
+          }
+        ],
+        "primary_colors": [
+          "#3F6A3A",
+          "#6A5A30"
+        ],
+        "accent_colors": [
+          "#D4AF37"
+        ],
+        "hair_colors": [
+          "#C9CED6",
+          "#6B4326",
+          "#2B2932"
+        ],
+        "eyes": [
+          "stern",
+          "determined"
+        ],
+        "mouth": [
+          "neutral",
+          "grim"
+        ],
+        "hair": [
+          "scholar",
+          "ponytail",
+          "tousled"
+        ],
+        "marking": [
+          {
+            "id": "scar_eye",
+            "w": 5
+          },
+          {
+            "id": "none",
+            "w": 5
+          }
+        ],
+        "facial_hair": [
+          {
+            "id": "goatee",
+            "w": 4
+          },
+          {
+            "id": "full_beard",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "top": [
+          "robe_keeper"
+        ],
+        "hands": [
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "feet": [
+          "boots_buckled_brown"
+        ],
+        "main_hand": [
+          "prop_sword"
+        ]
+      }
+    },
+    {
       "id": "town_guard",
       "model": "humanoid",
       "name": "Town Guard",

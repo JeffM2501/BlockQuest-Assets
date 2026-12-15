@@ -37,6 +37,9 @@
       "visible": false, "pass_through": true, "children": [
         { "id": "town.banner.name", "type": "label", "font": "banner", "color": "#F2E6C8", "text": "" },
         { "id": "town.banner.kind", "type": "label", "font": "bold", "color": "#D8C8A0", "text": "" } ] },
+    { "id": "build", "type": "panel", "anchor": "right", "offset": [-12, -170], "stack": "row", "spacing": 4, "align": "center", "children": [
+      { "id": "build.list", "type": "panel", "style": "hud", "stack": "row", "spacing": 4, "align": "center", "visible": false },
+      { "id": "build.toggle", "type": "button", "style": "close", "icon": "hammer", "tooltip": "Crafting stations: place a workbench, forge, campfire... (B)" } ] },
     { "id": "menu", "type": "panel", "anchor": "bottom_right", "offset": [-10, -52], "stack": "row", "spacing": 4, "children": [
       { "id": "menu.inventory", "type": "button", "style": "close", "icon": "bag", "tooltip": "Inventory (I)" },
       { "id": "menu.crafting", "type": "button", "style": "close", "icon": "anvil", "tooltip": "Crafting (C)" },

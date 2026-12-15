@@ -1,0 +1,36 @@
+{
+  "name": "company",
+  "layer": 3,
+  "root": { "id": "company", "type": "window", "style": "window", "anchor": "top_right", "offset": [-24, 110], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "castle-flag", "color": "#D4AF37" },
+        { "id": "co.title", "type": "label", "style": "title", "text": "Company" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "co.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (G or Esc)" } ] },
+      { "id": "co.motd.box", "type": "panel", "style": "parchment", "fill": "w", "stack": "column", "spacing": 2, "children": [
+        { "type": "label", "style": "small", "color": "#6A4A20", "text": "Message of the day" },
+        { "id": "co.motd", "type": "label", "wrap": true, "size": [560, 0], "color": "#3A2A18", "text": "" } ] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "id": "co.summary", "type": "label", "style": "small", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "co.offline", "type": "checkbox", "text": "Show offline", "tooltip": "List members who are offline too" } ] },
+      { "id": "co.list", "type": "list", "stack": "column", "spacing": 3, "size": [580, 300] },
+      { "id": "co.purse.row", "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+        { "id": "co.purse", "type": "label", "style": "small", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "co.deposit", "type": "button", "style": "button", "text": "Pay in", "tooltip": "Put some of your gold in the company purse" },
+        { "id": "co.release", "type": "button", "style": "button", "text": "Give up hall", "tooltip": "End the company's lease on its hall" } ] },
+      { "id": "co.edit", "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "id": "co.input", "type": "input", "style": "input", "size": [300, 0], "text": "", "max_length": 200 },
+        { "id": "co.go", "type": "button", "style": "button", "text": "Invite" },
+        { "id": "co.cancel", "type": "button", "style": "button", "text": "Cancel", "visible": false },
+        { "type": "spacer", "fill": "w" },
+        { "id": "co.motd.set", "type": "button", "style": "button", "text": "Set message", "tooltip": "Change the message of the day" } ] },
+      { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "id": "co.hint", "type": "label", "style": "small", "text": "" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "co.leave", "type": "button", "style": "button", "text": "Leave", "tooltip": "Leave the company" },
+        { "id": "co.disband", "type": "button", "style": "button", "text": "Disband", "tooltip": "End the company for everyone (the leader)" } ] } ] } ] }
+}
