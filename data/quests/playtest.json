@@ -1,0 +1,599 @@
+{
+  "quests": [
+    {
+      "id": "tools_of_the_trade",
+      "name": "Tools of the Trade",
+      "level": 1,
+      "giver": { "npc": "carpenter_npc" },
+      "turn_in": { "npc": "carpenter_npc" },
+      "text": "Every craft starts with good timber. Fell some oak out beyond the walls and put together a workbench of your own.",
+      "progress_text": "Oak logs and a workbench—you can plane the planks by hand before you build it.",
+      "complete_text": "Solid joinery. Keep that bench handy; you'll need it for parts and gear.",
+      "objectives": [
+        { "gather": "oak_log", "count": 4 },
+        { "craft": "workbench", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 80,
+        "gold": 15,
+        "items": [ { "item": "planks", "count": 4 } ]
+      }
+    },
+    {
+      "id": "first_pick",
+      "name": "First Pick",
+      "level": 1,
+      "giver": { "npc": "smith_npc" },
+      "turn_in": { "npc": "smith_npc" },
+      "text": "If you mean to swing steel one day, start by digging copper. Gather ore and coal from the hills, and build yourself a forge.",
+      "progress_text": "Copper ore, coal, and a forge built at a workbench. Don't come back empty-handed.",
+      "complete_text": "Good heat, good stone. Take these parts—assemble yourself a proper pickaxe.",
+      "objectives": [
+        { "gather": "copper_ore", "count": 4 },
+        { "gather": "coal", "count": 2 },
+        { "craft": "forge", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 100,
+        "gold": 20,
+        "items": [
+          { "item": "pick_head", "variant": "copper", "count": 1 },
+          { "item": "haft", "variant": "oak", "count": 1 }
+        ]
+      }
+    },
+    {
+      "id": "copper_and_fire",
+      "name": "Copper and Fire",
+      "level": 1,
+      "requires": [ "first_pick" ],
+      "giver": { "npc": "smith_npc" },
+      "turn_in": { "npc": "smith_npc" },
+      "text": "Put that forge to work. Smelt a pair of copper ingots and assemble a pickaxe at your workbench so you can break deeper veins.",
+      "progress_text": "Two copper ingots at the forge, and a pickaxe put together at the workbench.",
+      "complete_text": "Now you're a miner. That pick will cut your gathering time in half.",
+      "objectives": [
+        { "craft": "copper_ingot", "count": 2 },
+        { "craft": "pickaxe", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 120,
+        "gold": 25,
+        "items": [ { "item": "copper_ingot", "count": 4 } ]
+      }
+    },
+    {
+      "id": "light_for_the_road",
+      "name": "Light for the Road",
+      "level": 1,
+      "giver": { "npc": "merchant_npc" },
+      "turn_in": { "npc": "merchant_npc" },
+      "text": "Nights get dark fast outside the gates. Craft a campfire kit and a lantern before you wander too far.",
+      "progress_text": "A campfire kit and a lantern—you'll thank me when the sun drops.",
+      "complete_text": "Smart traveller. Here's extra coal to keep them burning.",
+      "objectives": [
+        { "craft": "campfire_kit", "count": 1 },
+        { "craft": "lantern_kit", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 90,
+        "gold": 20,
+        "items": [ { "item": "coal", "count": 4 } ]
+      }
+    },
+    {
+      "id": "linen_and_leather",
+      "name": "Linen and Leather",
+      "level": 1,
+      "giver": { "npc": "farmer_npc" },
+      "turn_in": { "npc": "merchant_npc" },
+      "text": "The flax along the fields is ready to pull. Gather a bundle, spin it into linen at a workbench, and show the market merchant your handiwork.",
+      "progress_text": "Gather the flax and weave two bolts of linen—the merchant in the square is looking for them.",
+      "complete_text": "Fine weave! Take this lining and leather; armor is kinder when it doesn't chafe.",
+      "objectives": [
+        { "gather": "flax", "count": 6 },
+        { "craft": "linen", "count": 2 }
+      ],
+      "rewards": {
+        "xp": 90,
+        "gold": 20,
+        "items": [
+          { "item": "lining", "variant": "linen", "count": 1 },
+          { "item": "leather", "count": 2 }
+        ]
+      }
+    },
+    {
+      "id": "meet_the_guild",
+      "name": "Meet the Guild",
+      "level": 1,
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "guildmaster_npc" },
+      "text": "New in town? Pay your respects to the Temple Priest, then check in at the Adventurers' Guildhall. The Guildmaster keeps track of everyone worth knowing.",
+      "progress_text": "Visit the temple priest and stop by the guildhall.",
+      "complete_text": "Welcome to the hall. Wear this ring—it'll remind you who has your back out there.",
+      "objectives": [
+        { "talk": "priest_npc", "text": "Speak with a Temple Priest" },
+        { "visit": "guild_adventurers", "text": "Visit the Adventurers' Guildhall" }
+      ],
+      "rewards": {
+        "xp": 75,
+        "gold": 15,
+        "gear": [
+          {
+            "gear": "ring",
+            "parts": { "band": "band:copper", "gem": "gem_setting:amethyst" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "track_the_pack",
+      "name": "Track the Pack",
+      "level": 2,
+      "requires": [ "wolves_at_the_gate" ],
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "town_guard" },
+      "text": "Those wolves weren't strays—they've got a den out in the wilds. Track down a wolf den and cull the pack before they push closer to the farms.",
+      "progress_text": "Look for slate rock and fresh tracks. Clear out six wolves once you find their den.",
+      "complete_text": "That should keep the pack off our roads for a while. Keep the pelts—tanners pay well for them.",
+      "objectives": [
+        { "visit": "wolf_den", "text": "Find a wolf den" },
+        { "kill": "wolf", "count": 6 }
+      ],
+      "rewards": {
+        "xp": 180,
+        "gold": 35,
+        "items": [ { "item": "wolf_pelt", "count": 4 } ]
+      }
+    },
+    {
+      "id": "a_better_grip",
+      "name": "A Better Grip",
+      "level": 2,
+      "requires": [ "wolves_at_the_gate" ],
+      "giver": { "npc": "carpenter_npc" },
+      "turn_in": { "npc": "carpenter_npc" },
+      "text": "Wolf leather makes a faster grip than plain oak. Tan some wolf pelts into wolf leather and craft a hide wrap at a workbench.",
+      "progress_text": "Two wolf leather and a hide wrap—your sword hand will feel the difference.",
+      "complete_text": "Clean stitchwork. Take an extra wrap for your next blade.",
+      "objectives": [
+        { "craft": "wolf_leather", "count": 2 },
+        { "craft": "hide_wrap", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 150,
+        "gold": 25,
+        "items": [ { "item": "hide_wrap", "variant": "wolf_leather", "count": 1 } ]
+      }
+    },
+    {
+      "id": "outpost_check_in",
+      "name": "Outpost Check-In",
+      "level": 2,
+      "giver": { "npc": "merchant_npc" },
+      "turn_in": { "npc": "trader_npc" },
+      "text": "We haven't heard from our outpost trader in days. Head out along the wild roads, find an outpost, and make sure they're still stocked.",
+      "progress_text": "Find a roadside outpost and speak with the Outpost Trader.",
+      "complete_text": "Still standing, and still open for business! Tell the square we're fine—here's some iron for the walk.",
+      "objectives": [
+        { "visit": "outpost", "text": "Find an outpost" },
+        { "talk": "trader_npc", "text": "Speak with the Outpost Trader" }
+      ],
+      "rewards": {
+        "xp": 130,
+        "gold": 30,
+        "items": [ { "item": "iron_ingot", "count": 2 } ]
+      }
+    },
+    {
+      "id": "meadow_offerings",
+      "name": "Meadow Offerings",
+      "level": 2,
+      "giver": { "npc": "priest_npc" },
+      "turn_in": { "npc": "priest_npc" },
+      "text": "The old shrines beyond the walls still draw quiet power. Gather wildflowers from the meadows, visit a shrine, and greet its keeper.",
+      "progress_text": "Five wildflowers, a shrine in the wilds, and a word with its keeper.",
+      "complete_text": "Peace upon your path. Take these shards—the enchanters know how to shape them.",
+      "objectives": [
+        { "gather": "wildflower", "count": 5 },
+        { "visit": "shrine", "text": "Visit a roadside shrine" },
+        { "talk": "keeper_npc", "text": "Speak with a Shrine Keeper" }
+      ],
+      "rewards": {
+        "xp": 150,
+        "gold": 25,
+        "items": [ { "item": "amethyst_shard", "count": 2 } ]
+      }
+    },
+    {
+      "id": "pelt_bounty",
+      "name": "Pelt Bounty",
+      "level": 2,
+      "requires": [ "track_the_pack" ],
+      "repeatable": true,
+      "giver": { "npc": "trader_npc" },
+      "turn_in": { "npc": "trader_npc" },
+      "text": "Caravans always need warm linings. Bring me four wolf pelts whenever you've got them to spare.",
+      "progress_text": "Four wolf pelts—standing offer.",
+      "complete_text": "Good pelts, minimal holes. Come back whenever you have more.",
+      "objectives": [
+        { "collect": "wolf_pelt", "count": 4 }
+      ],
+      "rewards": {
+        "xp": 100,
+        "gold": 30
+      }
+    },
+    {
+      "id": "clear_the_camps",
+      "name": "Clear the Camps",
+      "level": 3,
+      "requires": [ "the_bandits_orders" ],
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "town_guard" },
+      "text": "Those bandit orders came from a camp nearby. Find their camp, break their line, and watch for archers on the flanks.",
+      "progress_text": "Find a bandit camp and clear out both their swords and their bowmen.",
+      "complete_text": "That'll scatter them for a season. Take this iron helm—you've earned it.",
+      "objectives": [
+        { "visit": "camp_small", "text": "Find a bandit camp" },
+        { "kill": "bandit", "count": 5 },
+        { "kill": "bandit_archer", "count": 3 }
+      ],
+      "rewards": {
+        "xp": 260,
+        "gold": 50,
+        "gear": [
+          {
+            "gear": "helm",
+            "parts": { "shell": "helm_shell:iron", "lining": "lining:linen" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "the_muscle",
+      "name": "The Muscle",
+      "level": 3,
+      "giver": { "npc": "guildmaster_npc" },
+      "turn_in": { "npc": "guildmaster_npc" },
+      "text": "Heavy brutes have been roaming the wilds and caves, smashing anything that crosses their path. Bring down three of them and prove your footing.",
+      "progress_text": "Watch their wind-up—block or dodge when the red ring flares.",
+      "complete_text": "Impressive. Not many walk away from a brute's swing without a bruise.",
+      "objectives": [
+        { "kill": "brute", "count": 3 }
+      ],
+      "rewards": {
+        "xp": 240,
+        "gold": 45,
+        "items": [
+          { "item": "iron_ingot", "count": 4 },
+          { "item": "hide", "count": 2 }
+        ]
+      }
+    },
+    {
+      "id": "fletching_the_opposition",
+      "name": "Fletching the Opposition",
+      "level": 4,
+      "giver": { "creature": "bandit_archer" },
+      "turn_in": { "npc": "carpenter_npc" },
+      "text": "The archer's quiver holds finely balanced pine shafts—better than usual bandit scrap. Thin out more of their bowmen and bring pine timber to the Master Carpenter.",
+      "progress_text": "Clear out five bandit archers and bring four pine logs to the Master Carpenter.",
+      "complete_text": "Pine bends true when cured right. Here—I strung a bow of my own for you.",
+      "objectives": [
+        { "kill": "bandit_archer", "count": 5 },
+        { "gather": "pine_log", "count": 4 }
+      ],
+      "rewards": {
+        "xp": 280,
+        "gold": 50,
+        "gear": [
+          {
+            "gear": "bow",
+            "parts": { "limbs": "bow_limbs:pine", "string": "bowstring:linen" },
+            "upgrade": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "iron_for_the_garrison",
+      "name": "Iron for the Garrison",
+      "level": 4,
+      "giver": { "npc": "smith_npc" },
+      "turn_in": { "npc": "smith_npc" },
+      "text": "The guards need fresh iron for the gates. Mine eight iron ore and smelt four iron ingots—show me you can work tier-two metal cleanly.",
+      "progress_text": "Eight iron ore mined and four iron ingots smelted at a forge.",
+      "complete_text": "Clean pours, no slag. Take this iron shield—it'll turn a bandit's axe.",
+      "objectives": [
+        { "gather": "iron_ore", "count": 8 },
+        { "craft": "iron_ingot", "count": 4 }
+      ],
+      "rewards": {
+        "xp": 250,
+        "gold": 45,
+        "gear": [
+          {
+            "gear": "shield",
+            "parts": { "face": "shield_face:iron", "rim": "rim:iron" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "road_patrol",
+      "name": "Road Patrol",
+      "level": 4,
+      "requires": [ "clear_the_camps" ],
+      "repeatable": true,
+      "giver": { "npc": "town_guard" },
+      "turn_in": { "npc": "town_guard" },
+      "text": "Bandits always drift back to the high roads. Keep them off the merchants and I'll pay out of the garrison purse.",
+      "progress_text": "Six bandits and two archers. Stay sharp out there.",
+      "complete_text": "Roads are clearer already. Coin's yours—check back anytime.",
+      "objectives": [
+        { "kill": "bandit", "count": 6 },
+        { "kill": "bandit_archer", "count": 2 }
+      ],
+      "rewards": {
+        "xp": 200,
+        "gold": 55
+      }
+    },
+    {
+      "id": "shards_of_power",
+      "name": "Shards of Power",
+      "level": 4,
+      "giver": { "npc": "enchanter_npc" },
+      "turn_in": { "npc": "enchanter_npc" },
+      "text": "Steel cuts flesh, but runes bend the rules of the world. Gather amethyst shards and construct a runeforge of your own.",
+      "progress_text": "Four amethyst shards and a runeforge built at a workbench.",
+      "complete_text": "Feel the hum? Take this Rune of Light and try binding it to a piece of gear.",
+      "objectives": [
+        { "gather": "amethyst_shard", "count": 4 },
+        { "craft": "runeforge", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 280,
+        "gold": 50,
+        "items": [ { "item": "rune_glowing", "count": 1 } ]
+      }
+    },
+    {
+      "id": "first_runes",
+      "name": "First Runes",
+      "level": 5,
+      "requires": [ "shards_of_power" ],
+      "giver": { "npc": "enchanter_npc" },
+      "turn_in": { "npc": "enchanter_npc" },
+      "text": "A runeforge is only stone until you carve your first sigils. Craft a Rune of Swiftness and a Rune of Steadiness.",
+      "progress_text": "One Rune of Swiftness and one Rune of Steadiness, both at a runeforge.",
+      "complete_text": "Crisp lines, steady glow. Here are cut gems worthy of finer work.",
+      "objectives": [
+        { "craft": "rune_swift", "count": 1 },
+        { "craft": "rune_steady", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 320,
+        "gold": 60,
+        "items": [
+          { "item": "sapphire", "count": 1 },
+          { "item": "ruby", "count": 1 }
+        ]
+      }
+    },
+    {
+      "id": "watchtowers_of_the_dead",
+      "name": "Watchtowers of the Dead",
+      "level": 5,
+      "giver": { "npc": "priest_npc" },
+      "turn_in": { "npc": "priest_npc" },
+      "text": "Old ruined towers dot the hills, and the dead have begun to walk beneath their broken walls. Scout two ruined towers and lay six skeletons to rest.",
+      "progress_text": "Two different ruined towers, and six skeletons put down.",
+      "complete_text": "May those stones know quiet again. Take this staff—its sapphire holds a steady spark.",
+      "objectives": [
+        { "visit": "ruined_tower", "count": 2, "text": "Scout 2 different ruined towers" },
+        { "kill": "skeleton", "count": 6 }
+      ],
+      "rewards": {
+        "xp": 360,
+        "gold": 70,
+        "gear": [
+          {
+            "gear": "staff",
+            "parts": { "shaft": "staff_shaft:pine", "focus": "focus_gem:sapphire" },
+            "upgrade": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "tempered_steel",
+      "name": "Tempered Steel",
+      "level": 6,
+      "requires": [ "iron_for_the_garrison" ],
+      "giver": { "npc": "smith_npc" },
+      "turn_in": { "npc": "smith_npc" },
+      "text": "Iron bends when the crypt's dead strike back. Double-fire your iron with coal and smelt four steel ingots.",
+      "progress_text": "Four steel ingots at a forge. Takes patience and plenty of coal.",
+      "complete_text": "Now that rings true. Wear this steel chestplate—it'll carry you into the deep places.",
+      "objectives": [
+        { "craft": "steel_ingot", "count": 4 }
+      ],
+      "rewards": {
+        "xp": 350,
+        "gold": 65,
+        "gear": [
+          {
+            "gear": "chestplate",
+            "parts": { "plate": "chest_plate:steel", "lining": "lining:wolf_leather" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "shrine_pilgrimage",
+      "name": "Shrine Pilgrimage",
+      "level": 5,
+      "giver": { "npc": "keeper_npc" },
+      "turn_in": { "npc": "keeper_npc" },
+      "text": "The road shrines form an ancient ring across the realm. Walk to three different shrines and carry their blessing back to me.",
+      "progress_text": "Three separate shrines—each stone remembers a different age.",
+      "complete_text": "You've walked far. Wear this amulet; it will keep your breath steady on long climbs.",
+      "objectives": [
+        { "visit": "shrine", "count": 3, "text": "Visit 3 different shrines" }
+      ],
+      "rewards": {
+        "xp": 340,
+        "gold": 60,
+        "gear": [
+          {
+            "gear": "amulet",
+            "parts": { "chain": "chain:iron", "pendant": "pendant:amethyst" },
+            "affixes": [ "tireless" ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "the_grand_charter",
+      "name": "The Grand Charter",
+      "level": 3,
+      "giver": { "npc": "guildmaster_npc" },
+      "turn_in": { "npc": "guildmaster_npc" },
+      "text": "Our charter stretches beyond a single wall. Travel the roads until you've set foot in both a walled town and one of the great cities.",
+      "progress_text": "A walled town and a city—follow the signposts where the roads cross.",
+      "complete_text": "Good boots make the realm smaller. Take these; they're runed for the road.",
+      "objectives": [
+        { "visit": "walled_town", "text": "Visit a Walled Town" },
+        { "visit": "city", "text": "Visit a City" }
+      ],
+      "rewards": {
+        "xp": 300,
+        "gold": 75,
+        "gear": [
+          {
+            "gear": "boots",
+            "parts": { "soles": "boot_soles:wolf_leather", "lining": "lining:linen" },
+            "affixes": [ "swift" ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sand_and_snow",
+      "name": "Sand and Snow",
+      "level": 5,
+      "requires": [ "the_grand_charter" ],
+      "giver": { "npc": "merchant_npc" },
+      "turn_in": { "npc": "merchant_npc" },
+      "text": "Trade runs from the sun-baked dunes to the frozen north. Survey a desert town and a snow village so we can map the outer routes.",
+      "progress_text": "A desert town and a snow village—bring back word of both.",
+      "complete_text": "From sandstone to longhouses! Take these gems from our caravan chest.",
+      "objectives": [
+        { "visit": "desert_town", "text": "Visit a Desert Town" },
+        { "visit": "snow_village", "text": "Visit a Snow Village" }
+      ],
+      "rewards": {
+        "xp": 450,
+        "gold": 100,
+        "items": [
+          { "item": "ruby", "count": 2 },
+          { "item": "sapphire", "count": 2 }
+        ]
+      }
+    },
+    {
+      "id": "halls_under_the_mountain",
+      "name": "Halls Under the Mountain",
+      "level": 6,
+      "giver": { "npc": "smith_npc" },
+      "turn_in": { "npc": "smith_npc" },
+      "text": "The finest smithing in the realm happens deep inside the mountain holds. Find a Mountain Hold and stand before its great underground forge.",
+      "progress_text": "Look for a stone gate cut into a mountainside, and follow the tunnels down to the hold forge.",
+      "complete_text": "Nothing like the heat of a mountain forge, is there? Take this steel and a prospector's rune.",
+      "objectives": [
+        { "visit": "mountain_hold", "text": "Discover a Mountain Hold" },
+        { "visit": "hold_forge", "text": "Visit the Hold Forge" }
+      ],
+      "rewards": {
+        "xp": 450,
+        "gold": 110,
+        "items": [
+          { "item": "steel_ingot", "count": 4 },
+          { "item": "rune_prospector", "count": 1 }
+        ]
+      }
+    },
+    {
+      "id": "break_the_choir",
+      "name": "Break the Choir",
+      "level": 7,
+      "requires": [ "into_the_crypt" ],
+      "giver": { "npc": "priest_npc" },
+      "turn_in": { "npc": "priest_npc" },
+      "text": "The crypt's dead are no mindless bones—mages and acolytes sustain their ranks from the rear. Enter the crypt with allies and break their archers, bone mages, and grave acolytes.",
+      "progress_text": "Interrupt the bone mages and cut down the grave acolytes before they mend their kin.",
+      "complete_text": "Their dark choir is silenced, if only for a time. Wear these greaves when you face what waits at the end.",
+      "objectives": [
+        { "kill": "skeleton_archer", "count": 4 },
+        { "kill": "bone_mage", "count": 3 },
+        { "kill": "grave_acolyte", "count": 3 }
+      ],
+      "rewards": {
+        "xp": 550,
+        "gold": 120,
+        "gear": [
+          {
+            "gear": "greaves",
+            "parts": { "guards": "leg_guards:steel" },
+            "affixes": [ "enduring" ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dust_to_gravesteel",
+      "name": "Dust to Gravesteel",
+      "level": 8,
+      "requires": [ "tempered_steel" ],
+      "giver": { "npc": "smith_npc" },
+      "turn_in": { "npc": "smith_npc" },
+      "text": "The dust left by the crypt's dead can be folded into steel to forge Gravesteel. Bring me bone dust and smelt two Gravesteel ingots of your own.",
+      "progress_text": "Eight bone dust for my own experiments, and two Gravesteel ingots forged by your hand.",
+      "complete_text": "Heavy, cold, and unyielding. Take these extra ingots—you're ready for masterwork gear.",
+      "objectives": [
+        { "collect": "bone_dust", "count": 8 },
+        { "craft": "grave_iron_ingot", "count": 2 }
+      ],
+      "rewards": {
+        "xp": 600,
+        "gold": 130,
+        "items": [ { "item": "grave_iron_ingot", "count": 2 } ]
+      }
+    },
+    {
+      "id": "fall_of_the_bone_warden",
+      "name": "Fall of the Bone Warden",
+      "level": 9,
+      "requires": [ "break_the_choir" ],
+      "giver": { "npc": "guildmaster_npc" },
+      "turn_in": { "npc": "guildmaster_npc" },
+      "text": "At the far end of the Sunken Crypt waits the Bone Warden. Gather a party, breach its arena, survive its archers and Bone Storm, and end its reign.",
+      "progress_text": "Bring a healer and watch the floor when the Warden raises its blade.",
+      "complete_text": "The Bone Warden fallen! The whole hall will drink to your name tonight. Take this Lifedrinker rune—you've earned a relic.",
+      "objectives": [
+        { "kill": "bone_warden", "count": 1 }
+      ],
+      "rewards": {
+        "xp": 1000,
+        "gold": 250,
+        "items": [
+          { "item": "rune_lifedrinker", "count": 1 },
+          { "item": "grave_iron_ingot", "count": 2 }
+        ]
+      }
+    }
+  ]
+}
