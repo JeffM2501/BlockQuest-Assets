@@ -9,7 +9,8 @@
     {"type":"loot_chest","pos":[5,1,2],"tag":"loot_camp_t1"},
     {"type":"mob_spawn","pos":[8,1,2],"tag":"bandit"},
     {"type":"mob_spawn","pos":[2,1,7],"tag":"bandit"},
-    {"type":"crafting_station","pos":[5,1,5],"tag":"campfire"}
+    {"type":"crafting_station","pos":[5,1,5],"tag":"campfire"},
+    {"type":"mob_spawn","pos":[4,1,7],"tag":"gobo"}
   ],
   "decorations": [
     {"model":"props/table_wood","pos":[7.159599781036377,1.0,4.791299819946289],"yaw":320.38250732421875,"colliders":[{"shape":"box","offset":[0.0,0.5,0.0],"size":[1.899999976158142,1.0,1.0]},{"shape":"box","offset":[0.0,0.4099999964237213,0.0],"size":[1.4800000190734863,0.8199999928474426,0.8799999952316284]}]},

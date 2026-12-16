@@ -12,6 +12,7 @@
       "entries": [ { "creature": "bone_mage", "weight": 2 }, { "creature": "grave_acolyte", "weight": 1 } ] },
     { "id": "crypt_elite",   "count": 3, "spread": 3.0,
       "entries": [ { "creature": "skeleton", "weight": 2 }, { "creature": "bone_mage", "weight": 1 }, { "creature": "grave_acolyte", "weight": 1 } ] },
-    { "id": "crypt_boss",    "count": 1, "spread": 0.0, "entries": [ { "creature": "bone_warden" } ] }
+    { "id": "crypt_boss",    "count": 1, "spread": 0.0, "entries": [ { "creature": "bone_warden" } ] },
+	{ "id": "gobo",    "count": 1, "spread": 0.0, "entries": [ { "creature": "gobo" } ] }
   ]
 }
