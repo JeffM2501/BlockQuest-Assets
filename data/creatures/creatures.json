@@ -5208,6 +5208,302 @@
           "legs_chainmail"
         ]
       }
+    },
+    {
+      "id": "gobo",
+      "model": "gobo",
+      "name": "Gobo",
+      "faction": "bandits",
+      "ai": "melee",
+      "level": 2,
+      "health": 85,
+      "armor": 8,
+      "damage": 9,
+      "attack_range": 1.8,
+      "attack_arc": 100,
+      "windup": 0.5,
+      "attack_interval": 1.7,
+      "move_speed": 4.2,
+      "aggro_radius": 13,
+      "leash_radius": 32,
+      "patrol_radius": 5,
+      "xp": 35,
+      "respawn_seconds": 45,
+      "loot": "bandit_drops",
+      "size": [
+        0.55,
+        1.0,
+        0.5
+      ],
+      "color": "#78B25C",
+      "appearance": {
+        "species": "gobo",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 5
+          },
+          {
+            "id": "female",
+            "w": 5
+          }
+        ],
+        "skin_colors": [
+          "#7FB862",
+          "#72AC56",
+          "#8BA862",
+          "#68B45E",
+          "#98B070"
+        ],
+        "hair_colors": [
+          "#6E442A",
+          "#463E38",
+          "#E66824",
+          "#2A2422",
+          "#8E4A28"
+        ],
+        "eye_colors": [
+          "#F2C230",
+          "#E89A24",
+          "#A46434"
+        ],
+        "primary_colors": [
+          "#EFE6D8",
+          "#6E5442",
+          "#52463A",
+          "#8E3228"
+        ],
+        "accent_colors": [
+          "#DCA032",
+          "#C87E34"
+        ],
+        "complexion": [
+          {
+            "id": "gobo_freckles",
+            "w": 7
+          },
+          {
+            "id": "dirt",
+            "w": 3
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 7
+          },
+          {
+            "id": "scar_cheek",
+            "w": 2
+          },
+          {
+            "id": "warpaint_stripes",
+            "w": 1
+          }
+        ],
+        "eyes": [
+          {
+            "id": "gobo_bright",
+            "w": 6
+          },
+          {
+            "id": "gobo_drowsy",
+            "w": 4
+          }
+        ],
+        "brows": [
+          "gobo_expressive",
+          "arched",
+          "furrowed"
+        ],
+        "mouth": [
+          {
+            "id": "gobo_fangs",
+            "w": 7
+          },
+          {
+            "id": "gobo_smile",
+            "w": 3
+          }
+        ],
+        "hair": [
+          "gobo_tousled",
+          "gobo_wavy",
+          "gobo_spiky"
+        ],
+        "accessory": [
+          {
+            "id": "gobo_ear_studs",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "top": [
+          "gobo_tunic",
+          "gobo_tavern_apron",
+          "gobo_mage_tunic"
+        ],
+        "hands": [
+          {
+            "id": "gobo_wraps",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "waist": [
+          "gobo_pouch_belt"
+        ],
+        "legs": [
+          "gobo_skirt",
+          "gobo_trousers"
+        ],
+        "feet": [
+          {
+            "id": "gobo_boots",
+            "w": 7
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "main_hand": [
+          {
+            "id": "prop_gobo_dagger",
+            "w": 6
+          },
+          {
+            "id": "prop_gobo_club",
+            "w": 4
+          }
+        ],
+        "off_hand": [
+          {
+            "id": "prop_gobo_buckler",
+            "w": 4
+          },
+          {
+            "id": "none",
+            "w": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "gobo_mage",
+      "model": "gobo",
+      "name": "Gobo Embermage",
+      "faction": "bandits",
+      "ai": "caster",
+      "level": 3,
+      "health": 75,
+      "ward": 15,
+      "damage": 0,
+      "spell_power": 8,
+      "abilities": [
+        {
+          "id": "bone_bolt",
+          "model": "bone_bolt",
+          "weight": 3
+        }
+      ],
+      "preferred_range": 13,
+      "flee_range": 5,
+      "move_speed": 3.8,
+      "aggro_radius": 15,
+      "leash_radius": 35,
+      "patrol_radius": 4,
+      "xp": 45,
+      "respawn_seconds": 50,
+      "loot": "bandit_drops",
+      "size": [
+        0.55,
+        1.0,
+        0.5
+      ],
+      "color": "#7FB862",
+      "appearance": {
+        "species": "gobo",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 4
+          },
+          {
+            "id": "female",
+            "w": 6
+          }
+        ],
+        "skin_colors": [
+          "#7FB862",
+          "#8BA862",
+          "#72AC56"
+        ],
+        "hair_colors": [
+          "#E66824",
+          "#8E4A28",
+          "#6E442A",
+          "#463E38"
+        ],
+        "eye_colors": [
+          "#F2C230",
+          "#E89A24",
+          "#D85828"
+        ],
+        "primary_colors": [
+          "#3A2C26",
+          "#6E5442",
+          "#52463A"
+        ],
+        "accent_colors": [
+          "#DCA032",
+          "#C87E34"
+        ],
+        "complexion": [
+          "gobo_freckles"
+        ],
+        "eyes": [
+          "gobo_bright"
+        ],
+        "brows": [
+          "gobo_expressive"
+        ],
+        "mouth": [
+          "gobo_fangs"
+        ],
+        "hair": [
+          "gobo_tousled",
+          "gobo_wavy"
+        ],
+        "headgear": [
+          "gobo_hood_cloak"
+        ],
+        "top": [
+          "gobo_mage_tunic"
+        ],
+        "hands": [
+          "gobo_wraps"
+        ],
+        "waist": [
+          "gobo_pouch_belt"
+        ],
+        "legs": [
+          "gobo_skirt",
+          "gobo_trousers"
+        ],
+        "feet": [
+          "gobo_boots"
+        ],
+        "main_hand": [
+          "prop_gobo_staff"
+        ]
+      }
     }
   ]
 }

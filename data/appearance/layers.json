@@ -378,7 +378,10 @@
           "tint": "hair",
           "faces": {
             "head_front": "layers/facial_hair/stubble_front"
-          }
+          },
+          "requires_tags": [
+            "facial_hair"
+          ]
         },
         {
           "id": "mustache",
@@ -386,7 +389,10 @@
           "tint": "hair",
           "faces": {
             "head_front": "layers/facial_hair/mustache_front"
-          }
+          },
+          "requires_tags": [
+            "facial_hair"
+          ]
         },
         {
           "id": "goatee",
@@ -395,7 +401,10 @@
           "faces": {
             "head_front": "layers/facial_hair/goatee_front"
           },
-          "model": "hair/beard_goatee"
+          "model": "hair/beard_goatee",
+          "requires_tags": [
+            "facial_hair"
+          ]
         },
         {
           "id": "full_beard",
@@ -406,7 +415,10 @@
             "head_side_l": "layers/facial_hair/full_beard_side",
             "head_side_r": "layers/facial_hair/full_beard_side"
           },
-          "model": "hair/beard_full"
+          "model": "hair/beard_full",
+          "requires_tags": [
+            "facial_hair"
+          ]
         },
         {
           "id": "elder_beard",
@@ -417,7 +429,10 @@
             "head_side_l": "layers/facial_hair/elder_beard_side",
             "head_side_r": "layers/facial_hair/elder_beard_side"
           },
-          "model": "hair/beard_elder"
+          "model": "hair/beard_elder",
+          "requires_tags": [
+            "facial_hair"
+          ]
         }
       ],
       "hair": [
@@ -642,13 +657,23 @@
           "id": "male",
           "name": "Athletic",
           "model": "humanoid",
-          "female": false
+          "fit": [
+            "humanoid_male",
+            "male"
+          ],
+          "tags": [
+            "facial_hair"
+          ]
         },
         {
           "id": "female",
           "name": "Curvy",
           "model": "humanoid_female",
-          "female": true
+          "fit": [
+            "humanoid_female",
+            "female"
+          ],
+          "tags": []
         }
       ],
       "primary_palette": [
@@ -715,56 +740,70 @@
           "id": "tunic_laced",
           "name": "Laced Tunic",
           "model": "wearables/tunic_laced",
-          "female_model": "wearables/tunic_laced_f",
-          "primary_tint": "primary"
+          "primary_tint": "primary",
+          "models": {
+            "female": "wearables/tunic_laced_f"
+          }
         },
         {
           "id": "tunic_scoop",
           "name": "Asymmetric Tunic",
           "model": "wearables/tunic_scoop",
-          "female_model": "wearables/tunic_scoop_f",
-          "primary_tint": "primary"
+          "primary_tint": "primary",
+          "models": {
+            "female": "wearables/tunic_scoop_f"
+          }
         },
         {
           "id": "vest_quilted",
           "name": "Quilted Doublet",
           "model": "wearables/vest_quilted",
-          "female_model": "wearables/vest_quilted_f",
-          "primary_tint": "primary"
+          "primary_tint": "primary",
+          "models": {
+            "female": "wearables/vest_quilted_f"
+          }
         },
         {
           "id": "tunic_ranger",
           "name": "Ranger Jerkin",
           "model": "wearables/tunic_ranger",
-          "female_model": "wearables/tunic_ranger_f",
-          "primary_tint": "primary"
+          "primary_tint": "primary",
+          "models": {
+            "female": "wearables/tunic_ranger_f"
+          }
         },
         {
           "id": "overalls_farmer",
           "name": "Work Overalls",
           "model": "wearables/overalls_farmer",
-          "female_model": "wearables/overalls_farmer_f",
           "primary_tint": "primary",
           "accent_tint": "secondary",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/overalls_farmer_f"
+          }
         },
         {
           "id": "robe_keeper",
           "name": "Mystic Robe",
           "model": "wearables/robe_keeper",
-          "female_model": "wearables/robe_keeper_f",
           "primary_tint": "primary",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/robe_keeper_f"
+          }
         },
         {
           "id": "armor_guard",
           "name": "Guard Plate",
           "model": "wearables/armor_guard",
-          "female_model": "wearables/armor_guard_f",
           "primary_tint": "none",
           "accent_tint": "none",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/armor_guard_f"
+          }
         }
       ],
       "hands": [
@@ -772,32 +811,42 @@
           "id": "wraps_and_gloves",
           "name": "Wraps & Gloves",
           "model": "wearables/wraps_and_gloves",
-          "female_model": "wearables/wraps_and_gloves_f"
+          "models": {
+            "female": "wearables/wraps_and_gloves_f"
+          }
         },
         {
           "id": "bracer_and_gloves",
           "name": "Bracer & Gloves",
           "model": "wearables/bracer_and_gloves",
-          "female_model": "wearables/bracer_and_gloves_f"
+          "models": {
+            "female": "wearables/bracer_and_gloves_f"
+          }
         },
         {
           "id": "fingerless_gloves",
           "name": "Fingerless Gloves",
           "model": "wearables/fingerless_gloves",
-          "female_model": "wearables/fingerless_gloves_f"
+          "models": {
+            "female": "wearables/fingerless_gloves_f"
+          }
         },
         {
           "id": "work_gloves",
           "name": "Leather Work Gloves",
           "model": "wearables/work_gloves",
-          "female_model": "wearables/work_gloves_f"
+          "models": {
+            "female": "wearables/work_gloves_f"
+          }
         },
         {
           "id": "gauntlets_plate",
           "name": "Steel Gauntlets",
           "model": "wearables/gauntlets_plate",
-          "female_model": "wearables/gauntlets_plate_f",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/gauntlets_plate_f"
+          }
         }
       ],
       "waist": [
@@ -805,49 +854,61 @@
           "id": "belt_leather_pouch",
           "name": "Pouch Belt",
           "model": "wearables/belt_leather_pouch",
-          "female_model": "wearables/belt_leather_pouch_f",
           "primary_tint": "none",
-          "accent_tint": "none"
+          "accent_tint": "none",
+          "models": {
+            "female": "wearables/belt_leather_pouch_f"
+          }
         },
         {
           "id": "belt_sash",
           "name": "Woven Sash",
           "model": "wearables/belt_sash",
-          "female_model": "wearables/belt_sash_f",
-          "primary_tint": "accent"
+          "primary_tint": "accent",
+          "models": {
+            "female": "wearables/belt_sash_f"
+          }
         },
         {
           "id": "apron_leather",
           "name": "Artisan Apron",
           "model": "wearables/apron_leather",
-          "female_model": "wearables/apron_leather_f",
           "primary_tint": "none",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/apron_leather_f"
+          }
         },
         {
           "id": "apron_cloth",
           "name": "Linen Apron",
           "model": "wearables/apron_cloth",
-          "female_model": "wearables/apron_cloth_f",
           "primary_tint": "none",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/apron_cloth_f"
+          }
         },
         {
           "id": "stole_liturgical",
           "name": "Ceremonial Stole",
           "model": "wearables/stole_liturgical",
-          "female_model": "wearables/stole_liturgical_f",
           "primary_tint": "none",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/stole_liturgical_f"
+          }
         },
         {
           "id": "tabard_guard",
           "name": "Guard Tabard",
           "model": "wearables/tabard_guard",
-          "female_model": "wearables/tabard_guard_f",
           "primary_tint": "none",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/tabard_guard_f"
+          }
         }
       ],
       "legs": [
@@ -855,16 +916,20 @@
           "id": "trousers_adventurer",
           "name": "Adventurer Trousers",
           "model": "wearables/trousers_adventurer",
-          "female_model": "wearables/trousers_adventurer_f",
-          "primary_tint": "secondary"
+          "primary_tint": "secondary",
+          "models": {
+            "female": "wearables/trousers_adventurer_f"
+          }
         },
         {
           "id": "legs_chainmail",
           "name": "Chainmail Chausses",
           "model": "wearables/legs_chainmail",
-          "female_model": "wearables/legs_chainmail_f",
           "primary_tint": "none",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/legs_chainmail_f"
+          }
         }
       ],
       "feet": [
@@ -958,13 +1023,23 @@
           "id": "male",
           "name": "Brawny",
           "model": "ork",
-          "female": false
+          "fit": [
+            "ork_male",
+            "male"
+          ],
+          "tags": [
+            "facial_hair"
+          ]
         },
         {
           "id": "female",
           "name": "Fierce",
           "model": "ork_female",
-          "female": true
+          "fit": [
+            "ork_female",
+            "female"
+          ],
+          "tags": []
         }
       ],
       "skin_palette": [
@@ -1072,6 +1147,9 @@
           "id": "orc_arched",
           "name": "Arched",
           "tint": "hair",
+          "body_types": [
+            "female"
+          ],
           "faces": {
             "head_front": "layers/brows/orc_arched"
           }
@@ -1090,6 +1168,9 @@
           "id": "orc_smirk",
           "name": "Confident Smirk",
           "tint": "none",
+          "body_types": [
+            "female"
+          ],
           "faces": {
             "head_front": "layers/mouth/orc_smirk"
           }
@@ -1118,7 +1199,10 @@
           "tint": "hair",
           "faces": {
             "head_front": "layers/facial_hair/stubble_front"
-          }
+          },
+          "requires_tags": [
+            "facial_hair"
+          ]
         }
       ],
       "hair": [
@@ -1126,6 +1210,9 @@
           "id": "orc_wavy",
           "name": "Wavy Locks",
           "tint": "hair",
+          "body_types": [
+            "female"
+          ],
           "faces": {},
           "model": "hair/orc_wavy"
         },
@@ -1164,11 +1251,16 @@
           "id": "orc_hoop_earrings",
           "name": "Gold Hoops",
           "tint": "none",
+          "body_types": [
+            "female"
+          ],
           "faces": {},
           "model": "wearables/ork_hoop_earrings",
-          "female_model": "wearables/ork_hoop_earrings_f",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_hoop_earrings_f"
+          }
         },
         {
           "id": "headband",
@@ -1215,19 +1307,23 @@
           "id": "ork_raider_top",
           "name": "Ork Raider Gear",
           "model": "wearables/ork_raider_top",
-          "female_model": "wearables/ork_raider_top_f",
           "primary_tint": "primary",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_raider_top_f"
+          }
         },
         {
           "id": "ork_pauldron_harness",
           "name": "Warlord Pauldrons",
           "model": "wearables/ork_pauldron_harness",
-          "female_model": "wearables/ork_pauldron_harness_f",
           "primary_tint": "primary",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_pauldron_harness_f"
+          }
         }
       ],
       "hands": [
@@ -1235,9 +1331,11 @@
           "id": "ork_bracers",
           "name": "Bronze-Trimmed Bracers",
           "model": "wearables/ork_bracers",
-          "female_model": "wearables/ork_bracers_f",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_bracers_f"
+          }
         }
       ],
       "waist": [
@@ -1245,10 +1343,12 @@
           "id": "ork_war_belt",
           "name": "Skull Trophy War Belt",
           "model": "wearables/ork_war_belt",
-          "female_model": "wearables/ork_war_belt_f",
           "primary_tint": "primary",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_war_belt_f"
+          }
         }
       ],
       "legs": [
@@ -1256,8 +1356,10 @@
           "id": "ork_war_skirt",
           "name": "Dark War Skirt",
           "model": "wearables/ork_war_skirt",
-          "female_model": "wearables/ork_war_skirt_f",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_war_skirt_f"
+          }
         }
       ],
       "feet": [
@@ -1265,9 +1367,11 @@
           "id": "ork_boots",
           "name": "Cuffed War Boots",
           "model": "wearables/ork_boots",
-          "female_model": "wearables/ork_boots_f",
           "accent_tint": "accent",
-          "player": false
+          "player": false,
+          "models": {
+            "female": "wearables/ork_boots_f"
+          }
         }
       ],
       "main_hand": [
@@ -2081,6 +2185,385 @@
             "head_side_l": "layers/horse/bridle_side",
             "head_top": "layers/horse/bridle_top"
           }
+        }
+      ]
+    },
+    "gobo": {
+      "body_types": [
+        {
+          "id": "male",
+          "name": "Scrappy",
+          "model": "gobo",
+          "fit": [
+            "gobo_male",
+            "male"
+          ],
+          "tags": [
+            "small",
+            "facial_hair"
+          ]
+        },
+        {
+          "id": "female",
+          "name": "Nimble",
+          "model": "gobo_female",
+          "fit": [
+            "gobo_female",
+            "female"
+          ],
+          "tags": [
+            "small"
+          ]
+        }
+      ],
+      "skin_palette": [
+        "#7FB862",
+        "#72AC56",
+        "#8BA862",
+        "#68B45E",
+        "#98B070"
+      ],
+      "hair_palette": [
+        "#6E442A",
+        "#463E38",
+        "#E66824",
+        "#2A2422",
+        "#8E4A28"
+      ],
+      "eye_palette": [
+        "#F2C230",
+        "#E89A24",
+        "#A46434",
+        "#D85828",
+        "#6EB848"
+      ],
+      "accent_palette": [
+        "#DCA032",
+        "#C87E34",
+        "#B84232",
+        "#4E7854",
+        "#8E58C8"
+      ],
+      "primary_palette": [
+        "#EFE6D8",
+        "#6E5442",
+        "#3A2C26",
+        "#52463A",
+        "#8E3228"
+      ],
+      "secondary_palette": [
+        "#4C3224",
+        "#3A2C26",
+        "#6A4732"
+      ],
+      "base_skin": [
+        {
+          "id": "gobo_smooth",
+          "name": "Smooth",
+          "tint": "skin",
+          "faces": {
+            "head_front": "layers/skin/gobo_front",
+            "head_top": "layers/skin/gobo_top",
+            "head_side_l": "layers/skin/gobo_side",
+            "head_side_r": "layers/skin/gobo_side",
+            "head_back": "layers/skin/gobo_back"
+          }
+        }
+      ],
+      "complexion": [
+        {
+          "id": "gobo_freckles",
+          "name": "Freckles",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/gobo_freckles"
+          }
+        },
+        {
+          "id": "dirt",
+          "name": "Trail Grime",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/complexion/dirt"
+          }
+        }
+      ],
+      "marking": [
+        {
+          "id": "scar_cheek",
+          "name": "Cheek Scar",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/marking/scar_cheek"
+          }
+        },
+        {
+          "id": "warpaint_stripes",
+          "name": "War Stripes",
+          "tint": "accent",
+          "faces": {
+            "head_front": "layers/marking/warpaint_stripes"
+          }
+        }
+      ],
+      "eyes": [
+        {
+          "id": "gobo_bright",
+          "name": "Bright",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/gobo_bright_sclera",
+              "tintable": "layers/eyes/gobo_bright_iris"
+            }
+          }
+        },
+        {
+          "id": "gobo_drowsy",
+          "name": "Half-Lidded",
+          "tint": "eye",
+          "blend": "alpha",
+          "faces": {
+            "head_front": {
+              "base": "layers/eyes/gobo_drowsy_sclera",
+              "tintable": "layers/eyes/gobo_drowsy_iris"
+            }
+          }
+        }
+      ],
+      "brows": [
+        {
+          "id": "gobo_expressive",
+          "name": "Expressive",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/gobo_expressive"
+          }
+        },
+        {
+          "id": "arched",
+          "name": "Arched",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/arched"
+          }
+        },
+        {
+          "id": "furrowed",
+          "name": "Furrowed",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/brows/furrowed"
+          }
+        }
+      ],
+      "mouth": [
+        {
+          "id": "gobo_fangs",
+          "name": "Toothy Grin",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/gobo_fangs"
+          }
+        },
+        {
+          "id": "gobo_smile",
+          "name": "Sly Smile",
+          "tint": "none",
+          "faces": {
+            "head_front": "layers/mouth/gobo_smile"
+          }
+        }
+      ],
+      "facial_hair": [
+        {
+          "id": "stubble",
+          "name": "Stubble",
+          "tint": "hair",
+          "faces": {
+            "head_front": "layers/facial_hair/stubble_front"
+          },
+          "requires_tags": [
+            "facial_hair"
+          ]
+        }
+      ],
+      "hair": [
+        {
+          "id": "gobo_tousled",
+          "name": "Tousled Bob",
+          "tint": "hair",
+          "faces": {},
+          "model": "hair/gobo_tousled"
+        },
+        {
+          "id": "gobo_wavy",
+          "name": "Wild Wavy",
+          "tint": "hair",
+          "faces": {},
+          "model": "hair/gobo_wavy"
+        },
+        {
+          "id": "gobo_spiky",
+          "name": "Spiky Crest",
+          "tint": "hair",
+          "faces": {},
+          "model": "hair/gobo_spiky"
+        },
+        {
+          "id": "bald",
+          "name": "Bald",
+          "faces": {}
+        }
+      ],
+      "accessory": [
+        {
+          "id": "gobo_ear_studs",
+          "name": "Gold Ear Studs & Pendant",
+          "tint": "none",
+          "faces": {},
+          "model": "wearables/gobo_ear_studs",
+          "accent_tint": "accent",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_ear_studs_f"
+          }
+        }
+      ],
+      "headgear": [
+        {
+          "id": "gobo_hood_cloak",
+          "name": "Tattered Hooded Cloak",
+          "model": "wearables/gobo_hood_cloak",
+          "primary_tint": "primary",
+          "accent_tint": "accent",
+          "hides_hair": false,
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_hood_cloak_f"
+          }
+        }
+      ],
+      "top": [
+        {
+          "id": "gobo_tunic",
+          "name": "Peasant Tunic",
+          "model": "wearables/gobo_tunic",
+          "primary_tint": "primary",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_tunic_f"
+          }
+        },
+        {
+          "id": "gobo_tavern_apron",
+          "name": "Tavern Bodice & Blouse",
+          "model": "wearables/gobo_tavern_apron",
+          "primary_tint": "primary",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_tavern_apron_f"
+          }
+        },
+        {
+          "id": "gobo_mage_tunic",
+          "name": "Strapped Adventurer Tunic",
+          "model": "wearables/gobo_mage_tunic",
+          "primary_tint": "primary",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_mage_tunic_f"
+          }
+        }
+      ],
+      "hands": [
+        {
+          "id": "gobo_wraps",
+          "name": "Wrist Wraps",
+          "model": "wearables/gobo_wraps",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_wraps_f"
+          }
+        }
+      ],
+      "waist": [
+        {
+          "id": "gobo_pouch_belt",
+          "name": "Cinched Pouch Belt",
+          "model": "wearables/gobo_pouch_belt",
+          "accent_tint": "accent",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_pouch_belt_f"
+          }
+        }
+      ],
+      "legs": [
+        {
+          "id": "gobo_skirt",
+          "name": "Flared Cloth Skirt",
+          "model": "wearables/gobo_skirt",
+          "primary_tint": "primary",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_skirt_f"
+          }
+        },
+        {
+          "id": "gobo_trousers",
+          "name": "Patched Breeches",
+          "model": "wearables/gobo_trousers",
+          "primary_tint": "primary",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_trousers_f"
+          }
+        }
+      ],
+      "feet": [
+        {
+          "id": "gobo_boots",
+          "name": "Cuffed Leather Boots",
+          "model": "wearables/gobo_boots",
+          "accent_tint": "accent",
+          "player": false,
+          "models": {
+            "female": "wearables/gobo_boots_f"
+          }
+        }
+      ],
+      "main_hand": [
+        {
+          "id": "prop_gobo_dagger",
+          "name": "Gobo Shiv",
+          "model": "wearables/prop_gobo_dagger",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_gobo_club",
+          "name": "Spiked Cudgel",
+          "model": "wearables/prop_gobo_club",
+          "socket": "hand_r",
+          "player": false
+        },
+        {
+          "id": "prop_gobo_staff",
+          "name": "Crescent Ember Staff",
+          "model": "wearables/prop_gobo_staff",
+          "socket": "hand_r",
+          "player": false
+        }
+      ],
+      "off_hand": [
+        {
+          "id": "prop_gobo_buckler",
+          "name": "Battered Buckler",
+          "model": "wearables/prop_gobo_buckler",
+          "socket": "hand_l",
+          "player": false
         }
       ]
     }
