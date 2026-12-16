@@ -63,7 +63,7 @@
         { "item": "alchemy_table", "price": 45, "stock": 3 }
       ] },
     { "id": "innkeeper", "name": "Innkeeper", "creature": "innkeeper_npc",
-      "sell_rate": 0.3, "markup": 1.3, "restock_seconds": 300,
+      "sell_rate": 0.3, "prefers": ["food"], "prefer_rate": 0.45, "markup": 1.3, "restock_seconds": 300,
       "buys": ["consumable"],
       "sells": [
         { "item": "apple",         "count": 4 },
@@ -72,7 +72,7 @@
         { "item": "linen_bandage", "count": 2 }
       ] },
     { "id": "metal_merchant", "name": "Ore and Ingots", "creature": "merchant_npc",
-      "sell_rate": 0.35, "markup": 1.5, "restock_seconds": 300, "repairs": true,
+      "sell_rate": 0.35, "prefers": ["metal"], "prefer_rate": 0.45, "markup": 1.5, "restock_seconds": 300, "repairs": true,
       "buys": ["material", "refined"],
       "sells": [
         { "item": "copper_ore",   "count": 8 },
@@ -83,7 +83,7 @@
         { "item": "steel_ingot",  "count": 2, "stock": 10 }
       ] },
     { "id": "tailor", "name": "Tailor and Tanner", "creature": "merchant_npc",
-      "sell_rate": 0.35, "markup": 1.5, "restock_seconds": 300,
+      "sell_rate": 0.35, "prefers": ["cloth", "hide"], "prefer_rate": 0.5, "markup": 1.5, "restock_seconds": 300,
       "buys": ["material", "refined", "part"],
       "sells": [
         { "item": "flax",         "count": 8 },
@@ -97,7 +97,7 @@
         { "item": "bowstring",  "variant": "linen" }
       ] },
     { "id": "jeweler", "name": "Jeweler", "creature": "merchant_npc",
-      "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
+      "sell_rate": 0.4, "prefers": ["gem", "jewellery"], "prefer_rate": 0.5, "markup": 1.6, "restock_seconds": 600,
       "buys": ["material", "rune"],
       "sells": [
         { "item": "amethyst_shard", "count": 2 },
@@ -108,7 +108,7 @@
         { "item": "focus_gem",   "variant": "sapphire", "stock": 2 }
       ] },
     { "id": "smith_trainer", "name": "Master Smith", "creature": "smith_npc",
-      "sell_rate": 0.4, "markup": 1.5, "restock_seconds": 600, "repairs": true,
+      "sell_rate": 0.35, "prefers": ["weapon", "tool", "metal"], "prefer_rate": 0.5, "markup": 1.5, "restock_seconds": 600, "repairs": true,
       "buys": ["material", "refined", "part", "gear"],
       "sells": [
         { "item": "recipe_gravesteel", "stock": 2, "requires": "friendly" },
@@ -123,7 +123,7 @@
         { "item": "forge",      "price": 90, "stock": 3 }
       ] },
     { "id": "carpenter_trainer", "name": "Master Carpenter", "creature": "carpenter_npc",
-      "sell_rate": 0.4, "markup": 1.4, "restock_seconds": 600,
+      "sell_rate": 0.35, "prefers": ["wood"], "prefer_rate": 0.5, "markup": 1.4, "restock_seconds": 600,
       "buys": ["material", "refined", "part"],
       "sells": [
         { "item": "planks",      "count": 8 },
@@ -136,7 +136,7 @@
         { "item": "workbench",   "price": 40 }
       ] },
     { "id": "enchanter_trainer", "name": "Master Enchanter", "creature": "enchanter_npc", "faction": "mages_guild",
-      "sell_rate": 0.4, "markup": 1.6, "restock_seconds": 600,
+      "sell_rate": 0.4, "prefers": ["rune"], "prefer_rate": 0.5, "markup": 1.6, "restock_seconds": 600,
       "buys": ["rune", "material"],
       "sells": [
         { "item": "recipe_prospector", "stock": 2, "requires": "friendly" },
