@@ -171,6 +171,24 @@
         { "item": "recipe_mana_potion" },
         { "item": "recipe_stamina_tonic" },
         { "item": "alchemy_table", "price": 45, "stock": 2 }
+      ] },
+    { "id": "wholesaler", "name": "Wholesaler", "creature": "merchant_npc",
+      "sell_rate": 0.3, "markup": 1.6, "restock_seconds": 600,
+      "buys": ["material", "refined"],
+      "bulk": { "sell_rate": 0.45, "per": 20, "step": 0.1, "most": 0.3 },
+      "sells": [
+        { "item": "copper_ore",   "count": 20 },
+        { "item": "copper_ore",   "count": 60,  "stock": 10 },
+        { "item": "iron_ore",     "count": 20 },
+        { "item": "iron_ore",     "count": 60,  "stock": 10 },
+        { "item": "coal",         "count": 20 },
+        { "item": "coal",         "count": 60,  "stock": 10 },
+        { "item": "oak_log",      "count": 20 },
+        { "item": "oak_log",      "count": 100, "stock": 6 },
+        { "item": "clay",         "count": 40 },
+        { "item": "planks",       "count": 40 },
+        { "item": "linen",        "count": 20, "stock": 10 },
+        { "item": "leather",      "count": 20, "stock": 10 }
       ] }
   ]
 }

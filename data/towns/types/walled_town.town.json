@@ -14,7 +14,7 @@
     "road": "gravel", "paving": "cobblestone",
     "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
     "quarters": {
-      "NE": ["temple_small", "stall_alchemist"],
+      "NE": ["temple_small", "stall_alchemist", "warehouse"],
       "NW": ["smithy", "carpentry", "enchanter_tower"],
       "SE": ["guild_adventurers", "company_hall", "inn", "stall_wardens"],
       "SW": ["barracks", "guard_tower", "pawn_shop"]
