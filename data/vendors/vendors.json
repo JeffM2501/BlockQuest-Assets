@@ -189,6 +189,23 @@
         { "item": "planks",       "count": 40 },
         { "item": "linen",        "count": 20, "stock": 10 },
         { "item": "leather",      "count": 20, "stock": 10 }
+      ] },
+    { "id": "artificer", "name": "Artificer", "creature": "artificer", "faction": "artificers_guild",
+      "sell_rate": 0.3, "markup": 1.8, "restock_seconds": 900, "buys": ["rune"],
+      "prefers": ["rune", "gem", "magic", "affixed"], "prefer_rate": 0.55, "standing_pays": true,
+      "sells": [
+        { "item": "rune_steady",      "stock": 3 },
+        { "item": "rune_swift",       "stock": 3 },
+        { "item": "rune_glowing",     "stock": 3 },
+        { "item": "rune_prospector",  "stock": 2, "requires": "friendly" },
+        { "item": "rune_woodsman",    "stock": 2, "requires": "friendly" },
+        { "item": "amethyst_shard",   "count": 2 },
+        { "item": "ruby",             "stock": 4 },
+        { "item": "sapphire",         "stock": 4 },
+        { "item": "bone_dust",        "count": 5 },
+        { "item": "focus_gem", "variant": "sapphire", "stock": 2, "requires": "friendly" },
+        { "item": "rune_lifedrinker", "stock": 1, "requires": "honored" },
+        { "item": "warden_core",      "stock": 1, "requires": "honored" }
       ] }
   ]
 }
