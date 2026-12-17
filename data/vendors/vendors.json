@@ -190,6 +190,7 @@
         { "item": "linen",        "count": 20, "stock": 10 },
         { "item": "leather",      "count": 20, "stock": 10 }
       ] },
+    { "id": "broker", "name": "Broker", "creature": "merchant_npc", "broker": true },
     { "id": "artificer", "name": "Artificer", "creature": "artificer", "faction": "artificers_guild",
       "sell_rate": 0.3, "markup": 1.8, "restock_seconds": 900, "buys": ["rune"],
       "prefers": ["rune", "gem", "magic", "affixed"], "prefer_rate": 0.55, "standing_pays": true,

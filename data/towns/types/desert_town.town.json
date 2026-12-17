@@ -14,7 +14,7 @@
     "road": "sandstone_tiles", "paving": "sandstone_tiles",
     "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
     "quarters": {
-      "NE": ["temple_small", "pawn_shop"],
+      "NE": ["temple_small", "pawn_shop", "broker_office"],
       "NW": ["smithy", "carpentry", "enchanter_tower"],
       "SE": ["guild_adventurers", "guild_mages", "stall_scout"],
       "SW": ["guard_tower", "barracks"]

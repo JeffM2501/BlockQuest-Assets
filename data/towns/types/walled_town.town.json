@@ -17,7 +17,7 @@
       "NE": ["temple_small", "stall_alchemist", "warehouse"],
       "NW": ["smithy", "carpentry", "enchanter_tower"],
       "SE": ["guild_adventurers", "company_hall", "inn", "stall_wardens"],
-      "SW": ["barracks", "guard_tower", "pawn_shop"]
+      "SW": ["barracks", "guard_tower", "pawn_shop", "broker_office"]
     },
     "water": [ { "id": "well", "w": 3 }, { "id": "garden_pond", "w": 2 } ],
     "houses": [ { "id": "house_small", "w": 3 }, { "id": "house_medium", "w": 3 }, { "id": "house_long", "w": 1 },
