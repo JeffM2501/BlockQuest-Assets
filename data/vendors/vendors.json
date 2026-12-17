@@ -40,8 +40,8 @@
       ] },
 
     { "id": "general_store", "name": "General Goods", "creature": "merchant_npc",
-      "sell_rate": 0.35, "markup": 1.4, "restock_seconds": 300,
-      "buys": ["material", "refined", "part", "gear", "prop", "misc", "consumable"],
+      "sell_rate": 0.3, "markup": 1.4, "restock_seconds": 300,
+      "buys": ["prop", "misc", "consumable"],
       "sells": [
         { "item": "recipe_mana_potion", "stock": 2 },
         { "item": "recipe_stamina_tonic", "stock": 2 },
@@ -148,6 +148,29 @@
         { "item": "rune_woodsman",   "stock": 2 },
         { "item": "rune_prospector", "stock": 2 },
         { "item": "runeforge",       "price": 150, "stock": 2 }
+      ] },
+    { "id": "pawnbroker", "name": "Pawnbroker", "creature": "merchant_npc",
+      "sell_rate": 0.2, "markup": 1.6, "restock_seconds": 600,
+      "buys": ["material", "refined", "rune", "prop", "misc", "consumable", "part", "gear"],
+      "resale": { "markup": 2.0, "after": 3600, "lasts": 86400, "max": 24 },
+      "sells": [
+        { "item": "lantern_kit",  "price": 14, "stock": 2 },
+        { "item": "campfire_kit", "price": 18, "stock": 2 },
+        { "item": "linen_bandage", "count": 2, "stock": 4 }
+      ] },
+    { "id": "alchemist", "name": "Alchemist", "creature": "merchant_npc",
+      "sell_rate": 0.3, "markup": 1.4, "restock_seconds": 300,
+      "buys": ["consumable"],
+      "prefers": ["herb", "potion", "alchemy"], "prefer_rate": 0.5,
+      "sells": [
+        { "item": "minor_healing_potion" },
+        { "item": "minor_mana_potion" },
+        { "item": "stamina_tonic" },
+        { "item": "clay_vial",   "count": 3 },
+        { "item": "wildflower",  "count": 4 },
+        { "item": "recipe_mana_potion" },
+        { "item": "recipe_stamina_tonic" },
+        { "item": "alchemy_table", "price": 45, "stock": 2 }
       ] }
   ]
 }

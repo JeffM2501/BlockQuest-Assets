@@ -12,7 +12,7 @@
   "params": {
     "market_half": 9, "rings": [18], "wall": true, "wall_margin": 26,
     "road": "gravel", "paving": "stone_bricks", "centerpiece": "market_well",
-    "stalls": ["stall_general", "stall_metal", "stall_tailor"],
+    "stalls": ["stall_general", "stall_metal", "stall_tailor", "pawn_shop"],
     "quarters": {
       "NE": ["temple_small"],
       "NW": ["smithy", "carpentry"],

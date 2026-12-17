@@ -14,10 +14,10 @@
     "road": "gravel", "paving": "cobblestone",
     "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler"],
     "quarters": {
-      "NE": ["temple_small"],
+      "NE": ["temple_small", "stall_alchemist"],
       "NW": ["smithy", "carpentry", "enchanter_tower"],
       "SE": ["guild_adventurers", "company_hall", "inn", "stall_wardens"],
-      "SW": ["barracks", "guard_tower"]
+      "SW": ["barracks", "guard_tower", "pawn_shop"]
     },
     "water": [ { "id": "well", "w": 3 }, { "id": "garden_pond", "w": 2 } ],
     "houses": [ { "id": "house_small", "w": 3 }, { "id": "house_medium", "w": 3 }, { "id": "house_long", "w": 1 },
