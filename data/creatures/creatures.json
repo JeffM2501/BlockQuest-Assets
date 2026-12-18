@@ -5504,6 +5504,2448 @@
           "prop_gobo_staff"
         ]
       }
+    },
+    {
+      "id": "zoo_wolf",
+      "model": "wolf",
+      "name": "Tame Wolf",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.6,
+        0.9,
+        1.2
+      ],
+      "color": "#7B7F86",
+      "clips": [
+        "wolf"
+      ]
+    },
+    {
+      "id": "zoo_dire_wolf",
+      "model": "wolf",
+      "name": "Tame Dire Wolf",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.0,
+        1.4
+      ],
+      "color": "#5A5E66",
+      "clips": [
+        "wolf"
+      ]
+    },
+    {
+      "id": "zoo_frost_wolf",
+      "model": "wolf",
+      "name": "Tame Frost Wolf",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.0,
+        1.3
+      ],
+      "color": "#C8D8E8",
+      "clips": [
+        "wolf"
+      ]
+    },
+    {
+      "id": "zoo_grey_mother",
+      "model": "wolf",
+      "name": "Tame Grey Mother",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.9,
+        1.3,
+        1.8
+      ],
+      "color": "#9A9EA6",
+      "clips": [
+        "wolf"
+      ]
+    },
+    {
+      "id": "zoo_gobo",
+      "model": "gobo",
+      "name": "Tame Gobo",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.55,
+        1.0,
+        0.5
+      ],
+      "color": "#78B25C",
+      "appearance": {
+        "species": "gobo",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 5
+          },
+          {
+            "id": "female",
+            "w": 5
+          }
+        ],
+        "skin_colors": [
+          "#7FB862",
+          "#72AC56",
+          "#8BA862",
+          "#68B45E",
+          "#98B070"
+        ],
+        "hair_colors": [
+          "#6E442A",
+          "#463E38",
+          "#E66824",
+          "#2A2422",
+          "#8E4A28"
+        ],
+        "eye_colors": [
+          "#F2C230",
+          "#E89A24",
+          "#A46434"
+        ],
+        "primary_colors": [
+          "#EFE6D8",
+          "#6E5442",
+          "#52463A",
+          "#8E3228"
+        ],
+        "accent_colors": [
+          "#DCA032",
+          "#C87E34"
+        ],
+        "complexion": [
+          {
+            "id": "gobo_freckles",
+            "w": 7
+          },
+          {
+            "id": "dirt",
+            "w": 3
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 7
+          },
+          {
+            "id": "scar_cheek",
+            "w": 2
+          },
+          {
+            "id": "warpaint_stripes",
+            "w": 1
+          }
+        ],
+        "eyes": [
+          {
+            "id": "gobo_bright",
+            "w": 6
+          },
+          {
+            "id": "gobo_drowsy",
+            "w": 4
+          }
+        ],
+        "brows": [
+          "gobo_expressive",
+          "arched",
+          "furrowed"
+        ],
+        "mouth": [
+          {
+            "id": "gobo_fangs",
+            "w": 7
+          },
+          {
+            "id": "gobo_smile",
+            "w": 3
+          }
+        ],
+        "hair": [
+          "gobo_tousled",
+          "gobo_wavy",
+          "gobo_spiky"
+        ],
+        "accessory": [
+          {
+            "id": "gobo_ear_studs",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "top": [
+          "gobo_tunic",
+          "gobo_tavern_apron",
+          "gobo_mage_tunic"
+        ],
+        "hands": [
+          {
+            "id": "gobo_wraps",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "waist": [
+          "gobo_pouch_belt"
+        ],
+        "legs": [
+          "gobo_skirt",
+          "gobo_trousers"
+        ],
+        "feet": [
+          {
+            "id": "gobo_boots",
+            "w": 7
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "main_hand": [
+          {
+            "id": "prop_gobo_dagger",
+            "w": 6
+          },
+          {
+            "id": "prop_gobo_club",
+            "w": 4
+          }
+        ],
+        "off_hand": [
+          {
+            "id": "prop_gobo_buckler",
+            "w": 4
+          },
+          {
+            "id": "none",
+            "w": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo_gobo_mage",
+      "model": "gobo",
+      "name": "Tame Gobo Embermage",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.55,
+        1.0,
+        0.5
+      ],
+      "color": "#7FB862",
+      "appearance": {
+        "species": "gobo",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 4
+          },
+          {
+            "id": "female",
+            "w": 6
+          }
+        ],
+        "skin_colors": [
+          "#7FB862",
+          "#8BA862",
+          "#72AC56"
+        ],
+        "hair_colors": [
+          "#E66824",
+          "#8E4A28",
+          "#6E442A",
+          "#463E38"
+        ],
+        "eye_colors": [
+          "#F2C230",
+          "#E89A24",
+          "#D85828"
+        ],
+        "primary_colors": [
+          "#3A2C26",
+          "#6E5442",
+          "#52463A"
+        ],
+        "accent_colors": [
+          "#DCA032",
+          "#C87E34"
+        ],
+        "complexion": [
+          "gobo_freckles"
+        ],
+        "eyes": [
+          "gobo_bright"
+        ],
+        "brows": [
+          "gobo_expressive"
+        ],
+        "mouth": [
+          "gobo_fangs"
+        ],
+        "hair": [
+          "gobo_tousled",
+          "gobo_wavy"
+        ],
+        "headgear": [
+          "gobo_hood_cloak"
+        ],
+        "top": [
+          "gobo_mage_tunic"
+        ],
+        "hands": [
+          "gobo_wraps"
+        ],
+        "waist": [
+          "gobo_pouch_belt"
+        ],
+        "legs": [
+          "gobo_skirt",
+          "gobo_trousers"
+        ],
+        "feet": [
+          "gobo_boots"
+        ],
+        "main_hand": [
+          "prop_gobo_staff"
+        ]
+      }
+    },
+    {
+      "id": "zoo_brute",
+      "model": "ork",
+      "name": "Tame Brute",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.0,
+        2.1,
+        0.8
+      ],
+      "color": "#5E7A3A",
+      "appearance": {
+        "species": "ork",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 5
+          },
+          {
+            "id": "female",
+            "w": 5
+          }
+        ],
+        "skin_colors": [
+          "#7E9A44",
+          "#7A9A50"
+        ],
+        "hair_colors": [
+          "#1E1C22"
+        ],
+        "eye_colors": [
+          "#D47828",
+          "#E6A832"
+        ],
+        "primary_colors": [
+          "#EAE2D6"
+        ],
+        "accent_colors": [
+          "#C87E34"
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 6
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          },
+          {
+            "id": "warpaint_ash",
+            "w": 2
+          }
+        ],
+        "brows": [
+          "orc_arched",
+          "furrowed"
+        ],
+        "mouth": [
+          "orc_smirk",
+          "tusks"
+        ],
+        "hair": [
+          "orc_wavy",
+          "mohawk"
+        ],
+        "accessory": [
+          "orc_hoop_earrings"
+        ],
+        "top": [
+          "ork_raider_top"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          {
+            "id": "prop_battleaxe_iron",
+            "w": 6
+          },
+          {
+            "id": "prop_mace_iron",
+            "w": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo_crag_brute",
+      "model": "ork",
+      "name": "Tame Crag Brute",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.1,
+        2.3,
+        0.9
+      ],
+      "color": "#7A7A7A",
+      "appearance": {
+        "species": "ork",
+        "body_types": [
+          "male",
+          "female"
+        ],
+        "skin_colors": [
+          "#8A8A8A",
+          "#7A7A7A"
+        ],
+        "marking": [
+          {
+            "id": "warpaint_ash",
+            "w": 4
+          },
+          {
+            "id": "scar_eye",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "hair": [
+          "bald",
+          "mohawk",
+          "shaved"
+        ],
+        "accessory": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "eyepatch_l",
+            "w": 2
+          }
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ]
+      }
+    },
+    {
+      "id": "zoo_hill_warlord",
+      "model": "ork",
+      "name": "Tame Hill Warlord",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.3,
+        2.7,
+        1.0
+      ],
+      "color": "#6E5A3A",
+      "appearance": {
+        "species": "ork",
+        "body_types": [
+          "male"
+        ],
+        "skin_colors": [
+          "#8E7A5A"
+        ],
+        "marking": [
+          {
+            "id": "warpaint_ash",
+            "w": 4
+          },
+          {
+            "id": "scar_eye",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "hair": [
+          "orc_wavy",
+          "mohawk"
+        ],
+        "accessory": [
+          "orc_hoop_earrings",
+          "headband"
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ]
+      }
+    },
+    {
+      "id": "zoo_frost_ogre",
+      "model": "ork",
+      "name": "Tame Frost Ogre",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.2,
+        2.5,
+        1.0
+      ],
+      "color": "#A8C0D8",
+      "appearance": {
+        "species": "ork",
+        "body_types": [
+          "male",
+          "female"
+        ],
+        "skin_colors": [
+          "#A8C0D8",
+          "#98B0C8"
+        ],
+        "marking": [
+          {
+            "id": "warpaint_ash",
+            "w": 4
+          },
+          {
+            "id": "scar_eye",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "hair": [
+          "bald",
+          "mohawk",
+          "shaved"
+        ],
+        "accessory": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "eyepatch_l",
+            "w": 2
+          }
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ]
+      }
+    },
+    {
+      "id": "zoo_winter_ogre",
+      "model": "ork",
+      "name": "Tame Winter Ogre",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.5,
+        3.0,
+        1.2
+      ],
+      "color": "#D8E8F8",
+      "appearance": {
+        "species": "ork",
+        "body_types": [
+          "male"
+        ],
+        "skin_colors": [
+          "#D8E8F8"
+        ],
+        "marking": [
+          {
+            "id": "warpaint_ash",
+            "w": 4
+          },
+          {
+            "id": "scar_eye",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "hair": [
+          "bald",
+          "mohawk",
+          "shaved"
+        ],
+        "accessory": [
+          "none"
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ]
+      }
+    },
+    {
+      "id": "zoo_bandit",
+      "model": "humanoid",
+      "name": "Reformed Bandit",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#8A5A3A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 6
+          },
+          {
+            "id": "female",
+            "w": 4
+          }
+        ],
+        "skin_colors": [
+          "#EAC09E",
+          "#C89268",
+          "#9E6A45"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#A44628",
+          "#E27E22"
+        ],
+        "primary_colors": [
+          "#7A4E32",
+          "#68422C",
+          "#583A2A"
+        ],
+        "secondary_colors": [
+          "#3C3228",
+          "#2E2824"
+        ],
+        "eyes": [
+          "determined",
+          "stern",
+          "squint"
+        ],
+        "mouth": [
+          "grim",
+          "smirk",
+          "scowl"
+        ],
+        "hair": [
+          "spiky",
+          "tousled",
+          "ponytail",
+          "mohawk",
+          "shaved"
+        ],
+        "facial_hair": [
+          {
+            "id": "none",
+            "w": 4
+          },
+          {
+            "id": "stubble",
+            "w": 4
+          },
+          {
+            "id": "goatee",
+            "w": 2
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "scar_cheek",
+            "w": 3
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          }
+        ],
+        "accessory": [
+          {
+            "id": "outlaw_mask_3d",
+            "w": 5
+          },
+          {
+            "id": "eyepatch_l",
+            "w": 3
+          },
+          {
+            "id": "headband",
+            "w": 2
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "headgear": [
+          {
+            "id": "hood_cloth",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_laced"
+        ],
+        "hands": [
+          "wraps_and_gloves",
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_buckled_brown",
+          "boots_cuffed_grey"
+        ],
+        "main_hand": [
+          "prop_sword"
+        ]
+      }
+    },
+    {
+      "id": "zoo_bandit_archer",
+      "model": "humanoid",
+      "name": "Reformed Bandit Archer",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#6A7A3A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 5
+          },
+          {
+            "id": "female",
+            "w": 5
+          }
+        ],
+        "skin_colors": [
+          "#F5D0B5",
+          "#EAC09E",
+          "#C89268"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#E27E22",
+          "#D9B258"
+        ],
+        "primary_colors": [
+          "#5E7238",
+          "#6B8244",
+          "#4E6032"
+        ],
+        "secondary_colors": [
+          "#3E342A",
+          "#4A3C30"
+        ],
+        "eyes": [
+          "stern",
+          "squint",
+          "determined"
+        ],
+        "mouth": [
+          "smirk",
+          "grim",
+          "neutral"
+        ],
+        "hair": [
+          "side_braid",
+          "ponytail",
+          "side_sweep",
+          "spiky"
+        ],
+        "marking": [
+          {
+            "id": "warpaint_stripes",
+            "w": 4
+          },
+          {
+            "id": "scar_cheek",
+            "w": 2
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "accessory": [
+          {
+            "id": "outlaw_mask_3d",
+            "w": 4
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 3
+          }
+        ],
+        "headgear": [
+          {
+            "id": "hood_cloth",
+            "w": 5
+          },
+          {
+            "id": "none",
+            "w": 5
+          }
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_scoop"
+        ],
+        "hands": [
+          "bracer_and_gloves",
+          "wraps_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch",
+          "belt_sash"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_cuffed_grey",
+          "boots_buckled_brown"
+        ],
+        "back": [
+          "quiver_arrows"
+        ],
+        "off_hand": [
+          "prop_bow"
+        ]
+      }
+    },
+    {
+      "id": "zoo_bandit_ringleader",
+      "model": "humanoid",
+      "name": "Reformed Ringleader",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#A05A3A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 6
+          },
+          {
+            "id": "female",
+            "w": 4
+          }
+        ],
+        "skin_colors": [
+          "#EAC09E",
+          "#C89268",
+          "#9E6A45"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#A44628"
+        ],
+        "primary_colors": [
+          "#9A3A2A"
+        ],
+        "secondary_colors": [
+          "#3C3228",
+          "#2E2824"
+        ],
+        "eyes": [
+          "determined",
+          "stern",
+          "squint"
+        ],
+        "mouth": [
+          "grim",
+          "smirk",
+          "scowl"
+        ],
+        "hair": [
+          "spiky",
+          "tousled",
+          "ponytail",
+          "shaved"
+        ],
+        "facial_hair": [
+          {
+            "id": "none",
+            "w": 4
+          },
+          {
+            "id": "stubble",
+            "w": 4
+          },
+          {
+            "id": "goatee",
+            "w": 2
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "scar_cheek",
+            "w": 3
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          }
+        ],
+        "accessory": [
+          "eyepatch_l"
+        ],
+        "headgear": [
+          {
+            "id": "hood_cloth",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_laced"
+        ],
+        "hands": [
+          "wraps_and_gloves",
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_buckled_brown",
+          "boots_cuffed_grey"
+        ],
+        "main_hand": [
+          "prop_sword"
+        ]
+      }
+    },
+    {
+      "id": "zoo_dune_raider",
+      "model": "humanoid",
+      "name": "Reformed Dune Raider",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#C89A5A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 6
+          },
+          {
+            "id": "female",
+            "w": 4
+          }
+        ],
+        "skin_colors": [
+          "#EAC09E",
+          "#C89268",
+          "#9E6A45"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#A44628"
+        ],
+        "primary_colors": [
+          "#C89A5A",
+          "#B07A40"
+        ],
+        "secondary_colors": [
+          "#3C3228",
+          "#2E2824"
+        ],
+        "eyes": [
+          "determined",
+          "stern",
+          "squint"
+        ],
+        "mouth": [
+          "grim",
+          "smirk",
+          "scowl"
+        ],
+        "hair": [
+          "spiky",
+          "tousled",
+          "ponytail",
+          "shaved"
+        ],
+        "facial_hair": [
+          {
+            "id": "none",
+            "w": 4
+          },
+          {
+            "id": "stubble",
+            "w": 4
+          },
+          {
+            "id": "goatee",
+            "w": 2
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "scar_cheek",
+            "w": 3
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          }
+        ],
+        "accessory": [
+          {
+            "id": "outlaw_mask_3d",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "headgear": [
+          "scarf_neck"
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_laced"
+        ],
+        "hands": [
+          "wraps_and_gloves",
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_buckled_brown",
+          "boots_cuffed_grey"
+        ],
+        "main_hand": [
+          "prop_sword"
+        ]
+      }
+    },
+    {
+      "id": "zoo_dune_archer",
+      "model": "humanoid",
+      "name": "Reformed Dune Archer",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#B08A50",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 6
+          },
+          {
+            "id": "female",
+            "w": 4
+          }
+        ],
+        "skin_colors": [
+          "#EAC09E",
+          "#C89268",
+          "#9E6A45"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#A44628"
+        ],
+        "primary_colors": [
+          "#B08A50",
+          "#A07A40"
+        ],
+        "secondary_colors": [
+          "#3C3228",
+          "#2E2824"
+        ],
+        "eyes": [
+          "determined",
+          "stern",
+          "squint"
+        ],
+        "mouth": [
+          "grim",
+          "smirk",
+          "scowl"
+        ],
+        "hair": [
+          "spiky",
+          "tousled",
+          "ponytail",
+          "shaved"
+        ],
+        "facial_hair": [
+          {
+            "id": "none",
+            "w": 4
+          },
+          {
+            "id": "stubble",
+            "w": 4
+          },
+          {
+            "id": "goatee",
+            "w": 2
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "scar_cheek",
+            "w": 3
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          }
+        ],
+        "accessory": [
+          {
+            "id": "outlaw_mask_3d",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "headgear": [
+          "scarf_neck"
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_laced"
+        ],
+        "hands": [
+          "wraps_and_gloves",
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_buckled_brown",
+          "boots_cuffed_grey"
+        ],
+        "back": [
+          "quiver_arrows"
+        ],
+        "off_hand": [
+          "prop_bow"
+        ]
+      }
+    },
+    {
+      "id": "zoo_mountain_reaver",
+      "model": "humanoid",
+      "name": "Reformed Mountain Reaver",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#5A4A6A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 6
+          },
+          {
+            "id": "female",
+            "w": 4
+          }
+        ],
+        "skin_colors": [
+          "#EAC09E",
+          "#C89268",
+          "#9E6A45"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#A44628"
+        ],
+        "primary_colors": [
+          "#5A4A6A",
+          "#4A3A5A"
+        ],
+        "secondary_colors": [
+          "#3C3228",
+          "#2E2824"
+        ],
+        "eyes": [
+          "determined",
+          "stern",
+          "squint"
+        ],
+        "mouth": [
+          "grim",
+          "smirk",
+          "scowl"
+        ],
+        "hair": [
+          "spiky",
+          "tousled",
+          "ponytail",
+          "shaved"
+        ],
+        "facial_hair": [
+          {
+            "id": "none",
+            "w": 4
+          },
+          {
+            "id": "stubble",
+            "w": 4
+          },
+          {
+            "id": "goatee",
+            "w": 2
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "scar_cheek",
+            "w": 3
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          }
+        ],
+        "accessory": [
+          {
+            "id": "outlaw_mask_3d",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "headgear": [
+          {
+            "id": "hood_cloth",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_laced"
+        ],
+        "hands": [
+          "wraps_and_gloves",
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_buckled_brown",
+          "boots_cuffed_grey"
+        ],
+        "main_hand": [
+          "prop_battleaxe_iron"
+        ]
+      }
+    },
+    {
+      "id": "zoo_reaver_archer",
+      "model": "humanoid",
+      "name": "Reformed Reaver Archer",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.8,
+        0.6
+      ],
+      "color": "#4A4A6A",
+      "appearance": {
+        "species": "humanoid",
+        "body_types": [
+          {
+            "id": "male",
+            "w": 6
+          },
+          {
+            "id": "female",
+            "w": 4
+          }
+        ],
+        "skin_colors": [
+          "#EAC09E",
+          "#C89268",
+          "#9E6A45"
+        ],
+        "hair_colors": [
+          "#2B2932",
+          "#6B4326",
+          "#A44628"
+        ],
+        "primary_colors": [
+          "#4A4A6A",
+          "#3A3A5A"
+        ],
+        "secondary_colors": [
+          "#3C3228",
+          "#2E2824"
+        ],
+        "eyes": [
+          "determined",
+          "stern",
+          "squint"
+        ],
+        "mouth": [
+          "grim",
+          "smirk",
+          "scowl"
+        ],
+        "hair": [
+          "spiky",
+          "tousled",
+          "ponytail",
+          "shaved"
+        ],
+        "facial_hair": [
+          {
+            "id": "none",
+            "w": 4
+          },
+          {
+            "id": "stubble",
+            "w": 4
+          },
+          {
+            "id": "goatee",
+            "w": 2
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "scar_cheek",
+            "w": 3
+          },
+          {
+            "id": "scar_eye",
+            "w": 2
+          }
+        ],
+        "accessory": [
+          {
+            "id": "outlaw_mask_3d",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "headgear": [
+          {
+            "id": "hood_cloth",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "top": [
+          "tunic_ranger",
+          "tunic_laced"
+        ],
+        "hands": [
+          "wraps_and_gloves",
+          "bracer_and_gloves"
+        ],
+        "waist": [
+          "belt_leather_pouch"
+        ],
+        "legs": [
+          "trousers_adventurer"
+        ],
+        "feet": [
+          "boots_buckled_brown",
+          "boots_cuffed_grey"
+        ],
+        "back": [
+          "quiver_arrows"
+        ],
+        "off_hand": [
+          "prop_bow"
+        ]
+      }
+    },
+    {
+      "id": "zoo_skeleton",
+      "model": "skeleton",
+      "name": "Docile Skeleton",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.85,
+        0.5
+      ],
+      "color": "#D8D0B8",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#DED6BE",
+          "#C8BE9E"
+        ],
+        "eye_colors": [
+          "#2A2428",
+          "#F0A840"
+        ],
+        "complexion": [
+          {
+            "id": "none",
+            "w": 6
+          },
+          {
+            "id": "crypt_moss",
+            "w": 4
+          }
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "skull_crack",
+            "w": 5
+          }
+        ],
+        "top": [
+          {
+            "id": "armor_skeleton_raider",
+            "w": 8
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          {
+            "id": "prop_mace_iron",
+            "w": 4
+          },
+          {
+            "id": "prop_battleaxe_iron",
+            "w": 3
+          },
+          {
+            "id": "prop_warhammer_iron",
+            "w": 2
+          },
+          {
+            "id": "prop_sword",
+            "w": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo_skeleton_archer",
+      "model": "skeleton",
+      "name": "Docile Skeleton Archer",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.85,
+        0.5
+      ],
+      "color": "#C0B898",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#C8BE9E",
+          "#DED6BE"
+        ],
+        "eye_colors": [
+          "#2A2428",
+          "#F0A840"
+        ],
+        "marking": [
+          {
+            "id": "skull_crack",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "accessory": [
+          {
+            "id": "headband",
+            "w": 6
+          },
+          {
+            "id": "none",
+            "w": 4
+          }
+        ],
+        "primary_colors": [
+          "#4A3C32",
+          "#3B4434"
+        ],
+        "headgear": [
+          {
+            "id": "hood_cloth",
+            "w": 5
+          },
+          {
+            "id": "none",
+            "w": 5
+          }
+        ],
+        "top": [
+          {
+            "id": "armor_skeleton_raider",
+            "w": 6
+          },
+          {
+            "id": "tunic_ranger",
+            "w": 4
+          }
+        ],
+        "hands": [
+          "bracer_skeleton",
+          "wraps_and_gloves"
+        ],
+        "waist": [
+          "belt_skeleton_skull",
+          "belt_leather_pouch"
+        ],
+        "feet": [
+          "boots_skeleton",
+          "boots_cuffed_grey"
+        ],
+        "back": [
+          "quiver_arrows"
+        ],
+        "off_hand": [
+          "prop_bow"
+        ]
+      }
+    },
+    {
+      "id": "zoo_bone_mage",
+      "model": "skeleton",
+      "name": "Docile Bone Mage",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.9,
+        0.5
+      ],
+      "color": "#8C78C0",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#B8B0DE",
+          "#DED6BE"
+        ],
+        "eye_colors": [
+          "#9B64F5",
+          "#6CF0D8"
+        ],
+        "accent_colors": [
+          "#9B64F5",
+          "#6CF0D8"
+        ],
+        "primary_colors": [
+          "#5C4688",
+          "#4A3A70"
+        ],
+        "marking": [
+          "arcane_rune"
+        ],
+        "headgear": [
+          "hood_cloth"
+        ],
+        "top": [
+          "robe_keeper"
+        ],
+        "hands": [
+          "wraps_and_gloves"
+        ],
+        "waist": [
+          "stole_liturgical"
+        ],
+        "feet": [
+          "boots_cuffed_grey"
+        ],
+        "main_hand": [
+          "prop_staff"
+        ]
+      }
+    },
+    {
+      "id": "zoo_grave_acolyte",
+      "model": "skeleton",
+      "name": "Docile Grave Acolyte",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.9,
+        0.5
+      ],
+      "color": "#5C9A70",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#C4D2B4",
+          "#DED6BE"
+        ],
+        "eye_colors": [
+          "#6CF0D8",
+          "#F0A840"
+        ],
+        "complexion": [
+          "crypt_moss"
+        ],
+        "primary_colors": [
+          "#3E664C",
+          "#2E4A38"
+        ],
+        "accent_colors": [
+          "#6CF0D8",
+          "#7ACF90"
+        ],
+        "marking": [
+          {
+            "id": "skull_crack",
+            "w": 5
+          },
+          {
+            "id": "arcane_rune",
+            "w": 5
+          }
+        ],
+        "headgear": [
+          "hood_cloth"
+        ],
+        "top": [
+          "robe_keeper"
+        ],
+        "hands": [
+          "wraps_and_gloves"
+        ],
+        "waist": [
+          "stole_liturgical"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          {
+            "id": "prop_censer",
+            "w": 7
+          },
+          {
+            "id": "prop_staff",
+            "w": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo_bone_warden",
+      "model": "skeleton",
+      "name": "Docile Bone Warden",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.6,
+        3.2,
+        1.6
+      ],
+      "color": "#B8B0E0",
+      "clips": [
+        "bone_warden",
+        "humanoid"
+      ],
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#B8B0DE"
+        ],
+        "eye_colors": [
+          "#9B64F5",
+          "#6CF0D8"
+        ],
+        "primary_colors": [
+          "#4A4070"
+        ],
+        "accent_colors": [
+          "#D0B050"
+        ],
+        "marking": [
+          "arcane_rune"
+        ],
+        "headgear": [
+          "crown_warden"
+        ],
+        "top": [
+          "armor_warden"
+        ],
+        "hands": [
+          "gauntlets_plate"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "legs": [
+          "legs_chainmail"
+        ],
+        "feet": [
+          "boots_plate"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ]
+      }
+    },
+    {
+      "id": "zoo_sand_revenant",
+      "model": "skeleton",
+      "name": "Docile Sand Revenant",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.85,
+        0.5
+      ],
+      "color": "#D8C090",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#D8C090",
+          "#C8B080"
+        ],
+        "eye_colors": [
+          "#F0A840"
+        ],
+        "primary_colors": [
+          "#A08050"
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "skull_crack",
+            "w": 5
+          }
+        ],
+        "top": [
+          {
+            "id": "armor_skeleton_raider",
+            "w": 8
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          {
+            "id": "prop_mace_iron",
+            "w": 4
+          },
+          {
+            "id": "prop_battleaxe_iron",
+            "w": 3
+          },
+          {
+            "id": "prop_sword",
+            "w": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo_sun_priest",
+      "model": "skeleton",
+      "name": "Docile Sun Priest",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.9,
+        0.5
+      ],
+      "color": "#E0B040",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#E0D0A0"
+        ],
+        "eye_colors": [
+          "#F0A840"
+        ],
+        "primary_colors": [
+          "#C89030"
+        ],
+        "marking": [
+          "arcane_rune"
+        ],
+        "top": [
+          "robe_keeper"
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          "prop_staff"
+        ],
+        "headgear": [
+          "hood_cloth"
+        ],
+        "accent_colors": [
+          "#F0A840"
+        ]
+      }
+    },
+    {
+      "id": "zoo_sun_king",
+      "model": "skeleton",
+      "name": "Docile Sun King",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.1,
+        2.6,
+        0.8
+      ],
+      "color": "#F0C050",
+      "clips": [
+        "bone_warden",
+        "humanoid"
+      ],
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#E8D8A8"
+        ],
+        "eye_colors": [
+          "#F0A840"
+        ],
+        "primary_colors": [
+          "#C89030"
+        ],
+        "marking": [
+          "arcane_rune"
+        ],
+        "top": [
+          "armor_warden"
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ],
+        "accent_colors": [
+          "#F0A840"
+        ],
+        "headgear": [
+          "crown_warden"
+        ]
+      }
+    },
+    {
+      "id": "zoo_ice_revenant",
+      "model": "skeleton",
+      "name": "Docile Ice Revenant",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.85,
+        0.5
+      ],
+      "color": "#B8D0E8",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#C4D8EC",
+          "#B0C8E0"
+        ],
+        "eye_colors": [
+          "#6CF0D8"
+        ],
+        "primary_colors": [
+          "#4A6A8A"
+        ],
+        "marking": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "skull_crack",
+            "w": 5
+          }
+        ],
+        "top": [
+          {
+            "id": "armor_skeleton_raider",
+            "w": 8
+          },
+          {
+            "id": "none",
+            "w": 2
+          }
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          {
+            "id": "prop_mace_iron",
+            "w": 4
+          },
+          {
+            "id": "prop_battleaxe_iron",
+            "w": 3
+          },
+          {
+            "id": "prop_sword",
+            "w": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "zoo_barrow_wight",
+      "model": "skeleton",
+      "name": "Docile Barrow Wight",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        0.7,
+        1.9,
+        0.5
+      ],
+      "color": "#8C78C0",
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#B8B0DE"
+        ],
+        "eye_colors": [
+          "#9B64F5"
+        ],
+        "primary_colors": [
+          "#4A3A70"
+        ],
+        "marking": [
+          "arcane_rune"
+        ],
+        "top": [
+          "robe_keeper"
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          "prop_staff"
+        ],
+        "headgear": [
+          "hood_cloth"
+        ],
+        "accent_colors": [
+          "#9B64F5"
+        ]
+      }
+    },
+    {
+      "id": "zoo_barrow_king",
+      "model": "skeleton",
+      "name": "Docile Barrow King",
+      "faction": "townsfolk",
+      "npc": true,
+      "health": 1000,
+      "damage": 0,
+      "level": 1,
+      "move_speed": 1.0,
+      "patrol_radius": 1.8,
+      "size": [
+        1.2,
+        2.8,
+        0.9
+      ],
+      "color": "#9B64F5",
+      "clips": [
+        "bone_warden",
+        "humanoid"
+      ],
+      "appearance": {
+        "species": "skeleton",
+        "skin_colors": [
+          "#B8B0DE"
+        ],
+        "eye_colors": [
+          "#9B64F5"
+        ],
+        "primary_colors": [
+          "#3A3060"
+        ],
+        "marking": [
+          "arcane_rune"
+        ],
+        "top": [
+          "armor_warden"
+        ],
+        "hands": [
+          "bracer_skeleton"
+        ],
+        "waist": [
+          "belt_skeleton_skull"
+        ],
+        "feet": [
+          "boots_skeleton"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ],
+        "accent_colors": [
+          "#9B64F5"
+        ],
+        "headgear": [
+          "crown_warden"
+        ],
+        "legs": [
+          "legs_chainmail"
+        ]
+      }
     }
   ]
 }

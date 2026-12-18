@@ -1,141 +1,142 @@
 {
   "id": "guard_tower",
   "type": "town_part",
-  "size": [7, 13, 7],
-  "anchor": [3, 1, 3],
-  "blend": { "foundation_depth": 3, "leveling_radius": 2, "use_ramps": true, "foundation_block": "cobblestone" },
-  "placement": { "biomes": [], "weight": 1, "max_slope": 5 },
+  "size": [7,13,7],
+  "anchor": [3,1,3],
+  "blend": {"foundation_depth":3,"leveling_radius":2,"use_ramps":true,"foundation_block":"cobblestone"},
+  "placement": {"biomes":[],"weight":1.0,"max_slope":5},
   "markers": [
-    { "type": "npc_anchor", "pos": [3, 11, 3], "tag": "town_guard" },
-    { "type": "npc_anchor", "pos": [4, 1, 2], "tag": "town_guard" }
+    {"type":"npc_anchor","pos":[3,11,3],"tag":"town_guard"},
+    {"type":"npc_anchor","pos":[4,1,2],"tag":"town_guard"}
   ],
-  "town": { "district": "guard", "tags": ["tower", "guard"] },
+  "town": {"district":"guard","tags":["tower","guard"]},
   "palette": {
     ".": "air",
-    "#": "stone_bricks",
-    "A": "lantern",
-    "B": {"block": "stone_bricks", "shape": "ramp", "orient": "E"},
-    "D": {"block": "stone_bricks", "shape": "ramp", "orient": "N"},
-    "E": {"block": "stone_bricks", "shape": "ramp", "orient": "W"},
-    "F": {"block": "stone_bricks", "shape": "ramp", "orient": "S"}
+    "A": {"block":"stone_bricks","shape":"ramp"},
+    "B": {"block":"stone_bricks","shape":"ramp","orient":"W"},
+    "C": {"block":"stone_bricks","shape":"ramp","orient":"S"},
+    "D": "door",
+    "L": "lantern",
+    "S": "stone_bricks",
+    "s": {"block":"stone_bricks","shape":"ramp","orient":"E"}
   },
   "layers": [
     [
-      "#######",
-      "#######",
-      "#######",
-      "#######",
-      "#######",
-      "#######",
-      "#######"
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "#######",
-      "##...##",
-      "##.A.##",
-      "#....##",
-      "#...B##",
-      "###.###"
+      "SSSSSSS",
+      "SSSSSSS",
+      "SS...SS",
+      "SS.L.SS",
+      "S....SS",
+      "S...sSS",
+      "SSSDSSS"
     ],
     [
-      "#######",
-      "#######",
-      "##...##",
-      "##...##",
-      "#....D#",
-      "#.....#",
-      "###.###"
+      "SSSSSSS",
+      "SSSSSSS",
+      "SS...SS",
+      "SS...SS",
+      "S....AS",
+      "S.....S",
+      "SSS.SSS"
     ],
     [
-      "#######",
-      "#######",
-      "##...##",
-      "##...D#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "SSSSSSS",
+      "SS...SS",
+      "SS...AS",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "#######",
-      "##...D#",
-      "##....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "SSSSSSS",
+      "SS...AS",
+      "SS....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "####E.#",
-      "##....#",
-      "##....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "SSSSB.S",
+      "SS....S",
+      "SS....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "###E..#",
-      "##....#",
-      "##....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "SSSB..S",
+      "SS....S",
+      "SS....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "##E...#",
-      "##....#",
-      "##....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "SSB...S",
+      "SS....S",
+      "SS....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "#.....#",
-      "#F....#",
-      "##....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "S.....S",
+      "SC....S",
+      "SS....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "#.....#",
-      "#.....#",
-      "#F....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "S.....S",
+      "S.....S",
+      "SC....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "#######",
-      "#.#####",
-      "#.#####",
-      "#######",
-      "#######",
-      "#######"
+      "SSSSSSS",
+      "SSSSSSS",
+      "S.SSSSS",
+      "S.SSSSS",
+      "SSSSSSS",
+      "SSSSSSS",
+      "SSSSSSS"
     ],
     [
-      "#######",
-      "#.....#",
-      "#.....#",
-      "#.....#",
-      "#.....#",
-      "#.....#",
-      "#######"
+      "SSSSSSS",
+      "S.....S",
+      "S.....S",
+      "S.....S",
+      "S.....S",
+      "S.....S",
+      "SSSSSSS"
     ],
     [
-      "#.#.#.#",
+      "S.S.S.S",
       ".......",
-      "#.....#",
+      "S.....S",
       ".......",
-      "#.....#",
+      "S.....S",
       ".......",
-      "#.#.#.#"
+      "S.S.S.S"
     ]
   ]
 }
