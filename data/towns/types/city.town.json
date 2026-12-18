@@ -15,7 +15,7 @@
     "stalls": ["stall_general", "stall_metal", "stall_tailor", "stall_jeweler",
                "pawn_shop", "stall_metal", "stall_tailor", "stall_alchemist"],
     "quarters": {
-      "NE": ["temple_large", "temple_small", "warehouse"],
+      "NE": ["temple_large", "temple_small", "warehouse", "stall_steward", "bazaar_stall", "bazaar_stall", "bazaar_stall", "bazaar_stall", "bazaar_stall", "bazaar_stall", "bazaar_stall", "bazaar_stall"],
       "NW": ["smithy", "carpentry", "enchanter_tower", "tailor_shop", "smithy"],
       "SE": ["guild_adventurers", "guild_mages", "company_hall", "company_hall", "inn", "inn", "stall_wardens", "broker_office"],
       "SW": ["barracks", "guard_tower", "guard_tower", "barracks"]
