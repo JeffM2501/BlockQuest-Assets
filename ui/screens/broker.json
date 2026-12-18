@@ -1,0 +1,53 @@
+{
+  "name": "broker",
+  "layer": 3,
+  "root": { "id": "broker", "type": "window", "style": "window", "anchor": "top", "offset": [0, 90], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "radial-balance", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Broker" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "broker.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "broker.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "type": "panel", "stack": "row", "spacing": 4, "children": [
+        { "id": "btab.browse", "type": "button", "style": "tab_active", "text": "Browse", "tooltip": "Everything listed at every Broker" },
+        { "id": "btab.mine", "type": "button", "style": "tab", "text": "My Listings", "tooltip": "What you have for sale" },
+        { "id": "btab.sell", "type": "button", "style": "tab", "text": "Sell", "tooltip": "List something from your bag" } ] },
+      { "id": "broker.browse", "type": "panel", "stack": "column", "spacing": 6, "children": [
+        { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "children": [
+          { "id": "broker.search", "type": "input", "style": "input", "size": [180, 0], "text": "", "max_length": 64 },
+          { "id": "broker.category", "type": "button", "style": "tab", "text": "Anything", "size": [120, 0], "tooltip": "What kind of thing" },
+          { "id": "broker.slot", "type": "button", "style": "tab", "text": "Any slot", "size": [90, 0], "tooltip": "Where it's worn" },
+          { "id": "broker.tier", "type": "button", "style": "tab", "text": "Any tier", "size": [80, 0], "tooltip": "Its material's tier" },
+          { "id": "broker.maxprice", "type": "input", "style": "input", "size": [90, 0], "text": "", "max_length": 9 },
+          { "id": "broker.sort", "type": "button", "style": "tab", "text": "Cheapest", "size": [110, 0], "tooltip": "The order" },
+          { "id": "broker.go", "type": "button", "style": "button", "text": "Search", "size": [80, 0] } ] },
+        { "id": "broker.results", "type": "list", "stack": "column", "spacing": 3, "size": [780, 360] },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+          { "id": "broker.prev", "type": "button", "style": "tab", "text": "<", "tooltip": "Previous page" },
+          { "id": "broker.page", "type": "label", "style": "small", "text": "" },
+          { "id": "broker.next", "type": "button", "style": "tab", "text": ">", "tooltip": "Next page" },
+          { "type": "spacer", "fill": "w" },
+          { "id": "broker.hint", "type": "label", "style": "small", "text": "" } ] } ] },
+      { "id": "broker.mine", "type": "panel", "stack": "column", "spacing": 6, "visible": false, "children": [
+        { "id": "broker.mine.count", "type": "label", "style": "small", "text": "" },
+        { "id": "broker.mine.list", "type": "list", "stack": "column", "spacing": 3, "size": [780, 400] } ] },
+      { "id": "broker.sell", "type": "panel", "stack": "column", "spacing": 6, "visible": false, "children": [
+        { "type": "label", "style": "small", "text": "Pick something from your bag to sell." },
+        { "id": "broker.bag", "type": "panel", "stack": "column", "spacing": 3 },
+        { "id": "broker.sell.name", "type": "label", "style": "heading", "text": "" },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "type": "label", "text": "How many", "size": [80, 0] },
+          { "id": "broker.sell.count", "type": "input", "style": "input", "size": [70, 0], "text": "", "max_length": 5 },
+          { "type": "label", "text": "Price", "size": [50, 0] },
+          { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+          { "id": "broker.sell.price", "type": "input", "style": "input", "size": [110, 0], "text": "", "max_length": 9,
+            "tooltip": "Gold for the whole lot" },
+          { "type": "label", "text": "for", "size": [30, 0] },
+          { "id": "broker.sell.days", "type": "panel", "stack": "row", "spacing": 4 } ] },
+        { "id": "broker.sell.fee", "type": "label", "style": "small", "text": "" },
+        { "id": "broker.sell.prices", "type": "panel", "stack": "column", "spacing": 2 },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+          { "type": "spacer", "fill": "w" },
+          { "id": "broker.sell.go", "type": "button", "style": "button", "text": "List it", "size": [120, 0] } ] } ] } ] } ] }
+}

@@ -12,6 +12,7 @@
     { "type": "npc_anchor", "pos": [3, 1, 22], "tag": "tailor" },
     { "type": "npc_anchor", "pos": [21, 1, 22], "tag": "jeweler" },
     { "type": "npc_anchor", "pos": [8, 1, 22], "tag": "pawnbroker" },
+    { "type": "npc_anchor", "pos": [16, 1, 22], "tag": "broker" },
     { "type": "npc_anchor", "pos": [12, 1, 9], "tag": "hold_thane" },
     { "type": "custom", "pos": [12, 1, 15], "tag": "hall" }
   ],

@@ -1,0 +1,31 @@
+{
+  "name": "bazaar",
+  "layer": 3,
+  "root": { "id": "bazaar", "type": "window", "style": "window", "anchor": "top", "offset": [0, 90], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "radial-balance", "color": "#D4AF37" },
+        { "id": "bazaar.title", "type": "label", "style": "title", "text": "Bazaar" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "bazaar.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "bazaar.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "bazaar.info", "type": "label", "style": "small", "text": "" },
+      { "id": "bazaar.steward", "type": "panel", "stack": "column", "spacing": 6, "children": [
+        { "type": "panel", "stack": "row", "spacing": 4, "align": "center", "children": [
+          { "type": "label", "text": "Rent for", "size": [70, 0] },
+          { "id": "bazaar.days", "type": "panel", "stack": "row", "spacing": 4 },
+          { "id": "bazaar.cost", "type": "label", "style": "small", "text": "" } ] },
+        { "id": "bazaar.stalls", "type": "list", "stack": "column", "spacing": 3, "size": [620, 170] } ] },
+      { "id": "bazaar.goods.title", "type": "label", "style": "heading", "text": "" },
+      { "id": "bazaar.goods", "type": "list", "stack": "column", "spacing": 3, "size": [620, 200] },
+      { "id": "bazaar.stock", "type": "panel", "stack": "column", "spacing": 6, "children": [
+        { "type": "label", "style": "small", "text": "Pick something from your bag to put on your stall." },
+        { "id": "bazaar.bag", "type": "panel", "stack": "column", "spacing": 3 },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "id": "bazaar.stock.name", "type": "label", "font": "bold", "text": "", "size": [200, 0] },
+          { "type": "label", "text": "How many", "size": [70, 0] },
+          { "id": "bazaar.stock.count", "type": "input", "style": "input", "size": [60, 0], "text": "", "max_length": 5 },
+          { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+          { "id": "bazaar.stock.price", "type": "input", "style": "input", "size": [100, 0], "text": "", "max_length": 9, "tooltip": "Gold for the whole lot" },
+          { "id": "bazaar.stock.go", "type": "button", "style": "button", "text": "Put on stall", "size": [120, 0] } ] } ] } ] } ] }
+}

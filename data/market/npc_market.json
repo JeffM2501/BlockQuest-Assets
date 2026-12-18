@@ -1,0 +1,27 @@
+{
+  "_doc": "The NPC market's basket (Stage 13 milestone 10; code/docs/SOCIAL.md#the-npc-market). The Merchant Guild posts these at Brokers, `lot` at a time, and buys cheap player listings of them; at most `daily_volume` of each is posted, and at most that many bought, in a server day. `variant` makes it a part of that material.",
+  "basket": [
+    { "item": "copper_ore", "lot": 20, "daily_volume": 200 },
+    { "item": "iron_ore", "lot": 20, "daily_volume": 200 },
+    { "item": "coal", "lot": 20, "daily_volume": 200 },
+    { "item": "clay", "lot": 10, "daily_volume": 80 },
+    { "item": "oak_log", "lot": 20, "daily_volume": 200 },
+    { "item": "pine_log", "lot": 20, "daily_volume": 160 },
+    { "item": "hide", "lot": 10, "daily_volume": 100 },
+    { "item": "flax", "lot": 10, "daily_volume": 100 },
+    { "item": "wildflower", "lot": 10, "daily_volume": 80 },
+    { "item": "copper_ingot", "lot": 10, "daily_volume": 60 },
+    { "item": "iron_ingot", "lot": 10, "daily_volume": 60 },
+    { "item": "planks", "lot": 20, "daily_volume": 120 },
+    { "item": "leather", "lot": 5, "daily_volume": 40 },
+    { "item": "linen", "lot": 5, "daily_volume": 40 },
+    { "item": "clay_vial", "lot": 5, "daily_volume": 40 },
+    { "item": "minor_healing_potion", "lot": 5, "daily_volume": 40 },
+    { "item": "minor_mana_potion", "lot": 5, "daily_volume": 40 },
+    { "item": "linen_bandage", "lot": 10, "daily_volume": 60 },
+    { "item": "cooked_meat", "lot": 10, "daily_volume": 60 },
+    { "item": "hilt", "variant": "oak", "lot": 1, "daily_volume": 6 },
+    { "item": "lining", "variant": "linen", "lot": 1, "daily_volume": 6 },
+    { "item": "blade", "variant": "copper", "lot": 1, "daily_volume": 4 }
+  ]
+}
