@@ -1,0 +1,34 @@
+{
+  "name": "consign",
+  "layer": 3,
+  "root": { "id": "consign", "type": "window", "style": "window", "anchor": "top", "offset": [0, 90], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "radial-balance", "color": "#D4AF37" },
+        { "id": "consign.title", "type": "label", "style": "title", "text": "Consigner" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "consign.gold", "type": "label", "font": "bold", "color": "#F2D27A", "text": "" },
+        { "id": "consign.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "consign.info", "type": "label", "style": "small", "text": "" },
+      { "type": "panel", "stack": "row", "spacing": 4, "children": [
+        { "id": "ctab.sale", "type": "button", "style": "tab_active", "text": "For Sale", "tooltip": "Everything left with this Consigner" },
+        { "id": "ctab.mine", "type": "button", "style": "tab", "text": "Your Goods", "tooltip": "What you left here, and leaving more" } ] },
+      { "id": "consign.sale", "type": "panel", "stack": "column", "spacing": 6, "children": [
+        { "id": "consign.rows", "type": "list", "stack": "column", "spacing": 3, "size": [660, 330] },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "id": "consign.prev", "type": "button", "style": "tab", "text": "Previous" },
+          { "id": "consign.page", "type": "label", "style": "small", "text": "", "size": [220, 0] },
+          { "id": "consign.next", "type": "button", "style": "tab", "text": "Next" } ] } ] },
+      { "id": "consign.mine", "type": "panel", "stack": "column", "spacing": 6, "children": [
+        { "id": "consign.mine.title", "type": "label", "style": "heading", "text": "" },
+        { "id": "consign.mine.list", "type": "list", "stack": "column", "spacing": 3, "size": [660, 150] },
+        { "type": "label", "style": "small", "text": "Pick something from your bag to leave here." },
+        { "id": "consign.bag", "type": "panel", "stack": "column", "spacing": 3 },
+        { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+          { "id": "consign.leave.name", "type": "label", "font": "bold", "text": "", "size": [200, 0] },
+          { "type": "label", "text": "How many", "size": [70, 0] },
+          { "id": "consign.leave.count", "type": "input", "style": "input", "size": [60, 0], "text": "", "max_length": 5 },
+          { "type": "icon", "icon": "coins", "color": "#D4AF37" },
+          { "id": "consign.leave.price", "type": "input", "style": "input", "size": [100, 0], "text": "", "max_length": 9, "tooltip": "Gold for the whole lot" },
+          { "id": "consign.leave.go", "type": "button", "style": "button", "text": "Leave it", "size": [120, 0] } ] } ] } ] } ] }
+}

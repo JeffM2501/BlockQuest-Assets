@@ -6,7 +6,8 @@
   "blend": { "foundation_depth": 2, "leveling_radius": 1, "use_ramps": true, "foundation_block": "cobblestone" },
   "placement": { "biomes": [], "weight": 1, "max_slope": 4 },
   "markers": [
-    { "type": "npc_anchor", "pos": [3, 1, 1], "tag": "bazaar_steward" }
+    { "type": "npc_anchor", "pos": [2, 1, 1], "tag": "bazaar_steward" },
+    { "type": "npc_anchor", "pos": [4, 1, 1], "tag": "consigner" }
   ],
   "town": { "district": "market", "tags": ["stall", "bazaar_steward"] },
   "palette": {
