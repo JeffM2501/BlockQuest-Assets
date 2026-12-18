@@ -17,13 +17,14 @@
       "cull_distance": 50,
       "emitters": [
         { "name": "flames", "rate": 45, "shape": "disc", "radius": 0.22, "life": [0.35, 0.65], "velocity": [0, 1.1, 0], "speed": [-0.1, 0.1],
-          "offset": [0, -0.05, 0], "size": [[0, 0.35], [0.4, 0.45], [1, 0.08]], "size_scale": [0.7, 1.2], "sprite": "flame", "frames": 4, "blend": "emit",
-          "rotation": [-10, 10], "color": [[0, "#FFE090"], [0.4, "#FF7A18"], [1, "#701400"]], "alpha": [[0, 0.5], [0.15, 1], [1, 0]], "intensity": 0.98 },
+          "offset": [0, -0.05, 0], "size": [[0, 0.35], [0.4, 0.45], [1, 0.08]], "size_scale": [1.33, 1.6], "sprite": "flame", "frames": 4,
+          "blend": "emit", "rotation": [-10, 10], "color": [[0, "#FFE090"], [0.4, "#FF7A18"], [1, "#701400"]], "alpha": [[0, 0.5], [0.15, 1], [1, 0]],
+          "intensity": 0.98 },
         { "name": "embers", "rate": 6, "shape": "disc", "radius": 0.2, "angle": 20, "speed": [0.6, 1.6], "gravity": -0.6, "drag": 0.6,
           "life": [1.0, 2.0], "size": 0.03, "color": "#FFA040", "intensity": 6, "alpha": [[0, 1], [0.8, 1], [1, 0]] },
-        { "name": "smoke", "rate": 4, "shape": "disc", "radius": 0.15, "velocity": [0, 0.9, 0], "offset": [0, 0.6, 0], "drag": 0.2,
-          "life": [2.5, 4.0], "size": [[0, 0.3], [1, 1.6]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-25, 25],
-          "color": "#4A4542", "alpha": [[0, 0], [0.2, 0.3], [1, 0]] }
+        { "name": "smoke", "rate": 4, "shape": "disc", "radius": 0.15, "velocity": [0, 0.9, 0], "offset": [0, 0.6, 0], "drag": 0.2, "life": [2.5, 4.0],
+          "size": [[0, 0.3], [1, 1.6]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-25, 25], "color": "#4A4542",
+          "alpha": [[0, 0], [0.2, 0.3], [1, 0]] }
       ]
     },
     "block.forge": {
@@ -80,8 +81,8 @@
     "block.break": {
       "comment": "A block broken (gathered or dug). \"tint\" = the block's debug colour. block.break.<name> overrides it for one block.",
       "emitters": [
-        { "name": "chunks", "burst": [8, 12], "shape": "sphere", "radius": 0.35, "speed": [1.5, 3], "gravity": 14, "life": [0.5, 0.9],
-          "size": 0.12, "size_scale": [0.6, 1.3], "sprite": "chunk", "blend": "alpha", "rotation": [0, 360], "spin": [-360, 360], "color": "tint" },
+        { "name": "chunks", "burst": [8, 12], "shape": "sphere", "radius": 0.35, "speed": [1.5, 3], "gravity": 14, "life": [0.5, 0.9], "size": 0.12,
+          "size_scale": [0.6, 1.3], "sprite": "chunk", "blend": "alpha", "rotation": [0, 360], "spin": [-360, 360], "color": "tint" },
         { "name": "dust", "burst": 6, "shape": "sphere", "radius": 0.3, "speed": [0.3, 0.8], "drag": 2, "life": [0.5, 0.8],
           "size": [[0, 0.3], [1, 0.8]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "color": "tint", "alpha": [[0, 0.45], [1, 0]] }
       ]
@@ -98,12 +99,11 @@
           "size": 0.14, "sprite": "leaf", "blend": "alpha", "rotation": [0, 360], "spin": [-240, 240], "color": "tint" }
       ]
     },
-
     "combat.hit": {
       "comment": "Your own fight's hits (the same ones that show numbers).",
       "emitters": [
-        { "name": "sparks", "burst": [4, 6], "shape": "sphere", "radius": 0.1, "speed": [1.5, 3], "drag": 3, "life": [0.15, 0.25],
-          "size": 0.05, "sprite": "spark", "align": "velocity", "stretch": 0.04, "color": "#FFE0C0", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] }
+        { "name": "sparks", "burst": [4, 6], "shape": "sphere", "radius": 0.1, "speed": [1.5, 3], "drag": 3, "life": [0.15, 0.25], "size": 0.05,
+          "sprite": "spark", "align": "velocity", "stretch": 0.04, "color": "#FFE0C0", "intensity": 2.5, "alpha": [[0, 1], [1, 0]] }
       ]
     },
     "combat.crit": {
@@ -117,8 +117,8 @@
     },
     "combat.heal": {
       "emitters": [
-        { "name": "plus", "burst": [4, 6], "shape": "disc", "radius": 0.3, "angle": 10, "speed": [0.8, 1.4], "life": [0.7, 1.0],
-          "size": 0.15, "sprite": "plus", "color": "#80F080", "intensity": 2, "alpha": [[0, 0], [0.2, 1], [1, 0]] }
+        { "name": "plus", "burst": [4, 6], "shape": "disc", "radius": 0.3, "angle": 10, "speed": [0.8, 1.4], "life": [0.7, 1.0], "size": 0.15,
+          "sprite": "plus", "color": "#80F080", "intensity": 2, "alpha": [[0, 0], [0.2, 1], [1, 0]] }
       ]
     },
     "player.levelup": {
@@ -133,9 +133,9 @@
     },
     "entity.death": {
       "emitters": [
-        { "name": "puff", "burst": 14, "shape": "sphere", "radius": 0.4, "speed": [0.5, 1.5], "velocity": [0, 0.6, 0], "drag": 1.5,
-          "life": [0.8, 1.4], "size": [[0, 0.4], [1, 1.1]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-40, 40],
-          "color": "#9A9490", "alpha": [[0, 0.6], [1, 0]] },
+        { "name": "puff", "burst": 14, "shape": "sphere", "radius": 0.4, "speed": [0.5, 1.5], "velocity": [0, 0.6, 0], "drag": 1.5, "life": [0.8, 1.4],
+          "size": [[0, 0.4], [1, 1.1]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-40, 40], "color": "#9A9490",
+          "alpha": [[0, 0.6], [1, 0]] },
         { "name": "motes", "burst": 16, "shape": "sphere", "radius": 0.4, "velocity": [0, 1.2, 0], "speed": [0.2, 0.6], "life": [0.8, 1.4],
           "size": [[0, 0.08], [1, 0]], "color": "#F0F0FF", "intensity": 2, "alpha": [[0, 1], [1, 0]] }
       ]
@@ -147,8 +147,8 @@
         { "name": "dust", "burst": 40, "shape": "ring", "radius": 0.6, "speed": [3, 6], "drag": 2.5, "offset": [0, 0.2, 0], "life": [0.8, 1.3],
           "size": [[0, 0.4], [1, 1.3]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-40, 40], "color": "#8A7A68",
           "alpha": [[0, 0.7], [1, 0]] },
-        { "name": "rocks", "burst": 20, "shape": "cone", "angle": 50, "radius": 0.8, "speed": [3, 6], "gravity": 14, "life": [0.6, 1.0],
-          "size": 0.16, "size_scale": [0.6, 1.4], "sprite": "chunk", "blend": "alpha", "rotation": [0, 360], "spin": [-540, 540], "color": "#5A5048" }
+        { "name": "rocks", "burst": 20, "shape": "cone", "angle": 50, "radius": 0.8, "speed": [3, 6], "gravity": 14, "life": [0.6, 1.0], "size": 0.16,
+          "size_scale": [0.6, 1.4], "sprite": "chunk", "blend": "alpha", "rotation": [0, 360], "spin": [-540, 540], "color": "#5A5048" }
       ]
     },
     "prop.candle_flame": {
@@ -158,8 +158,8 @@
         { "name": "flame", "rate": 14, "shape": "disc", "radius": 0.015, "life": [0.22, 0.36], "velocity": [0, 0.25, 0],
           "size": [[0, 0.08], [0.5, 0.11], [1, 0.02]], "sprite": "flame", "frames": 4, "blend": "emit",
           "color": [[0, "#FFF2B8"], [0.5, "#FF9828"], [1, "#A02000"]], "alpha": [[0, 0.7], [0.2, 1], [1, 0]], "intensity": 1.15 },
-        { "name": "glow", "rate": 2.5, "life": [0.5, 0.8], "size": [[0, 0.18], [1, 0.24]], "sprite": "glow",
-          "color": "#FFD888", "intensity": 0.65, "alpha": [[0, 0], [0.5, 0.45], [1, 0]] }
+        { "name": "glow", "rate": 2.5, "life": [0.5, 0.8], "size": [[0, 0.18], [1, 0.24]], "sprite": "glow", "color": "#FFD888", "intensity": 0.65,
+          "alpha": [[0, 0], [0.5, 0.45], [1, 0]] }
       ]
     },
     "prop.brazier_fire": {
@@ -171,9 +171,9 @@
           "color": [[0, "#FFE498"], [0.45, "#FF7E1C"], [1, "#7A1600"]], "alpha": [[0, 0.6], [0.2, 1], [1, 0]], "intensity": 1.05 },
         { "name": "embers", "rate": 4, "shape": "disc", "radius": 0.16, "angle": 25, "speed": [0.5, 1.2], "gravity": -0.5, "drag": 0.5,
           "life": [0.8, 1.6], "size": 0.026, "color": "#FFA844", "intensity": 5.5, "alpha": [[0, 1], [1, 0]] },
-        { "name": "smoke", "rate": 2.5, "shape": "disc", "radius": 0.12, "velocity": [0, 0.75, 0], "offset": [0, 0.45, 0],
-          "life": [1.8, 3.0], "size": [[0, 0.2], [1, 1.1]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-25, 25],
-          "color": "#4A4644", "alpha": [[0, 0], [0.25, 0.24], [1, 0]] }
+        { "name": "smoke", "rate": 2.5, "shape": "disc", "radius": 0.12, "velocity": [0, 0.75, 0], "offset": [0, 0.45, 0], "life": [1.8, 3.0],
+          "size": [[0, 0.2], [1, 1.1]], "sprite": "smoke", "blend": "alpha", "rotation": [0, 360], "spin": [-25, 25], "color": "#4A4644",
+          "alpha": [[0, 0], [0.25, 0.24], [1, 0]] }
       ]
     },
     "prop.chest_shimmer": {
@@ -181,7 +181,7 @@
       "cull_distance": 32,
       "emitters": [
         { "name": "glint", "rate": 3, "shape": "box", "size_box": [0.65, 0.15, 0.4], "velocity": [0, 0.32, 0], "life": [0.8, 1.4],
-          "size": [[0, 0], [0.45, 0.10], [1, 0]], "sprite": "star", "rotation": [0, 90], "spin": [-60, 60],
+          "size": [[0, 0], [0.45, 0.1], [1, 0]], "sprite": "star", "rotation": [0, 90], "spin": [-60, 60],
           "color": [[0, "#FFF4B0"], [0.6, "#FFD24A"], [1, "#E89820"]], "intensity": 3.5 }
       ]
     },

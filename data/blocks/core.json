@@ -1,220 +1,1467 @@
 {
   "blocks": [
-    { "id": 0,  "name": "air", "solid": false, "render": "none", "allow_partial": false, "allow_ramp": false },
-    { "id": 1,  "name": "stone", "climbable": true,        "debug_color": "#7D7F84", "tint_noise": 0.10,
-      "textures": { "all": "stone_generic" } },
-    { "id": 2,  "name": "dirt", "climbable": true,         "debug_color": "#7A5236", "tint_noise": 0.10,
-      "textures": { "all": "dirt" } },
-    { "id": 3,  "name": "grass", "climbable": true,        "debug_color": "#5E9A3A", "tint_noise": 0.12,
-      "textures": { "top": "grass_top", "sides": "grass_side", "bottom": "dirt" } },
-    { "id": 4,  "name": "sand",         "debug_color": "#D9C48A", "tint_noise": 0.06,
-      "textures": { "all": "sand" } },
-    { "id": 5,  "name": "wood_planks",  "debug_color": "#A47A48", "tint_noise": 0.08,
-      "textures": { "all": "oak_planks" } },
-    { "id": 6,  "name": "gravel",       "debug_color": "#8E8A84", "tint_noise": 0.16,
-      "textures": { "all": "gravel" } },
-    { "id": 7,  "name": "snow",         "debug_color": "#EEF2F6", "tint_noise": 0.03,
-      "textures": { "top": "snow", "sides": "grass_snowy_side", "bottom": "dirt" } },
-    { "id": 8,  "name": "cobblestone", "climbable": true,  "debug_color": "#6E6F72", "tint_noise": 0.18,
-      "textures": { "all": "cobblestone" } },
-    { "id": 9,  "name": "log", "climbable": true,          "debug_color": "#5B412A", "tint_noise": 0.06, "allow_partial": false, "allow_ramp": false,
-      "textures": { "sides": "oak_log_side", "top": "oak_log_top", "bottom": "oak_log_top" },
-      "gather": { "skill": "woodcutting", "xp": 6, "drops": [ { "item": "oak_log", "min": 1, "max": 2 } ], "seconds": 3.0, "tool": "axe",
-                  "depleted": "stripped_log", "regrow_seconds": 300 } },
-    { "id": 10, "name": "leaves",       "debug_color": "#3F7A2E", "tint_noise": 0.20, "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "oak_leaves" } },
-    { "id": 11, "name": "planks_dark",  "debug_color": "#6B4A2C", "tint_noise": 0.08,
-      "textures": { "all": "pine_planks" } },
-    { "id": 12, "name": "thatch", "climbable": true,       "debug_color": "#C9A65A", "tint_noise": 0.12,
-      "textures": { "top": "hay_top", "sides": "hay_side", "bottom": "hay_top" } },
-    { "id": 13, "name": "torch",        "debug_color": "#FFC860", "solid": false, "render": "post", "post_size": [0.16, 0.7],
-      "allow_partial": false, "allow_ramp": false,
-      "light": { "color": [1.0, 0.72, 0.38], "radius": 10.0, "intensity": 1.6, "flicker": 0.15 } },
-    { "id": 14, "name": "campfire",     "debug_color": "#E0662A", "solid": false, "render": "post", "post_size": [0.7, 0.35],
-      "allow_partial": false, "allow_ramp": false,
-      "light": { "color": [1.0, 0.55, 0.22], "radius": 14.0, "intensity": 2.4, "flicker": 0.6 } },
-    { "id": 15, "name": "stone_bricks", "debug_color": "#9A9890", "tint_noise": 0.07,
-      "textures": { "all": "cobblestone_bricks" } },
-    { "id": 16, "name": "mossy_cobblestone", "climbable": true, "debug_color": "#5F7458", "tint_noise": 0.18,
-      "textures": { "all": "cobblestone_mossy" } },
-    { "id": 17, "name": "lantern",      "debug_color": "#FFE7A0", "solid": false, "render": "post", "post_size": [0.3, 0.4],
-      "allow_partial": false, "allow_ramp": false,
-      "light": { "color": [1.0, 0.85, 0.55], "radius": 12.0, "intensity": 1.8 } },
-    { "id": 18, "name": "crystal",      "debug_color": "#7FD8FF", "solid": false, "render": "post", "post_size": [0.35, 0.8],
-      "allow_partial": false, "allow_ramp": false,
-      "light": { "color": [0.45, 0.75, 1.0], "radius": 12.0, "intensity": 2.0, "flicker": 0.05 } },
-    { "id": 19, "name": "spruce_leaves", "debug_color": "#2F5A3A", "tint_noise": 0.15, "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "pine_leaves" } },
-    { "id": 20, "name": "sandstone", "climbable": true,    "debug_color": "#C9AE74", "tint_noise": 0.07,
-      "textures": { "all": "sandstone" } },
-    { "id": 21, "name": "workbench",    "debug_color": "#9C7748", "tint_noise": 0.05, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "workbench_top", "sides": "workbench_side", "bottom": "oak_planks" } },
-    { "id": 22, "name": "forge",        "debug_color": "#5E5B57", "tint_noise": 0.08, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "forge_top", "south": "forge_front", "north": "forge_front", "east": "forge_side", "west": "forge_side", "bottom": "cobblestone" },
-      "light": { "color": [1.0, 0.5, 0.2], "radius": 6.0, "intensity": 1.2, "flicker": 0.3 } },
-    { "id": 23, "name": "runeforge",    "debug_color": "#6E4BA8", "tint_noise": 0.06, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "runeforge_top", "sides": "runeforge_side", "bottom": "crypt_stone" },
-      "light": { "color": [0.7, 0.45, 1.0], "radius": 6.0, "intensity": 1.2 } },
-
-    { "id": 24, "name": "copper_ore", "climbable": true,   "debug_color": "#B9733F", "tint_noise": 0.08, "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "copper_ore" },
-      "gather": { "skill": "mining", "xp": 8, "drops": [ { "item": "copper_ore", "min": 1, "max": 2 } ], "seconds": 2.5, "tool": "pick", "model": "nodes/copper_ore",
-                  "depleted": "stone", "regrow_seconds": 240 } },
-    { "id": 25, "name": "iron_ore", "climbable": true,     "debug_color": "#9A8F86", "tint_noise": 0.08, "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "iron_ore" },
-      "gather": { "skill": "mining", "xp": 14, "min_level": 2, "drops": [ { "item": "iron_ore", "min": 1, "max": 2 } ], "seconds": 3.5, "tool": "pick", "tool_required": true, "model": "nodes/iron_ore",
-                  "depleted": "stone", "regrow_seconds": 300 } },
-    { "id": 26, "name": "coal_ore", "climbable": true,     "debug_color": "#2B2B2E", "tint_noise": 0.10, "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "coal_ore" },
-      "gather": { "skill": "mining", "xp": 10, "drops": [ { "item": "coal", "min": 2, "max": 3 } ], "seconds": 2.5, "tool": "pick", "model": "nodes/coal_ore",
-                  "depleted": "stone", "regrow_seconds": 240 } },
-    { "id": 27, "name": "clay", "climbable": true,         "debug_color": "#A7907A", "tint_noise": 0.06, "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "mud" },
-      "gather": { "skill": "foraging", "xp": 5, "drops": [ { "item": "clay", "min": 2, "max": 3 } ], "seconds": 1.5,
-                  "depleted": "dirt", "regrow_seconds": 300 } },
-    { "id": 28, "name": "pine_log", "climbable": true,     "debug_color": "#4A3523", "tint_noise": 0.06, "allow_partial": false, "allow_ramp": false,
-      "textures": { "sides": "pine_log_side", "top": "pine_log_top", "bottom": "pine_log_top" },
-      "gather": { "skill": "woodcutting", "xp": 10, "min_level": 2, "drops": [ { "item": "pine_log", "min": 1, "max": 2 } ], "seconds": 3.0, "tool": "axe",
-                  "depleted": "stripped_log", "regrow_seconds": 300 } },
-    { "id": 29, "name": "stripped_log", "debug_color": "#B89A6E", "tint_noise": 0.05, "allow_partial": false, "allow_ramp": false,
-      "textures": { "sides": "beech_log_side", "top": "beech_log_top", "bottom": "beech_log_top" } },
-    { "id": 30, "name": "flax_plant",   "debug_color": "#B9C77E", "solid": false, "render": "cross", "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "plants/mustard" },
-      "gather": { "skill": "foraging", "xp": 5, "drops": [ { "item": "flax", "min": 1, "max": 2 } ], "seconds": 0.8, "depleted": "air", "regrow_seconds": 180 } },
-    { "id": 31, "name": "wildflower",   "debug_color": "#E8D44D", "solid": false, "render": "cross", "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "plants/dandelion" },
-      "gather": { "skill": "foraging", "xp": 4, "drops": [ { "item": "wildflower", "min": 1, "max": 1 } ], "seconds": 0.6, "depleted": "air", "regrow_seconds": 180 } },
-    { "id": 32, "name": "amethyst_cluster", "debug_color": "#9B5DE5", "solid": false, "render": "cross", "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "plants/amethyst_crystal" },
-      "light": { "color": [0.65, 0.4, 1.0], "radius": 5.0, "intensity": 1.0 },
-      "gather": { "skill": "mining", "xp": 18, "min_level": 3, "drops": [ { "item": "amethyst_shard", "min": 1, "max": 2 } ], "seconds": 2.0, "tool": "pick",
-                  "depleted": "air", "regrow_seconds": 600 } },
-    { "id": 33, "name": "chest",        "debug_color": "#8B5A2B", "render": "post", "post_size": [0.8, 0.7],
-      "allow_partial": false, "allow_ramp": false,
-      "loot": { "table": "poi_chest", "opened": "chest_open", "refill_seconds": 600 } },
-    { "id": 34, "name": "chest_open",   "debug_color": "#4E3218", "render": "post", "post_size": [0.8, 0.5],
-      "allow_partial": false, "allow_ramp": false },
-    { "id": 35, "name": "grass_tuft", "debug_color": "#6FA83E", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/grass" } },
-    { "id": 36, "name": "short_grass", "debug_color": "#7BB548", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/grass2" } },
-    { "id": 37, "name": "wild_grass", "debug_color": "#5E9A3A", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/grass3" } },
-    { "id": 38, "name": "fern", "debug_color": "#3F7A2E", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/fern" } },
-    { "id": 39, "name": "dark_fern", "debug_color": "#355F2A", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/fern2" } },
-    { "id": 40, "name": "daisy", "debug_color": "#F2F0E6", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/oxeye_daisy" } },
-    { "id": 41, "name": "aster", "debug_color": "#9C7FD8", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/aster" } },
-    { "id": 42, "name": "lupine", "debug_color": "#6E6ED8", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/lupine" } },
-    { "id": 43, "name": "forget_me_not", "debug_color": "#7FB2F0", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/forget_me_not" } },
-    { "id": 44, "name": "goldenrod", "debug_color": "#E0C23C", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/goldenrod" } },
-    { "id": 45, "name": "thistle", "debug_color": "#A86BB8", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/thistle" } },
-    { "id": 46, "name": "mushroom_brown", "debug_color": "#8B6A4A", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/mushroom_brown" } },
-    { "id": 47, "name": "mushroom_red", "debug_color": "#C8402E", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/mushroom_red" } },
-    { "id": 48, "name": "sedge", "debug_color": "#8FA35A", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/sedge" } },
-    { "id": 49, "name": "cactus", "debug_color": "#5F8F48", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/cactus_cholla" } },
-    { "id": 50, "name": "aloe", "debug_color": "#7FA86A", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/aloe" } },
-    { "id": 51, "name": "sagebrush", "debug_color": "#9AA582", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/sagebrush" } },
-
-    { "id": 52, "name": "crypt_stone",  "debug_color": "#4A4A55", "tint_noise": 0.10,
-      "textures": { "all": "crypt_stone" } },
-    { "id": 53, "name": "crypt_bricks", "debug_color": "#5E5B68", "tint_noise": 0.06,
-      "textures": { "all": "crypt_bricks" } },
-    { "id": 54, "name": "portal_frame", "debug_color": "#3A2F55", "tint_noise": 0.05,
-      "textures": { "all": "portal_frame" },
-      "light": { "color": [0.6, 0.35, 1.0], "radius": 6.0, "intensity": 1.0 } },
-    { "id": 55, "name": "portal",       "debug_color": "#9A6CFF", "solid": false, "render": "post", "post_size": [0.95, 1.0],
-      "allow_partial": false, "allow_ramp": false,
-      "light": { "color": [0.6, 0.35, 1.0], "radius": 10.0, "intensity": 2.2, "flicker": 0.1 } },
-    { "id": 56, "name": "crypt_chest",  "debug_color": "#6E6A7E", "render": "post", "post_size": [0.85, 0.75],
-      "allow_partial": false, "allow_ramp": false,
-      "loot": { "table": "crypt_chest", "opened": "crypt_chest_open", "refill_seconds": 100000 } },
-    { "id": 57, "name": "crypt_chest_open", "debug_color": "#3C3946", "render": "post", "post_size": [0.85, 0.5],
-      "allow_partial": false, "allow_ramp": false },
-    { "id": 58, "name": "barrier",      "debug_color": "#7A3FC0", "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "barrier" },
-      "light": { "color": [0.55, 0.25, 0.9], "radius": 5.0, "intensity": 0.8, "flicker": 0.2 } },
-    { "id": 59, "name": "iron_door",    "debug_color": "#55504A", "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "iron_door" } },
-    { "id": 60, "name": "lever",        "debug_color": "#8A7A60", "solid": false, "render": "post", "post_size": [0.2, 0.6],
-      "allow_partial": false, "allow_ramp": false },
-    { "id": 61, "name": "lever_on",     "debug_color": "#C0A040", "solid": false, "render": "post", "post_size": [0.2, 0.6],
-      "allow_partial": false, "allow_ramp": false,
-      "light": { "color": [1.0, 0.8, 0.4], "radius": 3.0, "intensity": 0.6 } },
-    { "id": 62, "name": "bone_pile",    "debug_color": "#D8D0B8", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false,
-      "textures": { "all": "plants/bone_pile" } },
-    { "id": 63, "name": "slate", "climbable": true, "debug_color": "#4E555E", "tint_noise": 0.05,
-      "textures": { "top": "slate_top", "sides": "slate", "bottom": "slate" } },
-    { "id": 64, "name": "water", "debug_color": "#2F6FB0", "tint_noise": 0, "render": "liquid",
-      "textures": { "all": "water" } },
-
-    { "id": 65, "name": "farmland",       "debug_color": "#5C3F28", "tint_noise": 0.08,
-      "textures": { "top": "farmland", "sides": "dirt", "bottom": "dirt" } },
-    { "id": 66, "name": "wheat_crop",     "debug_color": "#D8B850", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/crops/wheat_stage5" } },
-    { "id": 67, "name": "carrot_crop",    "debug_color": "#6FA040", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/crops/carrots_stage4" } },
-    { "id": 68, "name": "marble", "climbable": true,          "debug_color": "#E6E2DA", "tint_noise": 0.04,
-      "textures": { "all": "marble" } },
-    { "id": 69, "name": "marble_bricks", "climbable": true,   "debug_color": "#DCD8CF", "tint_noise": 0.04,
-      "textures": { "all": "marble_bricks" } },
-    { "id": 70, "name": "sandstone_bricks", "climbable": true, "debug_color": "#C9A86A", "tint_noise": 0.06,
-      "textures": { "all": "sandstone_bricks" } },
-    { "id": 71, "name": "limestone_bricks", "climbable": true, "debug_color": "#BDB59E", "tint_noise": 0.06,
-      "textures": { "all": "limestone_bricks" } },
-    { "id": 72, "name": "mud_bricks", "climbable": true,      "debug_color": "#8C6A4A", "tint_noise": 0.08,
-      "textures": { "all": "mud_bricks" } },
-    { "id": 73, "name": "slate_tiles", "climbable": true,     "debug_color": "#4A5058", "tint_noise": 0.05,
-      "textures": { "all": "slate_tiles" } },
-    { "id": 74, "name": "granite_bricks", "climbable": true,  "debug_color": "#8E6E66", "tint_noise": 0.06,
-      "textures": { "all": "granite_bricks" } },
-    { "id": 75, "name": "beech_planks",   "debug_color": "#C49A64", "tint_noise": 0.08,
-      "textures": { "all": "beech_planks" } },
-    { "id": 76, "name": "sandstone_tiles", "debug_color": "#D2B784", "tint_noise": 0.05,
-      "textures": { "all": "sandstone_tiles" } },
-    { "id": 77, "name": "cloth_red",      "debug_color": "#B23A32", "tint_noise": 0.04,
-      "textures": { "all": "cloth_red" } },
-    { "id": 78, "name": "cloth_blue",     "debug_color": "#34589C", "tint_noise": 0.04,
-      "textures": { "all": "cloth_blue" } },
-    { "id": 79, "name": "cloth_yellow",   "debug_color": "#D9B53A", "tint_noise": 0.04,
-      "textures": { "all": "cloth_yellow" } },
-    { "id": 80, "name": "cloth_green",    "debug_color": "#3E7A44", "tint_noise": 0.04,
-      "textures": { "all": "cloth_green" } },
-    { "id": 81, "name": "glowcap",        "debug_color": "#7FE0C8", "solid": false, "render": "cross", "replaceable": true,
-      "allow_partial": false, "allow_ramp": false, "textures": { "all": "plants/glowcap" },
-      "light": { "color": [0.45, 0.95, 0.8], "radius": 4.0, "intensity": 0.8 } },
-    { "id": 82, "name": "basalt_bricks", "climbable": true,   "debug_color": "#3A3A3E", "tint_noise": 0.06,
-      "textures": { "all": "basalt" } },
-    { "id": 83, "name": "hay_bale", "debug_color": "#D8B860", "tint_noise": 0.08,
-      "textures": { "top": "hay_top", "sides": "hay_side", "bottom": "hay_top" } },
-    { "id": 84, "name": "fence", "debug_color": "#8A6A44", "render": "model", "model": "props/fence_post",
-      "connect": { "model": "props/fence_rail", "group": "fence" } },
-    { "id": 85, "name": "gate", "debug_color": "#9A7A50", "render": "model", "model": "props/gate", "connect": { "group": "fence" },
-      "toggle": { "to": "gate_open", "revert_seconds": 8, "hint": "open the gate" } },
-    { "id": 86, "name": "gate_open", "debug_color": "#9A7A50", "solid": false, "render": "model", "model": "props/gate_open", "connect": { "group": "fence" },
-      "toggle": { "to": "gate", "hint": "close the gate" } },
-    { "id": 87, "name": "alchemy_table", "debug_color": "#4F8A6A", "tint_noise": 0.05, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "slate_tiles", "sides": "workbench_side", "bottom": "oak_planks" },
-      "light": { "color": [0.5, 1.0, 0.7], "radius": 5.0, "intensity": 0.9, "flicker": 0.1 } },
-    { "id": 88, "name": "bounty_board", "debug_color": "#8A6A44", "tint_noise": 0.04, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "oak_planks", "sides": "workbench_side", "bottom": "oak_planks" } },
-    { "id": 89, "name": "mailbox", "debug_color": "#B23A32", "tint_noise": 0.03, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "pine_planks", "sides": "cloth_red", "bottom": "pine_planks" } },
-    { "id": 90, "name": "company_vault", "debug_color": "#6A6E78", "tint_noise": 0.03, "allow_partial": false, "allow_ramp": false,
-      "textures": { "top": "iron_door", "sides": "iron_door", "bottom": "pine_planks" } }
+    {
+      "id": 0,
+      "name": "air",
+      "solid": false,
+      "render": "none",
+      "allow_partial": false,
+      "allow_ramp": false
+    },
+    {
+      "id": 1,
+      "name": "stone",
+      "climbable": true,
+      "debug_color": "#7D7F84",
+      "tint_noise": 0.1,
+      "textures": {
+        "all": "stone_generic"
+      }
+    },
+    {
+      "id": 2,
+      "name": "dirt",
+      "climbable": true,
+      "debug_color": "#7A5236",
+      "tint_noise": 0.1,
+      "textures": {
+        "all": "dirt"
+      }
+    },
+    {
+      "id": 3,
+      "name": "grass",
+      "climbable": true,
+      "debug_color": "#5E9A3A",
+      "tint_noise": 0.12,
+      "textures": {
+        "top": "grass_top",
+        "sides": "grass_side",
+        "bottom": "dirt"
+      }
+    },
+    {
+      "id": 4,
+      "name": "sand",
+      "debug_color": "#D9C48A",
+      "tint_noise": 0.06,
+      "textures": {
+        "all": "sand"
+      }
+    },
+    {
+      "id": 5,
+      "name": "wood_planks",
+      "debug_color": "#A47A48",
+      "tint_noise": 0.08,
+      "textures": {
+        "all": "oak_planks"
+      }
+    },
+    {
+      "id": 6,
+      "name": "gravel",
+      "debug_color": "#8E8A84",
+      "tint_noise": 0.16,
+      "textures": {
+        "all": "gravel"
+      }
+    },
+    {
+      "id": 7,
+      "name": "snow",
+      "debug_color": "#EEF2F6",
+      "tint_noise": 0.03,
+      "textures": {
+        "top": "snow",
+        "sides": "grass_snowy_side",
+        "bottom": "dirt"
+      }
+    },
+    {
+      "id": 8,
+      "name": "cobblestone",
+      "climbable": true,
+      "debug_color": "#6E6F72",
+      "tint_noise": 0.18,
+      "textures": {
+        "all": "cobblestone"
+      }
+    },
+    {
+      "id": 9,
+      "name": "log",
+      "climbable": true,
+      "debug_color": "#5B412A",
+      "tint_noise": 0.06,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "sides": "oak_log_side",
+        "top": "oak_log_top",
+        "bottom": "oak_log_top"
+      },
+      "gather": {
+        "skill": "woodcutting",
+        "xp": 6,
+        "drops": [
+          {
+            "item": "oak_log",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 3.0,
+        "tool": "axe",
+        "depleted": "stripped_log",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 10,
+      "name": "leaves",
+      "debug_color": "#3F7A2E",
+      "tint_noise": 0.2,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "oak_leaves"
+      }
+    },
+    {
+      "id": 11,
+      "name": "planks_dark",
+      "debug_color": "#6B4A2C",
+      "tint_noise": 0.08,
+      "textures": {
+        "all": "pine_planks"
+      }
+    },
+    {
+      "id": 12,
+      "name": "thatch",
+      "climbable": true,
+      "debug_color": "#C9A65A",
+      "tint_noise": 0.12,
+      "textures": {
+        "top": "hay_top",
+        "sides": "hay_side",
+        "bottom": "hay_top"
+      }
+    },
+    {
+      "id": 13,
+      "name": "torch",
+      "debug_color": "#FFC860",
+      "solid": false,
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "light": {
+        "color": [
+          1.0,
+          0.72,
+          0.38
+        ],
+        "radius": 10.0,
+        "intensity": 1.6,
+        "flicker": 0.15
+      },
+      "particles": {
+        "effect": "block.torch",
+        "offset": [
+          0.0,
+          0.7,
+          0.0
+        ]
+      },
+      "model": "torch_ground_sconce"
+    },
+    {
+      "id": 14,
+      "name": "campfire",
+      "debug_color": "#E0662A",
+      "solid": false,
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "light": {
+        "color": [
+          1.0,
+          0.55,
+          0.22
+        ],
+        "radius": 14.0,
+        "intensity": 2.4,
+        "flicker": 0.6
+      },
+      "particles": {
+        "effect": "block.campfire",
+        "offset": [
+          0.0,
+          0.25,
+          0.0
+        ]
+      },
+      "model": "campfire_simiple"
+    },
+    {
+      "id": 15,
+      "name": "stone_bricks",
+      "debug_color": "#9A9890",
+      "tint_noise": 0.07,
+      "textures": {
+        "all": "cobblestone_bricks"
+      }
+    },
+    {
+      "id": 16,
+      "name": "mossy_cobblestone",
+      "climbable": true,
+      "debug_color": "#5F7458",
+      "tint_noise": 0.18,
+      "textures": {
+        "all": "cobblestone_mossy"
+      }
+    },
+    {
+      "id": 17,
+      "name": "lantern",
+      "debug_color": "#FFE7A0",
+      "solid": false,
+      "render": "post",
+      "post_size": [
+        0.3,
+        0.4
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "light": {
+        "color": [
+          1.0,
+          0.85,
+          0.55
+        ],
+        "radius": 12.0,
+        "intensity": 1.8
+      },
+      "particles": {
+        "effect": "block.lantern",
+        "offset": [
+          0.0,
+          0.4,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "name": "crystal",
+      "debug_color": "#7FD8FF",
+      "solid": false,
+      "render": "post",
+      "post_size": [
+        0.35,
+        0.8
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "light": {
+        "color": [
+          0.45,
+          0.75,
+          1.0
+        ],
+        "radius": 12.0,
+        "intensity": 2.0,
+        "flicker": 0.05
+      },
+      "particles": {
+        "effect": "block.crystal",
+        "offset": [
+          0.0,
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "name": "spruce_leaves",
+      "debug_color": "#2F5A3A",
+      "tint_noise": 0.15,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "pine_leaves"
+      }
+    },
+    {
+      "id": 20,
+      "name": "sandstone",
+      "climbable": true,
+      "debug_color": "#C9AE74",
+      "tint_noise": 0.07,
+      "textures": {
+        "all": "sandstone"
+      }
+    },
+    {
+      "id": 21,
+      "name": "workbench",
+      "debug_color": "#9C7748",
+      "tint_noise": 0.05,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "workbench_top",
+        "sides": "workbench_side",
+        "bottom": "oak_planks"
+      }
+    },
+    {
+      "id": 22,
+      "name": "forge",
+      "debug_color": "#5E5B57",
+      "tint_noise": 0.08,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "forge_top",
+        "south": "forge_front",
+        "north": "forge_front",
+        "east": "forge_side",
+        "west": "forge_side",
+        "bottom": "cobblestone"
+      },
+      "light": {
+        "color": [
+          1.0,
+          0.5,
+          0.2
+        ],
+        "radius": 6.0,
+        "intensity": 1.2,
+        "flicker": 0.3
+      },
+      "particles": {
+        "effect": "block.forge",
+        "offset": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "name": "runeforge",
+      "debug_color": "#6E4BA8",
+      "tint_noise": 0.06,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "runeforge_top",
+        "sides": "runeforge_side",
+        "bottom": "crypt_stone"
+      },
+      "light": {
+        "color": [
+          0.7,
+          0.45,
+          1.0
+        ],
+        "radius": 6.0,
+        "intensity": 1.2
+      },
+      "particles": {
+        "effect": "block.runeforge",
+        "offset": [
+          0.0,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "name": "copper_ore",
+      "climbable": true,
+      "debug_color": "#B9733F",
+      "tint_noise": 0.08,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "copper_ore"
+      },
+      "gather": {
+        "skill": "mining",
+        "xp": 8,
+        "drops": [
+          {
+            "item": "copper_ore",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 2.5,
+        "tool": "pick",
+        "model": "nodes/copper_ore",
+        "depleted": "stone",
+        "regrow_seconds": 240
+      }
+    },
+    {
+      "id": 25,
+      "name": "iron_ore",
+      "climbable": true,
+      "debug_color": "#9A8F86",
+      "tint_noise": 0.08,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "iron_ore"
+      },
+      "gather": {
+        "skill": "mining",
+        "xp": 14,
+        "min_level": 2,
+        "drops": [
+          {
+            "item": "iron_ore",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 3.5,
+        "tool": "pick",
+        "tool_required": true,
+        "model": "nodes/iron_ore",
+        "depleted": "stone",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 26,
+      "name": "coal_ore",
+      "climbable": true,
+      "debug_color": "#2B2B2E",
+      "tint_noise": 0.1,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "coal_ore"
+      },
+      "gather": {
+        "skill": "mining",
+        "xp": 10,
+        "drops": [
+          {
+            "item": "coal",
+            "min": 2,
+            "max": 3
+          }
+        ],
+        "seconds": 2.5,
+        "tool": "pick",
+        "model": "nodes/coal_ore",
+        "depleted": "stone",
+        "regrow_seconds": 240
+      }
+    },
+    {
+      "id": 27,
+      "name": "clay",
+      "climbable": true,
+      "debug_color": "#A7907A",
+      "tint_noise": 0.06,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "mud"
+      },
+      "gather": {
+        "skill": "foraging",
+        "xp": 5,
+        "drops": [
+          {
+            "item": "clay",
+            "min": 2,
+            "max": 3
+          }
+        ],
+        "seconds": 1.5,
+        "depleted": "dirt",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 28,
+      "name": "pine_log",
+      "climbable": true,
+      "debug_color": "#4A3523",
+      "tint_noise": 0.06,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "sides": "pine_log_side",
+        "top": "pine_log_top",
+        "bottom": "pine_log_top"
+      },
+      "gather": {
+        "skill": "woodcutting",
+        "xp": 10,
+        "min_level": 2,
+        "drops": [
+          {
+            "item": "pine_log",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 3.0,
+        "tool": "axe",
+        "depleted": "stripped_log",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 29,
+      "name": "stripped_log",
+      "debug_color": "#B89A6E",
+      "tint_noise": 0.05,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "sides": "beech_log_side",
+        "top": "beech_log_top",
+        "bottom": "beech_log_top"
+      }
+    },
+    {
+      "id": 30,
+      "name": "flax_plant",
+      "debug_color": "#B9C77E",
+      "solid": false,
+      "render": "cross",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/mustard"
+      },
+      "gather": {
+        "skill": "foraging",
+        "xp": 5,
+        "drops": [
+          {
+            "item": "flax",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 0.8,
+        "depleted": "air",
+        "regrow_seconds": 180
+      }
+    },
+    {
+      "id": 31,
+      "name": "wildflower",
+      "debug_color": "#E8D44D",
+      "solid": false,
+      "render": "cross",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/dandelion"
+      },
+      "gather": {
+        "skill": "foraging",
+        "xp": 4,
+        "drops": [
+          {
+            "item": "wildflower",
+            "min": 1,
+            "max": 1
+          }
+        ],
+        "seconds": 0.6,
+        "depleted": "air",
+        "regrow_seconds": 180
+      }
+    },
+    {
+      "id": 32,
+      "name": "amethyst_cluster",
+      "debug_color": "#9B5DE5",
+      "solid": false,
+      "render": "cross",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/amethyst_crystal"
+      },
+      "light": {
+        "color": [
+          0.65,
+          0.4,
+          1.0
+        ],
+        "radius": 5.0,
+        "intensity": 1.0
+      },
+      "particles": {
+        "effect": "block.amethyst_cluster",
+        "offset": [
+          0.0,
+          0.45,
+          0.0
+        ]
+      },
+      "gather": {
+        "skill": "mining",
+        "xp": 18,
+        "min_level": 3,
+        "drops": [
+          {
+            "item": "amethyst_shard",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 2.0,
+        "tool": "pick",
+        "depleted": "air",
+        "regrow_seconds": 600
+      }
+    },
+    {
+      "id": 33,
+      "name": "chest",
+      "debug_color": "#8B5A2B",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "loot": {
+        "table": "poi_chest",
+        "opened": "chest_open",
+        "refill_seconds": 600
+      },
+      "model": "camp_chest_closed"
+    },
+    {
+      "id": 34,
+      "name": "chest_open",
+      "debug_color": "#4E3218",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "camp_chest_open"
+    },
+    {
+      "id": 35,
+      "name": "grass_tuft",
+      "debug_color": "#6FA83E",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/grass"
+      }
+    },
+    {
+      "id": 36,
+      "name": "short_grass",
+      "debug_color": "#7BB548",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/grass2"
+      }
+    },
+    {
+      "id": 37,
+      "name": "wild_grass",
+      "debug_color": "#5E9A3A",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/grass3"
+      }
+    },
+    {
+      "id": 38,
+      "name": "fern",
+      "debug_color": "#3F7A2E",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/fern"
+      }
+    },
+    {
+      "id": 39,
+      "name": "dark_fern",
+      "debug_color": "#355F2A",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/fern2"
+      }
+    },
+    {
+      "id": 40,
+      "name": "daisy",
+      "debug_color": "#F2F0E6",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/oxeye_daisy"
+      }
+    },
+    {
+      "id": 41,
+      "name": "aster",
+      "debug_color": "#9C7FD8",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/aster"
+      }
+    },
+    {
+      "id": 42,
+      "name": "lupine",
+      "debug_color": "#6E6ED8",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/lupine"
+      }
+    },
+    {
+      "id": 43,
+      "name": "forget_me_not",
+      "debug_color": "#7FB2F0",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/forget_me_not"
+      }
+    },
+    {
+      "id": 44,
+      "name": "goldenrod",
+      "debug_color": "#E0C23C",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/goldenrod"
+      }
+    },
+    {
+      "id": 45,
+      "name": "thistle",
+      "debug_color": "#A86BB8",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/thistle"
+      }
+    },
+    {
+      "id": 46,
+      "name": "mushroom_brown",
+      "debug_color": "#8B6A4A",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/mushroom_brown"
+      }
+    },
+    {
+      "id": 47,
+      "name": "mushroom_red",
+      "debug_color": "#C8402E",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/mushroom_red"
+      }
+    },
+    {
+      "id": 48,
+      "name": "sedge",
+      "debug_color": "#8FA35A",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/sedge"
+      }
+    },
+    {
+      "id": 49,
+      "name": "cactus",
+      "debug_color": "#5F8F48",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/cactus_cholla"
+      }
+    },
+    {
+      "id": 50,
+      "name": "aloe",
+      "debug_color": "#7FA86A",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/aloe"
+      }
+    },
+    {
+      "id": 51,
+      "name": "sagebrush",
+      "debug_color": "#9AA582",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/sagebrush"
+      }
+    },
+    {
+      "id": 52,
+      "name": "crypt_stone",
+      "debug_color": "#4A4A55",
+      "tint_noise": 0.1,
+      "textures": {
+        "all": "crypt_stone"
+      }
+    },
+    {
+      "id": 53,
+      "name": "crypt_bricks",
+      "debug_color": "#5E5B68",
+      "tint_noise": 0.06,
+      "textures": {
+        "all": "crypt_bricks"
+      }
+    },
+    {
+      "id": 54,
+      "name": "portal_frame",
+      "debug_color": "#3A2F55",
+      "tint_noise": 0.05,
+      "textures": {
+        "all": "portal_frame"
+      },
+      "light": {
+        "color": [
+          0.6,
+          0.35,
+          1.0
+        ],
+        "radius": 6.0,
+        "intensity": 1.0
+      }
+    },
+    {
+      "id": 55,
+      "name": "portal",
+      "debug_color": "#9A6CFF",
+      "solid": false,
+      "render": "post",
+      "post_size": [
+        0.95,
+        1.0
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "light": {
+        "color": [
+          0.6,
+          0.35,
+          1.0
+        ],
+        "radius": 10.0,
+        "intensity": 2.2,
+        "flicker": 0.1
+      },
+      "particles": {
+        "effect": "block.portal",
+        "offset": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "name": "crypt_chest",
+      "debug_color": "#6E6A7E",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.75
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "loot": {
+        "table": "crypt_chest",
+        "opened": "crypt_chest_open",
+        "refill_seconds": 100000
+      }
+    },
+    {
+      "id": 57,
+      "name": "crypt_chest_open",
+      "debug_color": "#3C3946",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.5
+      ],
+      "allow_partial": false,
+      "allow_ramp": false
+    },
+    {
+      "id": 58,
+      "name": "barrier",
+      "debug_color": "#7A3FC0",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "barrier"
+      },
+      "light": {
+        "color": [
+          0.55,
+          0.25,
+          0.9
+        ],
+        "radius": 5.0,
+        "intensity": 0.8,
+        "flicker": 0.2
+      }
+    },
+    {
+      "id": 59,
+      "name": "iron_door",
+      "debug_color": "#55504A",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "iron_door"
+      }
+    },
+    {
+      "id": 60,
+      "name": "lever",
+      "debug_color": "#8A7A60",
+      "solid": false,
+      "render": "post",
+      "post_size": [
+        0.2,
+        0.6
+      ],
+      "allow_partial": false,
+      "allow_ramp": false
+    },
+    {
+      "id": 61,
+      "name": "lever_on",
+      "debug_color": "#C0A040",
+      "solid": false,
+      "render": "post",
+      "post_size": [
+        0.2,
+        0.6
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "light": {
+        "color": [
+          1.0,
+          0.8,
+          0.4
+        ],
+        "radius": 3.0,
+        "intensity": 0.6
+      }
+    },
+    {
+      "id": 62,
+      "name": "bone_pile",
+      "debug_color": "#D8D0B8",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/bone_pile"
+      }
+    },
+    {
+      "id": 63,
+      "name": "slate",
+      "climbable": true,
+      "debug_color": "#4E555E",
+      "tint_noise": 0.05,
+      "textures": {
+        "top": "slate_top",
+        "sides": "slate",
+        "bottom": "slate"
+      }
+    },
+    {
+      "id": 64,
+      "name": "water",
+      "debug_color": "#2F6FB0",
+      "tint_noise": 0,
+      "render": "liquid",
+      "textures": {
+        "all": "water"
+      }
+    },
+    {
+      "id": 65,
+      "name": "farmland",
+      "debug_color": "#5C3F28",
+      "tint_noise": 0.08,
+      "textures": {
+        "top": "farmland",
+        "sides": "dirt",
+        "bottom": "dirt"
+      }
+    },
+    {
+      "id": 66,
+      "name": "wheat_crop",
+      "debug_color": "#D8B850",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/crops/wheat_stage5"
+      }
+    },
+    {
+      "id": 67,
+      "name": "carrot_crop",
+      "debug_color": "#6FA040",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/crops/carrots_stage4"
+      }
+    },
+    {
+      "id": 68,
+      "name": "marble",
+      "climbable": true,
+      "debug_color": "#E6E2DA",
+      "tint_noise": 0.04,
+      "textures": {
+        "all": "marble"
+      }
+    },
+    {
+      "id": 69,
+      "name": "marble_bricks",
+      "climbable": true,
+      "debug_color": "#DCD8CF",
+      "tint_noise": 0.04,
+      "textures": {
+        "all": "marble_bricks"
+      }
+    },
+    {
+      "id": 70,
+      "name": "sandstone_bricks",
+      "climbable": true,
+      "debug_color": "#C9A86A",
+      "tint_noise": 0.06,
+      "textures": {
+        "all": "sandstone_bricks"
+      }
+    },
+    {
+      "id": 71,
+      "name": "limestone_bricks",
+      "climbable": true,
+      "debug_color": "#BDB59E",
+      "tint_noise": 0.06,
+      "textures": {
+        "all": "limestone_bricks"
+      }
+    },
+    {
+      "id": 72,
+      "name": "mud_bricks",
+      "climbable": true,
+      "debug_color": "#8C6A4A",
+      "tint_noise": 0.08,
+      "textures": {
+        "all": "mud_bricks"
+      }
+    },
+    {
+      "id": 73,
+      "name": "slate_tiles",
+      "climbable": true,
+      "debug_color": "#4A5058",
+      "tint_noise": 0.05,
+      "textures": {
+        "all": "slate_tiles"
+      }
+    },
+    {
+      "id": 74,
+      "name": "granite_bricks",
+      "climbable": true,
+      "debug_color": "#8E6E66",
+      "tint_noise": 0.06,
+      "textures": {
+        "all": "granite_bricks"
+      }
+    },
+    {
+      "id": 75,
+      "name": "beech_planks",
+      "debug_color": "#C49A64",
+      "tint_noise": 0.08,
+      "textures": {
+        "all": "beech_planks"
+      }
+    },
+    {
+      "id": 76,
+      "name": "sandstone_tiles",
+      "debug_color": "#D2B784",
+      "tint_noise": 0.05,
+      "textures": {
+        "all": "sandstone_tiles"
+      }
+    },
+    {
+      "id": 77,
+      "name": "cloth_red",
+      "debug_color": "#B23A32",
+      "tint_noise": 0.04,
+      "textures": {
+        "all": "cloth_red"
+      }
+    },
+    {
+      "id": 78,
+      "name": "cloth_blue",
+      "debug_color": "#34589C",
+      "tint_noise": 0.04,
+      "textures": {
+        "all": "cloth_blue"
+      }
+    },
+    {
+      "id": 79,
+      "name": "cloth_yellow",
+      "debug_color": "#D9B53A",
+      "tint_noise": 0.04,
+      "textures": {
+        "all": "cloth_yellow"
+      }
+    },
+    {
+      "id": 80,
+      "name": "cloth_green",
+      "debug_color": "#3E7A44",
+      "tint_noise": 0.04,
+      "textures": {
+        "all": "cloth_green"
+      }
+    },
+    {
+      "id": 81,
+      "name": "glowcap",
+      "debug_color": "#7FE0C8",
+      "solid": false,
+      "render": "cross",
+      "replaceable": true,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "plants/glowcap"
+      },
+      "light": {
+        "color": [
+          0.45,
+          0.95,
+          0.8
+        ],
+        "radius": 4.0,
+        "intensity": 0.8
+      }
+    },
+    {
+      "id": 82,
+      "name": "basalt_bricks",
+      "climbable": true,
+      "debug_color": "#3A3A3E",
+      "tint_noise": 0.06,
+      "textures": {
+        "all": "basalt"
+      }
+    },
+    {
+      "id": 83,
+      "name": "hay_bale",
+      "debug_color": "#D8B860",
+      "tint_noise": 0.08,
+      "textures": {
+        "top": "hay_top",
+        "sides": "hay_side",
+        "bottom": "hay_top"
+      }
+    },
+    {
+      "id": 84,
+      "name": "fence",
+      "debug_color": "#8A6A44",
+      "render": "model",
+      "model": "props/fence_post",
+      "connect": {
+        "model": "props/fence_rail",
+        "group": "fence"
+      }
+    },
+    {
+      "id": 85,
+      "name": "gate",
+      "debug_color": "#9A7A50",
+      "render": "model",
+      "model": "props/gate",
+      "connect": {
+        "group": "fence"
+      },
+      "toggle": {
+        "to": "gate_open",
+        "revert_seconds": 8,
+        "hint": "open the gate"
+      }
+    },
+    {
+      "id": 86,
+      "name": "gate_open",
+      "debug_color": "#9A7A50",
+      "solid": false,
+      "render": "model",
+      "model": "props/gate_open",
+      "connect": {
+        "group": "fence"
+      },
+      "toggle": {
+        "to": "gate",
+        "hint": "close the gate"
+      }
+    },
+    {
+      "id": 87,
+      "name": "alchemy_table",
+      "debug_color": "#4F8A6A",
+      "tint_noise": 0.05,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "slate_tiles",
+        "sides": "workbench_side",
+        "bottom": "oak_planks"
+      },
+      "light": {
+        "color": [
+          0.5,
+          1.0,
+          0.7
+        ],
+        "radius": 5.0,
+        "intensity": 0.9,
+        "flicker": 0.1
+      }
+    },
+    {
+      "id": 88,
+      "name": "bounty_board",
+      "debug_color": "#8A6A44",
+      "tint_noise": 0.04,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "oak_planks",
+        "sides": "workbench_side",
+        "bottom": "oak_planks"
+      }
+    },
+    {
+      "id": 89,
+      "name": "mailbox",
+      "debug_color": "#B23A32",
+      "tint_noise": 0.03,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "pine_planks",
+        "sides": "cloth_red",
+        "bottom": "pine_planks"
+      }
+    },
+    {
+      "id": 90,
+      "name": "company_vault",
+      "debug_color": "#6A6E78",
+      "tint_noise": 0.03,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "top": "iron_door",
+        "sides": "iron_door",
+        "bottom": "pine_planks"
+      }
+    },
+    {
+      "id": 91,
+      "name": "window",
+      "debug_color": "#9CC8DC",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/window_wood"
+    },
+    {
+      "id": 92,
+      "name": "window_dark",
+      "debug_color": "#6B4A2C",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/window_dark"
+    },
+    {
+      "id": 93,
+      "name": "window_iron",
+      "debug_color": "#6E747E",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/window_iron"
+    },
+    {
+      "id": 94,
+      "name": "door",
+      "debug_color": "#8A643C",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/door",
+      "toggle": {
+        "to": "door_open",
+        "hint": "open the door"
+      }
+    },
+    {
+      "id": 95,
+      "name": "door_open",
+      "debug_color": "#8A643C",
+      "solid": false,
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/door_open",
+      "toggle": {
+        "to": "door",
+        "hint": "close the door"
+      }
+    },
+    {
+      "id": 96,
+      "name": "door_top",
+      "debug_color": "#8A643C",
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/door_top",
+      "toggle": {
+        "to": "door_top_open",
+        "hint": "open the door"
+      }
+    },
+    {
+      "id": 97,
+      "name": "door_top_open",
+      "debug_color": "#8A643C",
+      "solid": false,
+      "render": "model",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "model": "props/door_top",
+      "toggle": {
+        "to": "door_top",
+        "hint": "close the door"
+      }
+    }
   ]
 }
