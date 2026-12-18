@@ -1,0 +1,27 @@
+{
+  "talent_trees": [
+    { "class": "fighter_might", "branches": [
+      { "id": "brawn", "name": "Brawn", "talents": [
+        {"id": "might_heavy_hands", "name": "Heavy Hands", "row": 1, "ranks": 3, "description": "+1 damage a rank.", "stats": {"damage": 1}},
+        {"id": "might_cleaving_blows", "name": "Cleaving Blows", "row": 2, "ranks": 2, "description": "Cleave hits 10% harder a rank.", "ability": "cleave", "power": 0.1},
+        {"id": "might_brute_force", "name": "Brute Force", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "might_relentless", "name": "Relentless", "row": 4, "ranks": 2, "description": "Charge is ready 15% sooner a rank.", "ability": "charge", "cooldown": -0.15},
+        {"id": "might_unbound", "name": "Might Unbound", "row": 5, "ranks": 1, "description": "+4 damage and 5% faster attacks.", "stats": {"damage": 4, "attack_speed": 0.05}}
+      ] },
+      { "id": "iron", "name": "Iron", "talents": [
+        {"id": "might_thick_skin", "name": "Thick Skin", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "might_shield_training", "name": "Shield Training", "row": 2, "ranks": 2, "description": "Blocks stop 5% more a rank.", "stats": {"block_power": 0.05}},
+        {"id": "might_hardy", "name": "Hardy", "row": 3, "ranks": 3, "description": "+15 health a rank.", "stats": {"max_health": 15}},
+        {"id": "might_bash_master", "name": "Bash Master", "row": 4, "ranks": 2, "description": "Shield Bash is ready 15% sooner a rank.", "ability": "shield_bash", "cooldown": -0.15},
+        {"id": "might_unbreakable", "name": "Unbreakable", "row": 5, "ranks": 1, "description": "+10 armour and +40 health.", "stats": {"armor": 10, "max_health": 40}}
+      ] },
+      { "id": "fury", "name": "Fury", "talents": [
+        {"id": "might_second_breath", "name": "Second Breath", "row": 1, "ranks": 3, "description": "+2 stamina a second a rank.", "stats": {"stamina_regen": 2}},
+        {"id": "might_thrifty_strikes", "name": "Thrifty Strikes", "row": 2, "ranks": 2, "description": "Cleave costs 15% less stamina a rank.", "ability": "cleave", "cost": -0.15},
+        {"id": "might_war_leader", "name": "War Leader", "row": 3, "ranks": 2, "description": "War Cry is ready 15% sooner a rank.", "ability": "war_cry", "cooldown": -0.15},
+        {"id": "might_whirling_steel", "name": "Whirling Steel", "row": 4, "ranks": 2, "description": "Whirlwind hits 10% harder a rank (Mercenaries).", "ability": "whirlwind", "power": 0.1},
+        {"id": "might_bloodlust", "name": "Bloodlust", "row": 5, "ranks": 1, "description": "Rage is ready 25% sooner (Mercenaries).", "ability": "rage", "cooldown": -0.25}
+      ] }
+    ] }
+  ]
+}

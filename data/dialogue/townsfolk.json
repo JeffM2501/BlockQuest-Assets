@@ -74,8 +74,13 @@
           "choices": [
             { "text": "Have you any work for me?", "do": ["services"] },
             { "text": "I'd like to charter a company.", "next": "charter" },
+            { "text": "I'd like to rethink my training.", "next": "respec" },
             { "text": "Tell me about the world guilds.", "next": "guilds" },
             { "text": "Goodbye." } ] },
+        "respec": { "text": "Every fighter, mage and healer comes to me sooner or later wanting to unlearn something. It can be done, for a fee, and the fee grows if you keep changing your mind. Talents alone are cheapest; your specialization costs more; your whole path, most of all.",
+          "choices": [
+            { "text": "Show me my training.", "do": ["respec"] },
+            { "text": "Not today." } ] },
         "charter": { "text": "A company of your own? The guild keeps the register. A hundred gold for the charter, and a name and tag nobody else has taken.",
           "choices": [
             { "text": "Let me fill in the charter.", "do": ["charter"] },
@@ -85,6 +90,7 @@
             { "text": "Put my name forward.", "if": { "quest": "the_guilds_errand", "state": "available" }, "do": [ { "accept_quest": "the_guilds_errand" } ], "next": "accepted" },
             { "text": "Have you any other work for me?", "do": ["services"] },
             { "text": "I'd like to charter a company.", "next": "charter" },
+            { "text": "I'd like to rethink my training.", "next": "respec" },
             { "text": "Tell me about the world guilds.", "next": "guilds" },
             { "text": "Not now. Goodbye." } ] },
         "guilds": { "text": "Four guilds keep halls across the realm: the Temple, the Mages Guild, the Bounty Hunters and the Artificers. Nobody signs up. They judge you by what you do for them, and the better they think of you, the more they'll do for you. Your standing with each is in your character window, under World Guilds.",
