@@ -10,5 +10,16 @@
         { "id": "craft.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (C)" } ] },
       { "id": "craft.stations", "type": "label", "style": "small", "text": "Nearby stations: none" },
       { "id": "craft.tabs", "type": "panel", "stack": "row", "spacing": 4 },
+      { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "id": "craft.search", "type": "input", "style": "input", "size": [175, 0], "text": "Search items...", "max_length": 48, "tooltip": "Filter items by name, material, ingredient, or slot" },
+        { "id": "craft.search.clear", "type": "button", "style": "tab", "text": "Clear", "tooltip": "Clear search filter" },
+        { "id": "craft.have_mats", "type": "checkbox", "text": "Have materials", "tooltip": "Only show items you currently have the materials or parts for" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "craft.qty.row", "type": "panel", "stack": "row", "spacing": 4, "align": "center", "children": [
+          { "type": "label", "style": "small", "text": "Qty:" },
+          { "id": "craft.qty.dec", "type": "button", "style": "tab", "text": "-", "tooltip": "Decrease quantity" },
+          { "id": "craft.qty", "type": "input", "style": "input", "size": [52, 0], "text": "1", "max_length": 3, "tooltip": "Quantity to craft (1-999)" },
+          { "id": "craft.qty.inc", "type": "button", "style": "tab", "text": "+", "tooltip": "Increase quantity" },
+          { "id": "craft.qty.max", "type": "button", "style": "tab", "text": "Max", "tooltip": "Set quantity to the most you can make right now" } ] } ] },
       { "id": "craft.body", "type": "panel", "style": "panel", "size": [660, 430], "stack": "row", "spacing": 10 } ] } ] }
 }

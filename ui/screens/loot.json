@@ -1,0 +1,16 @@
+{
+  "name": "loot",
+  "layer": 4,
+  "root": { "id": "loot", "type": "window", "style": "window", "anchor": "center", "offset": [-180, 0], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "bag", "color": "#E6C775" },
+        { "id": "loot.title", "type": "label", "style": "title", "text": "Loot" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "loot.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "loot.items", "type": "list", "stack": "column", "spacing": 4, "min": [260, 40], "max": [320, 260] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "id": "loot.all", "type": "button", "text": "Loot all" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "loot.auto", "type": "checkbox", "text": "Auto loot", "tooltip": "Automatically take all loot on click (hold Alt + click to open this dialog)" } ] } ] } ] }
+}
