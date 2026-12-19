@@ -294,6 +294,75 @@
         {"id": "elem_thunderhead", "name": "Thunderhead", "row": 4, "ranks": 2, "description": "Thunderstorm hits 10% harder a rank (Shamans).", "ability": "thunderstorm", "power": 0.1},
         {"id": "elem_eye_of_storm", "name": "Eye of the Storm", "row": 5, "ranks": 1, "description": "+6 spell power and Lightning Bolt costs 20% less.", "stats": {"spell_power": 6}, "ability": "lightning_bolt", "cost": -0.2}
       ] }
+    ] },
+    { "class": "rogue_thieves", "branches": [
+      { "id": "thieves_knife", "name": "Knife", "talents": [
+        {"id": "thieves_keen_edge", "name": "Keen Edge", "row": 1, "ranks": 3, "description": "+1 damage a rank.", "stats": {"damage": 1}},
+        {"id": "thieves_deep_wire", "name": "Deep Wire", "row": 2, "ranks": 2, "description": "Garrote hits 10% harder a rank.", "ability": "garrote", "power": 0.1},
+        {"id": "thieves_weak_spot", "name": "Weak Spot", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "thieves_open_vein", "name": "Open Vein", "row": 4, "ranks": 2, "description": "Eviscerate hits 10% harder a rank (Assassins).", "ability": "eviscerate", "power": 0.1},
+        {"id": "thieves_cutthroat", "name": "Cutthroat", "row": 5, "ranks": 1, "description": "+4 damage and +4% critical chance.", "stats": {"damage": 4, "crit_chance": 0.04}}
+      ] },
+      { "id": "thieves_dirty", "name": "Dirty Tricks", "talents": [
+        {"id": "thieves_low_blow", "name": "Low Blow", "row": 1, "ranks": 3, "description": "+5 stamina a rank.", "stats": {"max_stamina": 5}},
+        {"id": "thieves_sucker_punch", "name": "Sucker Punch", "row": 2, "ranks": 2, "description": "Cheap Shot is ready 15% sooner a rank.", "ability": "cheap_shot", "cooldown": -0.15},
+        {"id": "thieves_second_wind", "name": "Catch Breath", "row": 3, "ranks": 2, "description": "+1 stamina a second a rank.", "stats": {"stamina_regen": 1}},
+        {"id": "thieves_more_smoke", "name": "More Smoke", "row": 4, "ranks": 2, "description": "Smoke Bomb is ready 15% sooner a rank.", "ability": "smoke_bomb", "cooldown": -0.15},
+        {"id": "thieves_no_honour", "name": "No Honour", "row": 5, "ranks": 1, "description": "Backstab hits 30% harder.", "ability": "backstab", "power": 0.3}
+      ] },
+      { "id": "thieves_shadow", "name": "Shadow", "talents": [
+        {"id": "thieves_soft_step", "name": "Soft Step", "row": 1, "ranks": 3, "description": "Sprinting costs 5% less a rank.", "stats": {"sprint_cost": -0.05}},
+        {"id": "thieves_slip_away", "name": "Slip Away", "row": 2, "ranks": 2, "description": "Evade is ready 15% sooner a rank.", "ability": "evade", "cooldown": -0.15},
+        {"id": "thieves_light_fingers", "name": "Light Fingers", "row": 3, "ranks": 2, "description": "+5% attack speed a rank.", "stats": {"attack_speed": 0.05}},
+        {"id": "thieves_flicker", "name": "Flicker", "row": 4, "ranks": 2, "description": "Shadowstep is ready 15% sooner a rank (Thieves).", "ability": "shadowstep", "cooldown": -0.15},
+        {"id": "thieves_ghost", "name": "Ghost", "row": 5, "ranks": 1, "description": "Vanish is ready 30% sooner (Assassins).", "ability": "vanish", "cooldown": -0.3}
+      ] }
+    ] },
+    { "class": "rogue_wilds", "branches": [
+      { "id": "wilds_thicket", "name": "Thicket", "talents": [
+        {"id": "wilds_bark", "name": "Bark Hide", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "wilds_tangle", "name": "Tangle", "row": 2, "ranks": 2, "description": "Snare Trap is ready 15% sooner a rank.", "ability": "snare_trap", "cooldown": -0.15},
+        {"id": "wilds_roots", "name": "Deep Roots", "row": 3, "ranks": 2, "description": "+15 health a rank.", "stats": {"max_health": 15}},
+        {"id": "wilds_antidote", "name": "Antidote", "row": 4, "ranks": 2, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "wilds_old_growth", "name": "Old Growth", "row": 5, "ranks": 1, "description": "+8 armour and +30 health.", "stats": {"armor": 8, "max_health": 30}}
+      ] },
+      { "id": "wilds_thorn", "name": "Thorn", "talents": [
+        {"id": "wilds_sharp_barbs", "name": "Sharp Barbs", "row": 1, "ranks": 3, "description": "+1 damage a rank.", "stats": {"damage": 1}},
+        {"id": "wilds_brambles", "name": "Brambles", "row": 2, "ranks": 2, "description": "Thorn Arrow hits 10% harder a rank.", "ability": "thorn_arrow", "power": 0.1},
+        {"id": "wilds_poison_sac", "name": "Poison Sac", "row": 3, "ranks": 2, "description": "Poison Blade hits 15% harder a rank.", "ability": "poison_blade", "power": 0.15},
+        {"id": "wilds_nightshade", "name": "Nightshade", "row": 4, "ranks": 2, "description": "Venom Arrow is ready 15% sooner a rank (Rangers).", "ability": "venom_arrow", "cooldown": -0.15},
+        {"id": "wilds_hunters_eye", "name": "Hunter's Eye", "row": 5, "ranks": 1, "description": "Aimed Shot hits 20% harder (Rangers).", "ability": "aimed_shot", "power": 0.2}
+      ] },
+      { "id": "wilds_trail", "name": "Trail", "talents": [
+        {"id": "wilds_long_legs", "name": "Long Legs", "row": 1, "ranks": 3, "description": "Sprinting costs 5% less a rank.", "stats": {"sprint_cost": -0.05}},
+        {"id": "wilds_sure_foot", "name": "Sure Foot", "row": 2, "ranks": 2, "description": "Climbing costs 10% less a rank.", "stats": {"climb_cost": -0.1}},
+        {"id": "wilds_forager", "name": "Forager", "row": 3, "ranks": 2, "description": "+1 stamina a second a rank.", "stats": {"stamina_regen": 1}},
+        {"id": "wilds_patient", "name": "Patient Hunter", "row": 4, "ranks": 2, "description": "Hide is ready 15% sooner a rank.", "ability": "hide", "cooldown": -0.15},
+        {"id": "wilds_warden", "name": "Warden", "row": 5, "ranks": 1, "description": "+10 stamina and +3% critical chance.", "stats": {"max_stamina": 10, "crit_chance": 0.03}}
+      ] }
+    ] },
+    { "class": "rogue_discipline", "branches": [
+      { "id": "rdisc_draw", "name": "Draw", "talents": [
+        {"id": "rdisc_strong_arm", "name": "Strong Arm", "row": 1, "ranks": 3, "description": "+1 damage a rank.", "stats": {"damage": 1}},
+        {"id": "rdisc_heavy_tips", "name": "Heavy Tips", "row": 2, "ranks": 2, "description": "Quick Shot hits 10% harder a rank.", "ability": "quick_shot", "power": 0.1},
+        {"id": "rdisc_true_flight", "name": "True Flight", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "rdisc_heavy_rain", "name": "Heavy Rain", "row": 4, "ranks": 2, "description": "Rain of Arrows hits 10% harder a rank (Archers).", "ability": "rain_of_arrows", "power": 0.1},
+        {"id": "rdisc_deadeye", "name": "Deadeye", "row": 5, "ranks": 1, "description": "+4 damage and +4% critical chance.", "stats": {"damage": 4, "crit_chance": 0.04}}
+      ] },
+      { "id": "rdisc_quiver", "name": "Quiver", "talents": [
+        {"id": "rdisc_full_quiver", "name": "Full Quiver", "row": 1, "ranks": 3, "description": "+5 stamina a rank.", "stats": {"max_stamina": 5}},
+        {"id": "rdisc_cheap_arrows", "name": "Cheap Arrows", "row": 2, "ranks": 2, "description": "Quick Shot costs 15% less a rank.", "ability": "quick_shot", "cost": -0.15},
+        {"id": "rdisc_steady_breath", "name": "Steady Breath", "row": 3, "ranks": 2, "description": "+1 stamina a second a rank.", "stats": {"stamina_regen": 1}},
+        {"id": "rdisc_quick_hands", "name": "Quick Hands", "row": 4, "ranks": 2, "description": "+5% attack speed a rank.", "stats": {"attack_speed": 0.05}},
+        {"id": "rdisc_marksman", "name": "Marksman", "row": 5, "ranks": 1, "description": "Steady Aim is ready 30% sooner (Archers).", "ability": "steady_aim", "cooldown": -0.3}
+      ] },
+      { "id": "rdisc_skirmish", "name": "Skirmish", "talents": [
+        {"id": "rdisc_light_kit", "name": "Light Kit", "row": 1, "ranks": 3, "description": "Sprinting costs 5% less a rank.", "stats": {"sprint_cost": -0.05}},
+        {"id": "rdisc_hobble", "name": "Hobble", "row": 2, "ranks": 2, "description": "Crippling Shot is ready 15% sooner a rank.", "ability": "crippling_shot", "cooldown": -0.15},
+        {"id": "rdisc_leather", "name": "Leather Guard", "row": 3, "ranks": 2, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "rdisc_tumble", "name": "Tumble", "row": 4, "ranks": 2, "description": "Evade is ready 15% sooner a rank.", "ability": "evade", "cooldown": -0.15},
+        {"id": "rdisc_survivor", "name": "Survivor", "row": 5, "ranks": 1, "description": "+30 health and +10 stamina.", "stats": {"max_health": 30, "max_stamina": 10}}
+      ] }
     ] }
   ]
 }
