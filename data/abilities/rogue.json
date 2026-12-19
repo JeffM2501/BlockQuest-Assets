@@ -1,0 +1,22 @@
+{
+  "abilities": [
+    { "id": "stab", "icon": "plain-dagger", "name": "Stab", "kind": "melee_arc", "weapon": "melee", "resource": "stamina", "cost": 8, "cooldown": 3,
+      "range": 2.4, "arc": 70, "power": 8, "coeff": 0.9, "color": "#A8B0A0",
+      "description": "A quick thrust at the enemy in front of you." },
+    { "id": "backstab", "icon": "dripping-knife", "name": "Backstab", "kind": "melee_arc", "weapon": "melee", "resource": "stamina", "cost": 20, "cooldown": 8,
+      "range": 2.2, "arc": 60, "power": 10, "coeff": 1.0, "script": "assets:/scripts/abilities/backstab.lua", "color": "#7A3A5A",
+      "description": "Strike the enemy in front of you; from behind it, two and a half times as hard." },
+    { "id": "poison_blade", "icon": "bottle-vapors", "name": "Poison Blade", "kind": "melee_arc", "weapon": "melee", "resource": "stamina", "cost": 15, "cooldown": 6,
+      "range": 2.4, "arc": 70, "power": 4, "coeff": 0.5, "statuses": ["poisoned"], "color": "#5AA040",
+      "description": "A nick with a coated blade: poison that stacks up to five times." },
+    { "id": "hide", "icon": "cloak-and-dagger", "name": "Hide", "kind": "self", "resource": "stamina", "cost": 10, "cooldown": 10,
+      "self_statuses": ["hidden"], "color": "#5A6070",
+      "description": "Slip from sight. Creatures notice you only close up, and other players lose you beyond 8 m. You move at 70%; attacking, being hit, casting or interacting ends it, and it's ready again 10 seconds after." },
+    { "id": "evade", "icon": "player-dodge", "name": "Evade", "kind": "self", "resource": "stamina", "cost": 15, "cooldown": 20, "global_cooldown": false,
+      "self_statuses": ["evading"], "color": "#90A8C0",
+      "description": "Twist out of the way: nothing hits you for 1.5 seconds." },
+    { "id": "smoke_bomb", "icon": "poison-cloud", "name": "Smoke Bomb", "kind": "self_aoe", "resource": "stamina", "cost": 25, "cooldown": 30,
+      "radius": 5, "power": 0, "statuses": ["dazed"], "threat": 0, "script": "assets:/scripts/abilities/smoke_bomb.lua", "color": "#808890",
+      "description": "Daze everything within 5 m and make it lose track of you. Hide while it's looking." }
+  ]
+}

@@ -31,6 +31,13 @@
       "abilities": [ { "level": 1, "ability": "smite" }, { "level": 1, "ability": "heal" },
                      { "level": 2, "ability": "renew" }, { "level": 4, "ability": "purify" },
                      { "level": 6, "ability": "second_wind" } ] },
+    { "id": "rogue", "name": "Rogue", "tier": 1, "resource": "stamina", "color": "#4A6A58",
+      "description": "Daggers and bows from the shadows. Stamina fuels quick stabs, poison, smoke and hiding.",
+      "stats": { "max_health": 30, "damage": 4, "armor": 3, "max_stamina": 25, "crit_chance": 0.05 },
+      "per_level": { "max_health": 10, "damage": 1.1, "armor": 1 },
+      "abilities": [ { "level": 1, "ability": "stab" }, { "level": 2, "ability": "backstab" },
+                     { "level": 3, "ability": "poison_blade" }, { "level": 4, "ability": "hide" },
+                     { "level": 6, "ability": "evade" }, { "level": 8, "ability": "smoke_bomb" } ] },
 
     { "id": "fighter_might", "name": "Path of Might", "tier": 2, "parent": "fighter", "unlock_level": 10, "color": "#C03A2A",
       "description": "Strength above all: heavy blows and the will to take them.",
