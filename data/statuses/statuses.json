@@ -89,6 +89,15 @@
     { "id": "frost_armor", "name": "Frost Armour", "harmful": false, "duration": 30, "percent": { "armor": 0.2 }, "flat": { "ward": 10 },
       "color": "#C0E0F8", "description": "20% more armour and +10 ward." },
     { "id": "mana_surge", "name": "Mana Surge", "harmful": false, "duration": 10, "percent": { "mana_regen": 1.0 }, "color": "#8090F0",
-      "description": "Mana coming back twice as fast." }
+      "description": "Mana coming back twice as fast." },
+
+    { "id": "sanctuary", "name": "Sanctuary", "harmful": false, "duration": 8, "flat": { "damage_taken": -0.15 }, "color": "#F0F0D0",
+      "description": "Taking 15% less damage." },
+    { "id": "wild_growth", "name": "Wild Growth", "harmful": false, "duration": 10, "tick_interval": 2, "tick_power": 6, "tick_coeff": 0.3,
+      "tick_heals": true, "color": "#70C050", "description": "Healing every 2 seconds." },
+    { "id": "regrowing", "name": "Regrowth", "harmful": false, "duration": 9, "tick_interval": 3, "tick_power": 8, "tick_coeff": 0.4,
+      "tick_heals": true, "color": "#90E070", "description": "Healing every 3 seconds." },
+    { "id": "earth_shield", "name": "Earth Shield", "harmful": false, "duration": 15, "absorb": 40, "absorb_coeff": 1.5, "flat": { "armor": 10 },
+      "color": "#A08050", "description": "Absorbs damage; +10 armour." }
   ]
 }

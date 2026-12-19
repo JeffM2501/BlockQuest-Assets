@@ -225,6 +225,75 @@
         {"id": "marcher_draw", "name": "Hard Draw", "row": 4, "ranks": 2, "description": "Shoot hits 10% harder a rank.", "ability": "shoot", "power": 0.1},
         {"id": "marcher_quickstep", "name": "Quickstep", "row": 5, "ranks": 1, "description": "Blink is ready 25% sooner.", "ability": "blink", "cooldown": -0.25}
       ] }
+    ] },
+    { "class": "healer_light", "branches": [
+      { "id": "light_grace", "name": "Grace", "talents": [
+        {"id": "light_blessed", "name": "Blessed", "row": 1, "ranks": 3, "description": "+2 healing power a rank.", "stats": {"healing_power": 2}},
+        {"id": "light_swift_heal", "name": "Swift Heal", "row": 2, "ranks": 2, "description": "Heal costs 15% less a rank.", "ability": "heal", "cost": -0.15},
+        {"id": "light_radiance", "name": "Radiance", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "light_great_prayer", "name": "Great Prayer", "row": 4, "ranks": 2, "description": "Greater Heal heals 10% more a rank (Clerics).", "ability": "greater_heal", "power": 0.1},
+        {"id": "light_saint", "name": "Saintly", "row": 5, "ranks": 1, "description": "+8 healing power.", "stats": {"healing_power": 8}}
+      ] },
+      { "id": "light_ward", "name": "Ward", "talents": [
+        {"id": "light_sturdy_faith", "name": "Sturdy Faith", "row": 1, "ranks": 3, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "light_quick_shield", "name": "Quick Shield", "row": 2, "ranks": 2, "description": "Holy Shield is ready 15% sooner a rank.", "ability": "holy_shield", "cooldown": -0.15},
+        {"id": "light_bulwark", "name": "Bulwark", "row": 3, "ranks": 2, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "light_wide_ward", "name": "Wide Ward", "row": 4, "ranks": 2, "description": "Spirit Ward is ready 15% sooner a rank (Divine Paladins).", "ability": "spirit_ward", "cooldown": -0.15},
+        {"id": "light_haven", "name": "Haven", "row": 5, "ranks": 1, "description": "Sanctuary is ready 25% sooner.", "ability": "sanctuary", "cooldown": -0.25}
+      ] },
+      { "id": "light_choir", "name": "Choir", "talents": [
+        {"id": "light_devout", "name": "Devout", "row": 1, "ranks": 3, "description": "+10 mana a rank.", "stats": {"max_mana": 10}},
+        {"id": "light_long_prayer", "name": "Long Prayer", "row": 2, "ranks": 2, "description": "Prayer of Healing heals 10% more a rank.", "ability": "prayer_of_healing", "power": 0.1},
+        {"id": "light_still_waters", "name": "Still Waters", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "light_hymnal", "name": "Hymnal", "row": 4, "ranks": 2, "description": "Divine Hymn is ready 15% sooner a rank (Clerics).", "ability": "divine_hymn", "cooldown": -0.15},
+        {"id": "light_wrath", "name": "Holy Wrath", "row": 5, "ranks": 1, "description": "Smite hits 30% harder.", "ability": "smite", "power": 0.3}
+      ] }
+    ] },
+    { "class": "healer_nature", "branches": [
+      { "id": "grove_bloom", "name": "Bloom", "talents": [
+        {"id": "grove_green_thumb", "name": "Green Thumb", "row": 1, "ranks": 3, "description": "+2 healing power a rank.", "stats": {"healing_power": 2}},
+        {"id": "grove_deep_rejuv", "name": "Deep Roots", "row": 2, "ranks": 2, "description": "Rejuvenate heals 10% more a rank.", "ability": "rejuvenate", "power": 0.1},
+        {"id": "grove_blossom", "name": "Blossom", "row": 3, "ranks": 2, "description": "Renew costs 15% less a rank.", "ability": "renew", "cost": -0.15},
+        {"id": "grove_spreading", "name": "Spreading Growth", "row": 4, "ranks": 2, "description": "Wild Growth is ready 15% sooner a rank (Druids).", "ability": "wild_growth", "cooldown": -0.15},
+        {"id": "grove_heartwood", "name": "Heartwood", "row": 5, "ranks": 1, "description": "+8 healing power.", "stats": {"healing_power": 8}}
+      ] },
+      { "id": "grove_thorn", "name": "Thorn", "talents": [
+        {"id": "grove_bark", "name": "Bark", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "grove_grasping", "name": "Grasping Roots", "row": 2, "ranks": 2, "description": "Entangle is ready 15% sooner a rank.", "ability": "entangle", "cooldown": -0.15},
+        {"id": "grove_bramble", "name": "Bramble Hide", "row": 3, "ranks": 3, "description": "+12 health a rank.", "stats": {"max_health": 12}},
+        {"id": "grove_thorns", "name": "Sharper Thorns", "row": 4, "ranks": 2, "description": "Retribution is ready 15% sooner a rank (Wild Paladins).", "ability": "retribution", "cooldown": -0.15},
+        {"id": "grove_old_oak", "name": "Old Oak", "row": 5, "ranks": 1, "description": "+8 armour and +30 health.", "stats": {"armor": 8, "max_health": 30}}
+      ] },
+      { "id": "grove_wander", "name": "Wander", "talents": [
+        {"id": "grove_sure_foot", "name": "Sure Foot", "row": 1, "ranks": 3, "description": "Climbing costs 5% less a rank.", "stats": {"climb_cost": -0.05}},
+        {"id": "grove_long_grip", "name": "Long Grip", "row": 2, "ranks": 2, "description": "Sure Grip costs 20% less a rank.", "ability": "sure_grip", "cost": -0.2},
+        {"id": "grove_spring", "name": "Spring Water", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "grove_regrowth", "name": "Fast Regrowth", "row": 4, "ranks": 2, "description": "Regrowth heals 10% more a rank (Druids).", "ability": "regrowth", "power": 0.1},
+        {"id": "grove_wayfarer", "name": "Wayfarer", "row": 5, "ranks": 1, "description": "+20 mana and sprinting costs 10% less.", "stats": {"max_mana": 20, "sprint_cost": -0.1}}
+      ] }
+    ] },
+    { "class": "healer_elements", "branches": [
+      { "id": "elem_water", "name": "Water", "talents": [
+        {"id": "elem_tide", "name": "Tide", "row": 1, "ranks": 3, "description": "+2 healing power a rank.", "stats": {"healing_power": 2}},
+        {"id": "elem_downpour", "name": "Downpour", "row": 2, "ranks": 2, "description": "Healing Rain heals 10% more a rank.", "ability": "healing_rain", "power": 0.1},
+        {"id": "elem_flow", "name": "Flow", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "elem_quick_rain", "name": "Quick Rain", "row": 4, "ranks": 2, "description": "Healing Rain is ready 15% sooner a rank.", "ability": "healing_rain", "cooldown": -0.15},
+        {"id": "elem_ocean", "name": "Ocean Heart", "row": 5, "ranks": 1, "description": "+8 healing power.", "stats": {"healing_power": 8}}
+      ] },
+      { "id": "elem_stone", "name": "Stone", "talents": [
+        {"id": "elem_granite", "name": "Granite", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "elem_bedrock", "name": "Bedrock", "row": 2, "ranks": 2, "description": "+15 health a rank.", "stats": {"max_health": 15}},
+        {"id": "elem_mountain", "name": "Mountain", "row": 3, "ranks": 2, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "elem_thick_shield", "name": "Thick Earth", "row": 4, "ranks": 2, "description": "Earth Shield is ready 15% sooner a rank (Shamans).", "ability": "earth_shield", "cooldown": -0.15},
+        {"id": "elem_standing_stone", "name": "Standing Stone", "row": 5, "ranks": 1, "description": "+8 armour and +8 ward.", "stats": {"armor": 8, "ward": 8}}
+      ] },
+      { "id": "elem_storm", "name": "Storm", "talents": [
+        {"id": "elem_charge", "name": "Charged", "row": 1, "ranks": 3, "description": "+2 spell power a rank.", "stats": {"spell_power": 2}},
+        {"id": "elem_forked", "name": "Forked Lightning", "row": 2, "ranks": 2, "description": "Lightning Bolt hits 10% harder a rank.", "ability": "lightning_bolt", "power": 0.1},
+        {"id": "elem_static", "name": "Static", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "elem_thunderhead", "name": "Thunderhead", "row": 4, "ranks": 2, "description": "Thunderstorm hits 10% harder a rank (Shamans).", "ability": "thunderstorm", "power": 0.1},
+        {"id": "elem_eye_of_storm", "name": "Eye of the Storm", "row": 5, "ranks": 1, "description": "+6 spell power and Lightning Bolt costs 20% less.", "stats": {"spell_power": 6}, "ability": "lightning_bolt", "cost": -0.2}
+      ] }
     ] }
   ]
 }
