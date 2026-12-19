@@ -70,6 +70,25 @@
       "color": "#70B050", "description": "Healing every 2 seconds." },
     { "id": "pinned", "name": "Pinned", "duration": 2, "root": true, "color": "#6A8A40", "description": "Pinned in place by an arrow." },
     { "id": "marked", "name": "Hunter's Mark", "duration": 15, "flat": { "damage_taken": 0.15 }, "color": "#C0A040",
-      "description": "Taking 15% more damage." }
+      "description": "Taking 15% more damage." },
+
+    { "id": "meditating", "name": "Meditating", "harmful": false, "duration": 8, "percent": { "mana_regen": 1.5 }, "color": "#A0B0F0",
+      "description": "Mana coming back two and a half times as fast." },
+    { "id": "combustion", "name": "Combustion", "harmful": false, "duration": 10, "percent": { "spell_power": 0.4 }, "color": "#F07030",
+      "description": "40% more spell power." },
+    { "id": "ice_block", "name": "Ice Block", "harmful": false, "duration": 4, "invulnerable": true, "root": true, "color": "#D0F0FF",
+      "description": "Encased in ice: nothing hurts you, and you can't move." },
+    { "id": "arcane_power", "name": "Arcane Power", "harmful": false, "duration": 12, "percent": { "spell_power": 0.25 },
+      "flat": { "damage_done": 0.1 }, "color": "#C090F0", "description": "25% more spell power and 10% more damage." },
+    { "id": "arcane_armor", "name": "Arcane Armour", "harmful": false, "duration": 30, "flat": { "armor": 15, "ward": 15 }, "color": "#9A7AC0",
+      "description": "+15 armour and +15 ward." },
+    { "id": "flame_blade", "name": "Flame Blade", "harmful": false, "duration": 10, "flat": { "damage_done": 0.2 }, "color": "#E06030",
+      "description": "Dealing 20% more damage." },
+    { "id": "fire_ward", "name": "Fire Ward", "harmful": false, "duration": 10, "absorb": 25, "absorb_coeff": 1.0, "color": "#F09050",
+      "description": "Absorbs damage." },
+    { "id": "frost_armor", "name": "Frost Armour", "harmful": false, "duration": 30, "percent": { "armor": 0.2 }, "flat": { "ward": 10 },
+      "color": "#C0E0F8", "description": "20% more armour and +10 ward." },
+    { "id": "mana_surge", "name": "Mana Surge", "harmful": false, "duration": 10, "percent": { "mana_regen": 1.0 }, "color": "#8090F0",
+      "description": "Mana coming back twice as fast." }
   ]
 }

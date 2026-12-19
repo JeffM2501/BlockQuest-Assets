@@ -68,6 +68,163 @@
         {"id": "nature_wind", "name": "Wild Wind", "row": 4, "ranks": 3, "description": "+1.5 stamina a second a rank.", "stats": {"stamina_regen": 1.5}},
         {"id": "nature_untiring", "name": "Untiring", "row": 5, "ranks": 1, "description": "+20 stamina.", "stats": {"max_stamina": 20}}
       ] }
+    ] },
+    { "class": "mage_fire", "branches": [
+      { "id": "fire_flame", "name": "Flame", "talents": [
+        {"id": "fire_kindling", "name": "Kindling", "row": 1, "ranks": 3, "description": "+2 spell power a rank.", "stats": {"spell_power": 2}},
+        {"id": "fire_quick_ignite", "name": "Quick Ignition", "row": 2, "ranks": 2, "description": "Ignite costs 15% less a rank.", "ability": "ignite", "cost": -0.15},
+        {"id": "fire_searing", "name": "Searing", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "fire_firestorm", "name": "Firestorm", "row": 4, "ranks": 2, "description": "Fire Storm hits 10% harder a rank (Pyromancers).", "ability": "fire_storm", "power": 0.1},
+        {"id": "fire_heart_of_flame", "name": "Heart of Flame", "row": 5, "ranks": 1, "description": "+8 spell power.", "stats": {"spell_power": 8}}
+      ] },
+      { "id": "fire_cinder", "name": "Cinder", "talents": [
+        {"id": "fire_fuel", "name": "Fuel", "row": 1, "ranks": 3, "description": "+10 mana a rank.", "stats": {"max_mana": 10}},
+        {"id": "fire_big_rocks", "name": "Big Rocks", "row": 2, "ranks": 2, "description": "Meteor hits 10% harder a rank.", "ability": "meteor", "power": 0.1},
+        {"id": "fire_falling_sky", "name": "Falling Sky", "row": 3, "ranks": 2, "description": "Meteor is ready 15% sooner a rank.", "ability": "meteor", "cooldown": -0.15},
+        {"id": "fire_bright_burst", "name": "Bright Burst", "row": 4, "ranks": 2, "description": "Flame Burst hits 15% harder a rank.", "ability": "flame_burst", "power": 0.15},
+        {"id": "fire_white_heat", "name": "White Heat", "row": 5, "ranks": 1, "description": "Combustion is ready 25% sooner (Pyromancers).", "ability": "combustion", "cooldown": -0.25}
+      ] },
+      { "id": "fire_hearth", "name": "Hearth", "talents": [
+        {"id": "fire_warm_blood", "name": "Warm Blood", "row": 1, "ranks": 3, "description": "+10 health a rank.", "stats": {"max_health": 10}},
+        {"id": "fire_ember_shield", "name": "Ember Shield", "row": 2, "ranks": 2, "description": "Mana Shield is ready 15% sooner a rank.", "ability": "mana_shield", "cooldown": -0.15},
+        {"id": "fire_slow_burn", "name": "Slow Burn", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "fire_blink_flame", "name": "Flame Step", "row": 4, "ranks": 2, "description": "Blink costs 20% less a rank.", "ability": "blink", "cost": -0.2},
+        {"id": "fire_phoenix", "name": "Phoenix Heart", "row": 5, "ranks": 1, "description": "+5 ward and +30 health.", "stats": {"ward": 5, "max_health": 30}}
+      ] },
+      { "id": "fire_frost", "name": "Frost (second school)", "exclusive": "second_school", "talents": [
+        {"id": "fire_frost_lesser1", "name": "Lesser Frost", "row": 1, "ranks": 2, "description": "Learn Frost Snap (a lesser frost spell) and +1 spell power a rank.", "grants": "frost_snap", "stats": {"spell_power": 1}},
+        {"id": "fire_frost_study", "name": "Frost Studies", "row": 2, "ranks": 3, "description": "+1 spell power a rank.", "stats": {"spell_power": 1}},
+        {"id": "fire_frost_lesser2", "name": "Further Frost", "row": 3, "ranks": 2, "description": "Learn Frost Armour and +10 mana a rank.", "grants": "frost_armor", "stats": {"max_mana": 10}},
+        {"id": "fire_frost_hone", "name": "Honed Frost Snap", "row": 4, "ranks": 2, "description": "Frost Snap hits 15% harder a rank.", "ability": "frost_snap", "power": 0.15},
+        {"id": "fire_frost_ease", "name": "Easy Frost Armour", "row": 5, "ranks": 1, "description": "Frost Armour is ready 25% sooner.", "ability": "frost_armor", "cooldown": -0.25}
+      ] },
+      { "id": "fire_arcana", "name": "Arcana (second school)", "exclusive": "second_school", "talents": [
+        {"id": "fire_arcana_lesser1", "name": "Lesser Arcana", "row": 1, "ranks": 2, "description": "Learn Arcane Spark (a lesser arcana spell) and +1 spell power a rank.", "grants": "arcane_spark", "stats": {"spell_power": 1}},
+        {"id": "fire_arcana_study", "name": "Arcana Studies", "row": 2, "ranks": 3, "description": "+1 spell power a rank.", "stats": {"spell_power": 1}},
+        {"id": "fire_arcana_lesser2", "name": "Further Arcana", "row": 3, "ranks": 2, "description": "Learn Mana Surge and +10 mana a rank.", "grants": "mana_surge", "stats": {"max_mana": 10}},
+        {"id": "fire_arcana_hone", "name": "Honed Arcane Spark", "row": 4, "ranks": 2, "description": "Arcane Spark hits 15% harder a rank.", "ability": "arcane_spark", "power": 0.15},
+        {"id": "fire_arcana_ease", "name": "Easy Mana Surge", "row": 5, "ranks": 1, "description": "Mana Surge is ready 25% sooner.", "ability": "mana_surge", "cooldown": -0.25}
+      ] }
+    ] },
+    { "class": "mage_frost", "branches": [
+      { "id": "frost_ice", "name": "Ice", "talents": [
+        {"id": "frost_cold_touch", "name": "Cold Touch", "row": 1, "ranks": 3, "description": "+2 spell power a rank.", "stats": {"spell_power": 2}},
+        {"id": "frost_sharp_lance", "name": "Sharp Lance", "row": 2, "ranks": 2, "description": "Ice Lance hits 10% harder a rank.", "ability": "ice_lance", "power": 0.1},
+        {"id": "frost_shatter", "name": "Shatter", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "frost_deep_winter", "name": "Deep Winter", "row": 4, "ranks": 2, "description": "Blizzard hits 10% harder a rank (Frostweavers).", "ability": "blizzard", "power": 0.1},
+        {"id": "frost_heart_of_ice", "name": "Heart of Ice", "row": 5, "ranks": 1, "description": "+8 spell power.", "stats": {"spell_power": 8}}
+      ] },
+      { "id": "frost_rime", "name": "Rime", "talents": [
+        {"id": "frost_thick_rime", "name": "Thick Rime", "row": 1, "ranks": 3, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "frost_quick_nova", "name": "Quick Nova", "row": 2, "ranks": 2, "description": "Frost Nova is ready 15% sooner a rank.", "ability": "frost_nova", "cooldown": -0.15},
+        {"id": "frost_hoarfrost", "name": "Hoarfrost", "row": 3, "ranks": 2, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "frost_cold_bolt", "name": "Cold Bolt", "row": 4, "ranks": 2, "description": "Frost Bolt costs 15% less a rank.", "ability": "frost_bolt", "cost": -0.15},
+        {"id": "frost_glacier", "name": "Glacier", "row": 5, "ranks": 1, "description": "Ice Block is ready 25% sooner (Frostweavers).", "ability": "ice_block", "cooldown": -0.25}
+      ] },
+      { "id": "frost_still", "name": "Stillness", "talents": [
+        {"id": "frost_calm", "name": "Calm", "row": 1, "ranks": 3, "description": "+10 mana a rank.", "stats": {"max_mana": 10}},
+        {"id": "frost_clear_mind", "name": "Clear Mind", "row": 2, "ranks": 2, "description": "Meditate is ready 15% sooner a rank.", "ability": "meditate", "cooldown": -0.15},
+        {"id": "frost_slow_thaw", "name": "Slow Thaw", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "frost_glass_shield", "name": "Glass Shield", "row": 4, "ranks": 2, "description": "Mana Shield is ready 15% sooner a rank.", "ability": "mana_shield", "cooldown": -0.15},
+        {"id": "frost_permafrost", "name": "Permafrost", "row": 5, "ranks": 1, "description": "+10 ward and +20 health.", "stats": {"ward": 10, "max_health": 20}}
+      ] },
+      { "id": "frost_fire", "name": "Fire (second school)", "exclusive": "second_school", "talents": [
+        {"id": "frost_fire_lesser1", "name": "Lesser Fire", "row": 1, "ranks": 2, "description": "Learn Scorch (a lesser fire spell) and +1 spell power a rank.", "grants": "scorch", "stats": {"spell_power": 1}},
+        {"id": "frost_fire_study", "name": "Fire Studies", "row": 2, "ranks": 3, "description": "+1 spell power a rank.", "stats": {"spell_power": 1}},
+        {"id": "frost_fire_lesser2", "name": "Further Fire", "row": 3, "ranks": 2, "description": "Learn Fire Ward and +10 mana a rank.", "grants": "fire_ward", "stats": {"max_mana": 10}},
+        {"id": "frost_fire_hone", "name": "Honed Scorch", "row": 4, "ranks": 2, "description": "Scorch hits 15% harder a rank.", "ability": "scorch", "power": 0.15},
+        {"id": "frost_fire_ease", "name": "Easy Fire Ward", "row": 5, "ranks": 1, "description": "Fire Ward is ready 25% sooner.", "ability": "fire_ward", "cooldown": -0.25}
+      ] },
+      { "id": "frost_arcana", "name": "Arcana (second school)", "exclusive": "second_school", "talents": [
+        {"id": "frost_arcana_lesser1", "name": "Lesser Arcana", "row": 1, "ranks": 2, "description": "Learn Arcane Spark (a lesser arcana spell) and +1 spell power a rank.", "grants": "arcane_spark", "stats": {"spell_power": 1}},
+        {"id": "frost_arcana_study", "name": "Arcana Studies", "row": 2, "ranks": 3, "description": "+1 spell power a rank.", "stats": {"spell_power": 1}},
+        {"id": "frost_arcana_lesser2", "name": "Further Arcana", "row": 3, "ranks": 2, "description": "Learn Mana Surge and +10 mana a rank.", "grants": "mana_surge", "stats": {"max_mana": 10}},
+        {"id": "frost_arcana_hone", "name": "Honed Arcane Spark", "row": 4, "ranks": 2, "description": "Arcane Spark hits 15% harder a rank.", "ability": "arcane_spark", "power": 0.15},
+        {"id": "frost_arcana_ease", "name": "Easy Mana Surge", "row": 5, "ranks": 1, "description": "Mana Surge is ready 25% sooner.", "ability": "mana_surge", "cooldown": -0.25}
+      ] }
+    ] },
+    { "class": "mage_arcana", "branches": [
+      { "id": "arcana_force", "name": "Force", "talents": [
+        {"id": "arcana_raw_power", "name": "Raw Power", "row": 1, "ranks": 3, "description": "+2 spell power a rank.", "stats": {"spell_power": 2}},
+        {"id": "arcana_heavy_bolt", "name": "Heavy Bolt", "row": 2, "ranks": 2, "description": "Arcane Bolt hits 10% harder a rank.", "ability": "arcane_bolt", "power": 0.1},
+        {"id": "arcana_focus", "name": "Focus", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "arcana_great_blast", "name": "Great Blast", "row": 4, "ranks": 2, "description": "Arcane Blast hits 10% harder a rank (Arcanists).", "ability": "arcane_blast", "power": 0.1},
+        {"id": "arcana_overflow", "name": "Overflow", "row": 5, "ranks": 1, "description": "+8 spell power.", "stats": {"spell_power": 8}}
+      ] },
+      { "id": "arcana_flow", "name": "Flow", "talents": [
+        {"id": "arcana_deep_well", "name": "Deep Well", "row": 1, "ranks": 3, "description": "+15 mana a rank.", "stats": {"max_mana": 15}},
+        {"id": "arcana_barrage_cost", "name": "Steady Barrage", "row": 2, "ranks": 2, "description": "Arcane Barrage costs 15% less a rank.", "ability": "arcane_barrage", "cost": -0.15},
+        {"id": "arcana_tides", "name": "Tides", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "arcana_long_echo", "name": "Long Echo", "row": 4, "ranks": 2, "description": "Spell Echo is ready 15% sooner a rank.", "ability": "spell_echo", "cooldown": -0.15},
+        {"id": "arcana_wellspring", "name": "Wellspring", "row": 5, "ranks": 1, "description": "Arcane Power is ready 25% sooner (Arcanists).", "ability": "arcane_power", "cooldown": -0.25}
+      ] },
+      { "id": "arcana_weave", "name": "Weave", "talents": [
+        {"id": "arcana_woven_skin", "name": "Woven Skin", "row": 1, "ranks": 3, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "arcana_far_blink", "name": "Short Hops", "row": 2, "ranks": 2, "description": "Blink is ready 15% sooner a rank.", "ability": "blink", "cooldown": -0.15},
+        {"id": "arcana_hardened", "name": "Hardened", "row": 3, "ranks": 2, "description": "+12 health a rank.", "stats": {"max_health": 12}},
+        {"id": "arcana_thick_shield", "name": "Thick Shield", "row": 4, "ranks": 2, "description": "Mana Shield costs 20% less a rank.", "ability": "mana_shield", "cost": -0.2},
+        {"id": "arcana_aegis", "name": "Aegis", "row": 5, "ranks": 1, "description": "+10 ward and +5 armour.", "stats": {"ward": 10, "armor": 5}}
+      ] },
+      { "id": "arcana_fire", "name": "Fire (second school)", "exclusive": "second_school", "talents": [
+        {"id": "arcana_fire_lesser1", "name": "Lesser Fire", "row": 1, "ranks": 2, "description": "Learn Scorch (a lesser fire spell) and +1 spell power a rank.", "grants": "scorch", "stats": {"spell_power": 1}},
+        {"id": "arcana_fire_study", "name": "Fire Studies", "row": 2, "ranks": 3, "description": "+1 spell power a rank.", "stats": {"spell_power": 1}},
+        {"id": "arcana_fire_lesser2", "name": "Further Fire", "row": 3, "ranks": 2, "description": "Learn Fire Ward and +10 mana a rank.", "grants": "fire_ward", "stats": {"max_mana": 10}},
+        {"id": "arcana_fire_hone", "name": "Honed Scorch", "row": 4, "ranks": 2, "description": "Scorch hits 15% harder a rank.", "ability": "scorch", "power": 0.15},
+        {"id": "arcana_fire_ease", "name": "Easy Fire Ward", "row": 5, "ranks": 1, "description": "Fire Ward is ready 25% sooner.", "ability": "fire_ward", "cooldown": -0.25}
+      ] },
+      { "id": "arcana_frost", "name": "Frost (second school)", "exclusive": "second_school", "talents": [
+        {"id": "arcana_frost_lesser1", "name": "Lesser Frost", "row": 1, "ranks": 2, "description": "Learn Frost Snap (a lesser frost spell) and +1 spell power a rank.", "grants": "frost_snap", "stats": {"spell_power": 1}},
+        {"id": "arcana_frost_study", "name": "Frost Studies", "row": 2, "ranks": 3, "description": "+1 spell power a rank.", "stats": {"spell_power": 1}},
+        {"id": "arcana_frost_lesser2", "name": "Further Frost", "row": 3, "ranks": 2, "description": "Learn Frost Armour and +10 mana a rank.", "grants": "frost_armor", "stats": {"max_mana": 10}},
+        {"id": "arcana_frost_hone", "name": "Honed Frost Snap", "row": 4, "ranks": 2, "description": "Frost Snap hits 15% harder a rank.", "ability": "frost_snap", "power": 0.15},
+        {"id": "arcana_frost_ease", "name": "Easy Frost Armour", "row": 5, "ranks": 1, "description": "Frost Armour is ready 25% sooner.", "ability": "frost_armor", "cooldown": -0.25}
+      ] }
+    ] },
+    { "class": "mage_might", "branches": [
+      { "id": "msword_edge", "name": "Edge", "talents": [
+        {"id": "msword_steel", "name": "Steel", "row": 1, "ranks": 3, "description": "+1 damage and +1 spell power a rank.", "stats": {"damage": 1, "spell_power": 1}},
+        {"id": "msword_spellstrike", "name": "Charged Strike", "row": 2, "ranks": 2, "description": "Spellstrike hits 10% harder a rank.", "ability": "spellstrike", "power": 0.1},
+        {"id": "msword_keen", "name": "Keen", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
+        {"id": "msword_nova", "name": "Wide Nova", "row": 4, "ranks": 2, "description": "Blade Nova hits 10% harder a rank (Spellswords).", "ability": "blade_nova", "power": 0.1},
+        {"id": "msword_bladesong", "name": "Bladesong", "row": 5, "ranks": 1, "description": "+4 damage and +4 spell power.", "stats": {"damage": 4, "spell_power": 4}}
+      ] },
+      { "id": "msword_mail", "name": "Mail", "talents": [
+        {"id": "msword_plate", "name": "Spellplate", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "msword_long_armour", "name": "Lasting Armour", "row": 2, "ranks": 2, "description": "Arcane Armour is ready 15% sooner a rank.", "ability": "arcane_armor", "cooldown": -0.15},
+        {"id": "msword_sturdy", "name": "Sturdy", "row": 3, "ranks": 3, "description": "+12 health a rank.", "stats": {"max_health": 12}},
+        {"id": "msword_shielded", "name": "Shielded", "row": 4, "ranks": 2, "description": "Mana Shield is ready 15% sooner a rank.", "ability": "mana_shield", "cooldown": -0.15},
+        {"id": "msword_bastion", "name": "Bastion", "row": 5, "ranks": 1, "description": "+8 armour and +8 ward.", "stats": {"armor": 8, "ward": 8}}
+      ] },
+      { "id": "msword_flame", "name": "Flame", "talents": [
+        {"id": "msword_spark", "name": "Spark", "row": 1, "ranks": 3, "description": "+10 mana a rank.", "stats": {"max_mana": 10}},
+        {"id": "msword_cheap_strike", "name": "Cheap Strike", "row": 2, "ranks": 2, "description": "Spellstrike costs 15% less a rank.", "ability": "spellstrike", "cost": -0.15},
+        {"id": "msword_quick", "name": "Quick Blade", "row": 3, "ranks": 2, "description": "3% faster attacks a rank.", "stats": {"attack_speed": 0.03}},
+        {"id": "msword_hot_blade", "name": "Hot Blade", "row": 4, "ranks": 2, "description": "Flame Blade is ready 15% sooner a rank (Spellswords).", "ability": "flame_blade", "cooldown": -0.15},
+        {"id": "msword_inferno", "name": "Inferno Edge", "row": 5, "ranks": 1, "description": "Flame Burst hits 30% harder.", "ability": "flame_burst", "power": 0.3}
+      ] }
+    ] },
+    { "class": "mage_discipline", "branches": [
+      { "id": "marcher_aim", "name": "Aim", "talents": [
+        {"id": "marcher_eye", "name": "Arcane Eye", "row": 1, "ranks": 3, "description": "+1% critical chance a rank.", "stats": {"crit_chance": 0.01}},
+        {"id": "marcher_arcane_shot", "name": "Sharp Shot", "row": 2, "ranks": 2, "description": "Arcane Shot hits 10% harder a rank.", "ability": "arcane_shot", "power": 0.1},
+        {"id": "marcher_steady", "name": "Steady", "row": 3, "ranks": 2, "description": "+2 spell power a rank.", "stats": {"spell_power": 2}},
+        {"id": "marcher_seeker", "name": "True Seeker", "row": 4, "ranks": 2, "description": "Seeker Arrow hits 10% harder a rank (Arcane Archers).", "ability": "seeker_arrow", "power": 0.1},
+        {"id": "marcher_deadeye", "name": "Deadeye", "row": 5, "ranks": 1, "description": "+3% critical chance and +4 spell power.", "stats": {"crit_chance": 0.03, "spell_power": 4}}
+      ] },
+      { "id": "marcher_frost", "name": "Frost", "talents": [
+        {"id": "marcher_cold_fletch", "name": "Cold Fletching", "row": 1, "ranks": 3, "description": "+2 spell power a rank.", "stats": {"spell_power": 2}},
+        {"id": "marcher_frost_arrow", "name": "Quick Frost", "row": 2, "ranks": 2, "description": "Frost Arrow is ready 15% sooner a rank.", "ability": "frost_arrow", "cooldown": -0.15},
+        {"id": "marcher_rime", "name": "Rime", "row": 3, "ranks": 2, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "marcher_starfall", "name": "Starfall", "row": 4, "ranks": 2, "description": "Starfall Arrows hit 10% harder a rank (Arcane Archers).", "ability": "starfall_arrows", "power": 0.1},
+        {"id": "marcher_winter_bow", "name": "Winter Bow", "row": 5, "ranks": 1, "description": "Frost Arrow hits 30% harder.", "ability": "frost_arrow", "power": 0.3}
+      ] },
+      { "id": "marcher_quiver", "name": "Quiver", "talents": [
+        {"id": "marcher_reserve", "name": "Reserve", "row": 1, "ranks": 3, "description": "+10 mana a rank.", "stats": {"max_mana": 10}},
+        {"id": "marcher_cheap_shot", "name": "Light Shot", "row": 2, "ranks": 2, "description": "Arcane Shot costs 15% less a rank.", "ability": "arcane_shot", "cost": -0.15},
+        {"id": "marcher_flow", "name": "Flow", "row": 3, "ranks": 2, "description": "+1 mana a second a rank.", "stats": {"mana_regen": 1}},
+        {"id": "marcher_draw", "name": "Hard Draw", "row": 4, "ranks": 2, "description": "Shoot hits 10% harder a rank.", "ability": "shoot", "power": 0.1},
+        {"id": "marcher_quickstep", "name": "Quickstep", "row": 5, "ranks": 1, "description": "Blink is ready 25% sooner.", "ability": "blink", "cooldown": -0.25}
+      ] }
     ] }
   ]
 }
