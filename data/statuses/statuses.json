@@ -56,6 +56,20 @@
       "percent": { "sprint_cost": -0.3 }, "color": "#D09050",
       "description": "30 more stamina, and sprinting costs 30% less." },
     { "id": "well_fed", "name": "Well Fed", "harmful": false, "duration": 600, "flat": { "max_health": 20, "mana_regen": 1 },
-      "color": "#D8B850", "description": "20 more health and faster mana while the meal lasts." }
+      "color": "#D8B850", "description": "20 more health and faster mana while the meal lasts." },
+
+    { "id": "hamstrung", "name": "Hamstrung", "duration": 4, "percent": { "move_speed": -0.5 }, "color": "#A87050",
+      "description": "Moving at half speed." },
+    { "id": "sundered", "name": "Sundered", "duration": 10, "percent": { "armor": -0.1 }, "stacking": "stack", "max_stacks": 3,
+      "color": "#B04030", "description": "10% less armour a stack (stacks 3 times)." },
+    { "id": "inner_calm", "name": "Inner Calm", "harmful": false, "duration": 10, "tick_interval": 2, "tick_power": 8, "tick_heals": true,
+      "flat": { "damage_taken": -0.2 }, "color": "#E0D0A0", "description": "Taking 20% less damage and healing every 2 seconds." },
+    { "id": "barkskin", "name": "Barkskin", "harmful": false, "duration": 12, "percent": { "armor": 0.3 }, "color": "#7A6A40",
+      "description": "30% more armour." },
+    { "id": "wild_mending", "name": "Wild Mending", "harmful": false, "duration": 12, "tick_interval": 2, "tick_power": 10, "tick_heals": true,
+      "color": "#70B050", "description": "Healing every 2 seconds." },
+    { "id": "pinned", "name": "Pinned", "duration": 2, "root": true, "color": "#6A8A40", "description": "Pinned in place by an arrow." },
+    { "id": "marked", "name": "Hunter's Mark", "duration": 15, "flat": { "damage_taken": 0.15 }, "color": "#C0A040",
+      "description": "Taking 15% more damage." }
   ]
 }

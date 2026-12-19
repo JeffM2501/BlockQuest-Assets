@@ -32,6 +32,36 @@
       "description": "Dart forward and run the enemy through, leaving it bleeding." },
     { "id": "endurance", "icon": "muscle-up", "name": "Endurance", "kind": "self", "resource": "none", "cooldown": 45,
       "self_statuses": ["endurance"], "color": "#D09050",
-      "description": "Dig deep: 30 more stamina and cheaper sprinting for 20 seconds." }
+      "description": "Dig deep: 30 more stamina and cheaper sprinting for 20 seconds." },
+    { "id": "hamstring", "icon": "broken-bone", "name": "Hamstring", "kind": "melee_arc", "resource": "stamina", "cost": 10, "cooldown": 8,
+      "range": 2.6, "arc": 70, "power": 4, "coeff": 0.5, "statuses": ["hamstrung"], "color": "#A87050",
+      "description": "Cut at the legs of the enemy in front of you: it moves at half speed for 4 seconds." },
+
+    { "id": "sunder", "icon": "cracked-shield", "name": "Sunder", "kind": "melee_arc", "resource": "stamina", "cost": 15, "cooldown": 4,
+      "range": 2.8, "arc": 80, "power": 6, "coeff": 0.8, "statuses": ["sundered"], "threat": 1.5, "color": "#B04030",
+      "description": "A blow that splits armour: 10% less armour for 10 seconds, stacking 3 times." },
+    { "id": "execute", "icon": "decapitation", "name": "Execute", "kind": "melee_arc", "resource": "stamina", "cost": 25, "cooldown": 10,
+      "range": 2.6, "arc": 60, "power": 10, "coeff": 1.0, "script": "assets:/scripts/abilities/execute.lua", "color": "#901818",
+      "description": "Finish it: three times the damage against an enemy below 30% health." },
+
+    { "id": "flurry", "icon": "dervish-swords", "name": "Flurry", "kind": "melee_arc", "resource": "stamina", "cost": 20, "cooldown": 10,
+      "range": 2.6, "arc": 90, "channel": 1.5, "tick_interval": 0.5, "power": 5, "coeff": 0.5, "color": "#D0A060",
+      "description": "A storm of blows: hit what's in front of you three times in a second and a half. Stand still while you do." },
+    { "id": "inner_calm", "icon": "aura", "name": "Inner Calm", "kind": "self", "resource": "none", "cooldown": 40,
+      "self_statuses": ["inner_calm"], "color": "#E0D0A0",
+      "description": "Breathe: take 20% less damage and heal a little every 2 seconds, for 10 seconds." },
+    { "id": "judgement", "icon": "gavel", "name": "Judgement", "kind": "melee_arc", "resource": "stamina", "cost": 20, "cooldown": 15,
+      "range": 2.8, "arc": 70, "power": 14, "coeff": 1.1, "statuses": ["stunned"], "threat": 2.0, "color": "#E8C860",
+      "description": "The Paladin's verdict: a heavy blow that stuns the enemy in front of you." },
+
+    { "id": "barkskin", "icon": "acorn", "name": "Barkskin", "kind": "self", "resource": "stamina", "cost": 15, "cooldown": 30,
+      "self_statuses": ["barkskin"], "color": "#7A6A40",
+      "description": "Skin like oak: 30% more armour for 12 seconds." },
+    { "id": "wild_mending", "icon": "sprout", "name": "Wild Mending", "kind": "self", "resource": "stamina", "cost": 20, "cooldown": 25,
+      "self_statuses": ["wild_mending"], "color": "#70B050",
+      "description": "The land knits your wounds: heal every 2 seconds for 12 seconds." },
+    { "id": "pinning_shot", "icon": "barbed-arrow", "name": "Pinning Shot", "kind": "projectile", "weapon": "bow", "resource": "stamina", "cost": 15,
+      "cooldown": 14, "range": 32, "speed": 50, "gravity": 6, "power": 8, "coeff": 0.8, "statuses": ["pinned"], "color": "#6A8A40",
+      "description": "An arrow through the foot: it pins what it hits in place for 2 seconds. Needs a bow." }
   ]
 }

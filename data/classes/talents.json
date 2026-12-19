@@ -22,6 +22,52 @@
         {"id": "might_whirling_steel", "name": "Whirling Steel", "row": 4, "ranks": 2, "description": "Whirlwind hits 10% harder a rank (Mercenaries).", "ability": "whirlwind", "power": 0.1},
         {"id": "might_bloodlust", "name": "Bloodlust", "row": 5, "ranks": 1, "description": "Rage is ready 25% sooner (Mercenaries).", "ability": "rage", "cooldown": -0.25}
       ] }
+    ] },
+    { "class": "fighter_discipline", "branches": [
+      { "id": "blade", "name": "Blade", "talents": [
+        {"id": "disc_keen_edge", "name": "Keen Edge", "row": 1, "ranks": 3, "description": "+1% critical chance a rank.", "stats": {"crit_chance": 0.01}},
+        {"id": "disc_deep_cuts", "name": "Deep Cuts", "row": 2, "ranks": 2, "description": "Lunge hits 10% harder a rank.", "ability": "lunge", "power": 0.1},
+        {"id": "disc_quick_hands", "name": "Quick Hands", "row": 3, "ranks": 2, "description": "3% faster attacks a rank.", "stats": {"attack_speed": 0.03}},
+        {"id": "disc_lunging", "name": "Lunging", "row": 4, "ranks": 2, "description": "Lunge is ready 15% sooner a rank.", "ability": "lunge", "cooldown": -0.15},
+        {"id": "disc_perfect_form", "name": "Perfect Form", "row": 5, "ranks": 1, "description": "+3% critical chance and +3 damage.", "stats": {"crit_chance": 0.03, "damage": 3}}
+      ] },
+      { "id": "poise", "name": "Poise", "talents": [
+        {"id": "disc_light_feet", "name": "Light Feet", "row": 1, "ranks": 3, "description": "Sprinting costs 5% less a rank.", "stats": {"sprint_cost": -0.05}},
+        {"id": "disc_counterstroke", "name": "Counterstroke", "row": 2, "ranks": 2, "description": "Riposte is ready 15% sooner a rank.", "ability": "riposte", "cooldown": -0.15},
+        {"id": "disc_steady_breath", "name": "Steady Breath", "row": 3, "ranks": 3, "description": "+1.5 stamina a second a rank.", "stats": {"stamina_regen": 1.5}},
+        {"id": "disc_iron_palm", "name": "Iron Palm", "row": 4, "ranks": 2, "description": "Flurry hits 10% harder a rank (Monks).", "ability": "flurry", "power": 0.1},
+        {"id": "disc_stillness", "name": "Stillness", "row": 5, "ranks": 1, "description": "Inner Calm is ready 25% sooner (Monks).", "ability": "inner_calm", "cooldown": -0.25}
+      ] },
+      { "id": "oath", "name": "Oath", "talents": [
+        {"id": "disc_devotion", "name": "Devotion", "row": 1, "ranks": 3, "description": "+10 health a rank.", "stats": {"max_health": 10}},
+        {"id": "disc_sworn_armour", "name": "Sworn Armour", "row": 2, "ranks": 2, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "disc_zeal", "name": "Zeal", "row": 3, "ranks": 2, "description": "+2 healing power a rank.", "stats": {"healing_power": 2}},
+        {"id": "disc_blessed_hands", "name": "Blessed Hands", "row": 4, "ranks": 2, "description": "Lay on Hands is ready 15% sooner a rank (Paladins).", "ability": "lay_on_hands", "cooldown": -0.15},
+        {"id": "disc_final_verdict", "name": "Final Verdict", "row": 5, "ranks": 1, "description": "Judgement hits 25% harder (Paladins).", "ability": "judgement", "power": 0.25}
+      ] }
+    ] },
+    { "class": "fighter_nature", "branches": [
+      { "id": "oak", "name": "Oak", "talents": [
+        {"id": "nature_thick_bark", "name": "Thick Bark", "row": 1, "ranks": 3, "description": "+2 armour a rank.", "stats": {"armor": 2}},
+        {"id": "nature_old_growth", "name": "Old Growth", "row": 2, "ranks": 2, "description": "Barkskin is ready 15% sooner a rank.", "ability": "barkskin", "cooldown": -0.15},
+        {"id": "nature_deep_roots", "name": "Deep Roots", "row": 3, "ranks": 3, "description": "+12 health a rank.", "stats": {"max_health": 12}},
+        {"id": "nature_green_blood", "name": "Green Blood", "row": 4, "ranks": 2, "description": "Wild Mending is ready 15% sooner a rank.", "ability": "wild_mending", "cooldown": -0.15},
+        {"id": "nature_oakheart", "name": "Oakheart", "row": 5, "ranks": 1, "description": "+8 armour and +30 health.", "stats": {"armor": 8, "max_health": 30}}
+      ] },
+      { "id": "hunt", "name": "Hunt", "talents": [
+        {"id": "nature_keen_eye", "name": "Keen Eye", "row": 1, "ranks": 3, "description": "+1% critical chance a rank.", "stats": {"crit_chance": 0.01}},
+        {"id": "nature_steady_aim", "name": "Steady Aim", "row": 2, "ranks": 2, "description": "Aimed Shot hits 10% harder a rank (Rangers).", "ability": "aimed_shot", "power": 0.1},
+        {"id": "nature_tracker", "name": "Tracker", "row": 3, "ranks": 2, "description": "Hunter's Mark is ready 15% sooner a rank (Rangers).", "ability": "hunters_mark", "cooldown": -0.15},
+        {"id": "nature_hard_draw", "name": "Hard Draw", "row": 4, "ranks": 2, "description": "Shoot hits 10% harder a rank.", "ability": "shoot", "power": 0.1},
+        {"id": "nature_apex", "name": "Apex Hunter", "row": 5, "ranks": 1, "description": "+4 damage and +2% critical chance.", "stats": {"damage": 4, "crit_chance": 0.02}}
+      ] },
+      { "id": "trail", "name": "Trail", "talents": [
+        {"id": "nature_pathfinder", "name": "Pathfinder", "row": 1, "ranks": 3, "description": "Climbing costs 5% less a rank.", "stats": {"climb_cost": -0.05}},
+        {"id": "nature_long_stride", "name": "Long Stride", "row": 2, "ranks": 2, "description": "Sprinting costs 5% less a rank.", "stats": {"sprint_cost": -0.05}},
+        {"id": "nature_crippling_cut", "name": "Crippling Cut", "row": 3, "ranks": 2, "description": "Hamstring costs 15% less a rank.", "ability": "hamstring", "cost": -0.15},
+        {"id": "nature_wind", "name": "Wild Wind", "row": 4, "ranks": 3, "description": "+1.5 stamina a second a rank.", "stats": {"stamina_regen": 1.5}},
+        {"id": "nature_untiring", "name": "Untiring", "row": 5, "ranks": 1, "description": "+20 stamina.", "stats": {"max_stamina": 20}}
+      ] }
     ] }
   ]
 }

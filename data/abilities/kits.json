@@ -1,0 +1,17 @@
+{
+  "abilities": [
+    { "id": "lay_on_hands", "icon": "hand-emblem", "name": "Lay on Hands", "kind": "targeted", "targets": "ally", "heals": true, "resource": "none",
+      "cooldown": 60, "range": 6, "power": 60, "coeff": 1.0, "color": "#F0E0A0",
+      "description": "Every Paladin's gift: a great heal for an ally close by (or yourself). Once a minute." },
+    { "id": "consecration", "icon": "sun-symbol", "name": "Consecration", "kind": "self_aoe", "resource": "none", "cooldown": 15,
+      "radius": 4, "damage_type": "magic", "power": 16, "coeff": 0.5, "threat": 1.5, "color": "#F0D070",
+      "description": "Holy light bursts from where you stand, burning every enemy within 4 m." },
+
+    { "id": "aimed_shot", "icon": "on-target", "name": "Aimed Shot", "kind": "projectile", "weapon": "bow", "resource": "stamina", "cost": 15,
+      "cooldown": 8, "cast_time": 1.5, "range": 40, "speed": 60, "gravity": 6, "power": 20, "coeff": 1.6, "color": "#5A8A3A",
+      "description": "Draw, breathe, loose: a slow shot that hits far harder than Shoot. Needs a bow." },
+    { "id": "hunters_mark", "icon": "targeted", "name": "Hunter's Mark", "kind": "targeted", "resource": "none", "cooldown": 12, "range": 30,
+      "statuses": ["marked"], "threat": 0.5, "color": "#C0A040",
+      "description": "Mark your quarry: it takes 15% more damage from everyone for 15 seconds." }
+  ]
+}
