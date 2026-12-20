@@ -13,6 +13,13 @@
     { "id": "crypt_elite",   "count": 3, "spread": 3.0,
       "entries": [ { "creature": "skeleton", "weight": 2 }, { "creature": "bone_mage", "weight": 1 }, { "creature": "grave_acolyte", "weight": 1 } ] },
     { "id": "crypt_boss",    "count": 1, "spread": 0.0, "entries": [ { "creature": "bone_warden" } ] },
-	{ "id": "gobo",    "count": 1, "spread": 0.0, "entries": [ { "creature": "gobo" } ] }
+	{ "id": "gobo",    "count": 1, "spread": 0.0, "entries": [ { "creature": "gobo" } ] },
+    { "id": "stronghold_guard", "count": [2, 3], "spread": 2.5,
+      "entries": [ { "creature": "stronghold_cutthroat", "weight": 3 }, { "creature": "stronghold_crossbowman", "weight": 2 } ] },
+    { "id": "stronghold_firebrands", "count": 2, "spread": 2.5,
+      "entries": [ { "creature": "stronghold_firebrand", "weight": 2 }, { "creature": "stronghold_crossbowman", "weight": 1 } ] },
+    { "id": "stronghold_elite", "count": 3, "spread": 3.0,
+      "entries": [ { "creature": "stronghold_brute", "weight": 1 }, { "creature": "stronghold_cutthroat", "weight": 2 }, { "creature": "stronghold_firebrand", "weight": 1 } ] },
+    { "id": "stronghold_boss", "count": 1, "spread": 0.0, "entries": [ { "creature": "bandit_lord" } ] }
   ]
 }

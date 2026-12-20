@@ -1,0 +1,17 @@
+{
+  "dungeons": [
+    { "id": "stronghold", "name": "The Bandit Stronghold", "level": 12, "max_players": 5,
+      "rooms": { "min": 7, "max": 9 }, "treasure_rooms": 1,
+      "pool": {
+        "entrance": ["stronghold_gate"],
+        "corridor": ["stronghold_passage", "stronghold_ramp", "stronghold_crossing"],
+        "combat":   ["stronghold_barracks", "stronghold_watch_hall", "stronghold_mess_hall"],
+        "treasure": ["stronghold_strongroom"],
+        "boss":     ["stronghold_lord_hall"]
+      },
+      "wall_block": "cobblestone", "chest_block": "stronghold_chest", "barrier_block": "barrier",
+      "boss": "bandit_lord",
+      "rewards": ["bandit_lord_spoils"],
+      "script": "assets:/scripts/dungeons/stronghold.lua" }
+  ]
+}

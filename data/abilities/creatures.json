@@ -25,6 +25,18 @@
       "description": "The Warden raises its blade and slams the ground where you stand. Move out of the red circle." },
     { "id": "bone_storm", "name": "Bone Storm", "kind": "ground_aoe", "global_cooldown": false, "range": 40, "radius": 3.0, "delay": 1.2,
       "power": 20, "color": "#E0D8C0",
-      "description": "Shards of bone rain down in circles around the arena." }
+      "description": "Shards of bone rain down in circles around the arena." },
+    { "id": "crossbow_bolt", "name": "Crossbow Bolt", "kind": "projectile", "global_cooldown": false, "cooldown": 2.6,
+      "range": 30, "speed": 45, "gravity": 6, "power": 20, "coeff": 0.0, "color": "#8A6A40",
+      "description": "The Stronghold's crossbowmen shoot heavy bolts (Stage 15, level 12)." },
+    { "id": "fire_flask", "name": "Fire Flask", "kind": "ground_aoe", "cooldown": 6, "range": 20, "radius": 2.5, "delay": 1.4,
+      "power": 16, "coeff": 1.0, "damage_type": "magic", "statuses": ["burning"], "color": "#E07030",
+      "description": "A firebrand lobs a flask of lamp oil where you stand. Step out of the circle." },
+    { "id": "lord_sweep", "name": "Lord's Sweep", "anim": "slam", "kind": "ground_aoe", "cooldown": 8, "range": 16, "radius": 3.0,
+      "delay": 1.3, "power": 34, "statuses": ["dazed"], "color": "#C04030",
+      "description": "Varrick swings his blade low around him. Move out of the red circle." },
+    { "id": "powder_keg", "name": "Powder Keg", "kind": "ground_aoe", "global_cooldown": false, "range": 40, "radius": 3.5,
+      "delay": 1.8, "power": 36, "statuses": ["dazed"], "color": "#E0A040",
+      "description": "Varrick hurls a lit keg of black powder. It goes off a moment later." }
   ]
 }

@@ -1492,6 +1492,35 @@
           0.0
         ]
       }
+    },
+    {
+      "id": 99,
+      "name": "stronghold_chest",
+      "debug_color": "#7A5A3A",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.75
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "loot": {
+        "table": "stronghold_chest",
+        "opened": "stronghold_chest_open",
+        "refill_seconds": 100000
+      }
+    },
+    {
+      "id": 100,
+      "name": "stronghold_chest_open",
+      "debug_color": "#4A3A2A",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.5
+      ],
+      "allow_partial": false,
+      "allow_ramp": false
     }
   ]
 }
