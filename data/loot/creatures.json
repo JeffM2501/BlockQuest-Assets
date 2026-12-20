@@ -110,6 +110,31 @@
         { "item": "amethyst_shard", "min": 1, "max": 2, "weight": 2 },
         { "item": "coal", "min": 2, "max": 3, "weight": 2 }
       ] },
+    { "id": "remote_drops", "rolls_min": 1, "rolls_max": 2, "gold": [20, 36],
+      "entries": [
+        { "item": "grave_iron_ingot", "min": 1, "max": 1, "weight": 4 },
+        { "item": "steel_ingot", "min": 1, "max": 2, "weight": 3 },
+        { "item": "amethyst_shard", "min": 1, "max": 2, "weight": 3 },
+        { "item": "ruby", "min": 1, "max": 1, "weight": 2 },
+        { "item": "sapphire", "min": 1, "max": 1, "weight": 2 },
+        { "item": "coal", "min": 2, "max": 3, "weight": 2 },
+        { "item": "vigilant_seal", "min": 1, "max": 1, "weight": 1 },
+        { "item": "magus_seal", "min": 1, "max": 1, "weight": 1 },
+        { "item": "devout_seal", "min": 1, "max": 1, "weight": 1 },
+        { "item": "shadow_seal", "min": 1, "max": 1, "weight": 1 }
+      ] },
+    { "id": "deep_drops", "rolls_min": 1, "rolls_max": 2, "gold": [26, 44],
+      "entries": [
+        { "item": "grave_iron_ingot", "min": 1, "max": 2, "weight": 5 },
+        { "item": "ruby", "min": 1, "max": 2, "weight": 3 },
+        { "item": "sapphire", "min": 1, "max": 2, "weight": 3 },
+        { "item": "bone_dust", "min": 1, "max": 3, "weight": 2 },
+        { "item": "coal", "min": 2, "max": 4, "weight": 3 },
+        { "item": "vigilant_seal", "min": 1, "max": 1, "weight": 1 },
+        { "item": "magus_seal", "min": 1, "max": 1, "weight": 1 },
+        { "item": "devout_seal", "min": 1, "max": 1, "weight": 1 },
+        { "item": "shadow_seal", "min": 1, "max": 1, "weight": 1 }
+      ] },
     { "id": "barrow_king_spoils", "rolls_min": 3, "rolls_max": 3, "gold": [140, 220],
       "entries": [
         { "item": "grave_iron_ingot", "min": 3, "max": 5, "weight": 4 },
