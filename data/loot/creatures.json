@@ -199,6 +199,22 @@
       "entries": [ { "item": "vigilant_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "magus_seal", "min": 1, "max": 2, "weight": 1 },
                    { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },
                    { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 } ] },
-    { "id": "forge_golem_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_forgeborn", "min": 1, "max": 1 } ] }
+    { "id": "forge_golem_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_forgeborn", "min": 1, "max": 1 } ] },
+    { "id": "greyjaw_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [54, 108],
+      "entries": [ {"item": "wolf_pelt", "min": 1, "max": 2, "weight": 6}, {"item": "raw_meat", "min": 1, "max": 2, "weight": 4}, {"item": "hide", "min": 1, "max": 1, "weight": 3}, {"item": "bone_dust", "min": 1, "max": 1, "weight": 1} ] },
+    { "id": "gutrot_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [66, 132],
+      "entries": [ {"item": "leather", "min": 1, "max": 2, "weight": 4}, {"item": "copper_ingot", "min": 1, "max": 2, "weight": 3}, {"item": "iron_ingot", "min": 1, "max": 1, "weight": 2}, {"item": "coal", "min": 1, "max": 3, "weight": 3}, {"item": "linen", "min": 1, "max": 2, "weight": 2} ] },
+    { "id": "sarnak_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [90, 180],
+      "entries": [ {"item": "sun_sigil", "min": 1, "max": 1, "weight": 5}, {"item": "steel_ingot", "min": 1, "max": 1, "weight": 2}, {"item": "linen", "min": 1, "max": 2, "weight": 3}, {"item": "ruby", "min": 1, "max": 1, "weight": 1}, {"item": "coal", "min": 1, "max": 3, "weight": 2} ] },
+    { "id": "hrimfang_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [102, 204],
+      "entries": [ {"item": "frost_pelt", "min": 1, "max": 1, "weight": 5}, {"item": "steel_ingot", "min": 1, "max": 1, "weight": 2}, {"item": "hide", "min": 1, "max": 2, "weight": 3}, {"item": "sapphire", "min": 1, "max": 1, "weight": 1}, {"item": "bone_dust", "min": 1, "max": 2, "weight": 2} ] },
+    { "id": "mordrane_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [126, 252],
+      "entries": [ {"item": "bone_dust", "min": 1, "max": 3, "weight": 4}, {"item": "steel_ingot", "min": 1, "max": 2, "weight": 3}, {"item": "sapphire", "min": 1, "max": 1, "weight": 1}, {"item": "amethyst_shard", "min": 1, "max": 2, "weight": 2} ] },
+    { "id": "vesk_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [138, 276],
+      "entries": [ {"item": "grave_iron_ingot", "min": 1, "max": 1, "weight": 4}, {"item": "steel_ingot", "min": 1, "max": 2, "weight": 3}, {"item": "amethyst_shard", "min": 1, "max": 2, "weight": 3}, {"item": "ruby", "min": 1, "max": 1, "weight": 2}, {"item": "sapphire", "min": 1, "max": 1, "weight": 2}, {"item": "coal", "min": 2, "max": 3, "weight": 2}, {"item": "vigilant_seal", "min": 1, "max": 1, "weight": 1}, {"item": "magus_seal", "min": 1, "max": 1, "weight": 1}, {"item": "devout_seal", "min": 1, "max": 1, "weight": 1}, {"item": "shadow_seal", "min": 1, "max": 1, "weight": 1} ] },
+    { "id": "grumhold_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [162, 324],
+      "entries": [ {"item": "grave_iron_ingot", "min": 1, "max": 2, "weight": 5}, {"item": "ruby", "min": 1, "max": 2, "weight": 3}, {"item": "sapphire", "min": 1, "max": 2, "weight": 3}, {"item": "bone_dust", "min": 1, "max": 3, "weight": 2}, {"item": "coal", "min": 2, "max": 4, "weight": 3}, {"item": "vigilant_seal", "min": 1, "max": 1, "weight": 1}, {"item": "magus_seal", "min": 1, "max": 1, "weight": 1}, {"item": "devout_seal", "min": 1, "max": 1, "weight": 1}, {"item": "shadow_seal", "min": 1, "max": 1, "weight": 1} ] },
+    { "id": "pale_matron_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [174, 348],
+      "entries": [ {"item": "grave_iron_ingot", "min": 1, "max": 1, "weight": 4}, {"item": "steel_ingot", "min": 1, "max": 2, "weight": 3}, {"item": "amethyst_shard", "min": 1, "max": 2, "weight": 3}, {"item": "ruby", "min": 1, "max": 1, "weight": 2}, {"item": "sapphire", "min": 1, "max": 1, "weight": 2}, {"item": "coal", "min": 2, "max": 3, "weight": 2}, {"item": "vigilant_seal", "min": 1, "max": 1, "weight": 1}, {"item": "magus_seal", "min": 1, "max": 1, "weight": 1}, {"item": "devout_seal", "min": 1, "max": 1, "weight": 1}, {"item": "shadow_seal", "min": 1, "max": 1, "weight": 1} ] }
   ]
 }

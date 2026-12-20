@@ -40,6 +40,14 @@
     { "id": "rimebound", "name": "Rimebound", "flat": { "spell_power": 6, "max_mana": 20 }, "heroic": true,
       "slots": ["weapon", "offhand", "helm", "ring", "amulet"] },
     { "id": "forgeborn", "name": "Forgeborn", "flat": { "armor": 5, "max_health": 30 }, "heroic": true,
-      "slots": ["offhand", "helm", "chest", "legs", "boots"] }
+      "slots": ["offhand", "helm", "chest", "legs", "boots"] },
+    {"id": "greyjaws", "name": "Greyjaw's", "flat": {"crit_chance": 0.02}, "percent": {"move_speed": 0.05}, "unique": true, "slots": ["ring"]},
+    {"id": "gutrots", "name": "Gutrot's", "flat": {"max_health": 25, "armor": 2}, "unique": true, "slots": ["amulet"]},
+    {"id": "sun_touched", "name": "Sun-Touched", "flat": {"spell_power": 5}, "percent": {"mana_regen": 0.15}, "unique": true, "slots": ["weapon"]},
+    {"id": "hrimfangs", "name": "Hrimfang's", "flat": {"damage": 3}, "percent": {"attack_speed": 0.05}, "unique": true, "slots": ["weapon"]},
+    {"id": "unburied", "name": "Unburied", "flat": {"armor": 4, "dot_resist": 0.08}, "unique": true, "slots": ["offhand"]},
+    {"id": "stormcallers", "name": "Stormcaller's", "flat": {"spell_power": 6, "crit_chance": 0.02}, "unique": true, "slots": ["amulet"]},
+    {"id": "stonebellys", "name": "Stonebelly's", "flat": {"max_health": 40, "armor": 3}, "unique": true, "slots": ["ring"]},
+    {"id": "pale_matrons", "name": "Pale Matron's", "flat": {"healing_power": 7, "max_mana": 25}, "unique": true, "slots": ["amulet"]}
   ]
 }
