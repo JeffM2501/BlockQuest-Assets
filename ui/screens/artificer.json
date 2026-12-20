@@ -14,6 +14,8 @@
       { "id": "art.slots", "type": "panel", "stack": "row", "spacing": 4 },
       { "type": "label", "font": "bold", "text": "Focus (one or two)" },
       { "id": "art.focus", "type": "panel", "stack": "column", "spacing": 3, "size": [520, 0] },
+      { "type": "label", "font": "bold", "text": "Set (for its seal, from level 20)" },
+      { "id": "art.sets", "type": "panel", "stack": "row", "spacing": 4 },
       { "id": "art.note", "type": "label", "style": "small", "text": "" },
       { "type": "panel", "stack": "row", "spacing": 8, "fill": "w", "children": [
         { "type": "spacer", "fill": "w" },

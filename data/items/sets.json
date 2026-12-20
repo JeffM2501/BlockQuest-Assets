@@ -1,0 +1,36 @@
+{
+  "sets": [
+    { "id": "vigilant", "name": "Vigilant", "affix": "vigilant", "seal": "vigilant_seal", "level": 20,
+      "bonuses": {
+        "2": { "flat": { "armor": 6 } },
+        "4": { "flat": { "dot_resist": 0.1 }, "percent": { "max_health": 0.1 } } } },
+    { "id": "magus", "name": "Magus", "affix": "magus", "seal": "magus_seal", "level": 20,
+      "bonuses": {
+        "2": { "flat": { "spell_power": 6 } },
+        "4": { "flat": { "crit_chance": 0.03 }, "percent": { "mana_regen": 0.25 } } } },
+    { "id": "devout", "name": "Devout", "affix": "devout", "seal": "devout_seal", "level": 20,
+      "bonuses": {
+        "2": { "flat": { "healing_power": 6 } },
+        "4": { "flat": { "max_health": 25 }, "percent": { "mana_regen": 0.2 } } } },
+    { "id": "shadow", "name": "Shadow", "affix": "shadow", "seal": "shadow_seal", "level": 20,
+      "bonuses": {
+        "2": { "flat": { "crit_chance": 0.04 } },
+        "4": { "percent": { "attack_speed": 0.08, "move_speed": 0.05 } } } }
+  ],
+  "affixes": [
+    { "id": "vigilant", "name": "of the Vigilant", "flat": { "armor": 2, "max_health": 10 },
+      "slots": ["offhand", "helm", "chest", "legs", "boots"] },
+    { "id": "magus", "name": "of the Magus", "flat": { "spell_power": 2, "max_mana": 10 },
+      "slots": ["weapon", "helm", "chest", "ring", "amulet"] },
+    { "id": "devout", "name": "of the Devout", "flat": { "healing_power": 3, "max_mana": 10 },
+      "slots": ["offhand", "helm", "chest", "legs", "amulet"] },
+    { "id": "shadow", "name": "of the Shadow", "flat": { "crit_chance": 0.01, "damage": 1 },
+      "slots": ["weapon", "helm", "chest", "legs", "boots", "ring"] }
+  ],
+  "items": [
+    { "id": "vigilant_seal", "icon": "eye-shield", "name": "Seal of the Vigilant", "category": "misc", "tags": ["magic"], "max_stack": 20, "value": 50, "color": "#8FA8C8" },
+    { "id": "magus_seal", "icon": "crystal-ball", "name": "Seal of the Magus", "category": "misc", "tags": ["magic"], "max_stack": 20, "value": 50, "color": "#9A7FD9" },
+    { "id": "devout_seal", "icon": "ankh", "name": "Seal of the Devout", "category": "misc", "tags": ["magic"], "max_stack": 20, "value": 50, "color": "#E8D58A" },
+    { "id": "shadow_seal", "icon": "hood", "name": "Seal of the Shadow", "category": "misc", "tags": ["magic"], "max_stack": 20, "value": 50, "color": "#5A5A6E" }
+  ]
+}
