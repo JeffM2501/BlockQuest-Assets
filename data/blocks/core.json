@@ -122,6 +122,8 @@
       "name": "leaves",
       "debug_color": "#3F7A2E",
       "tint_noise": 0.2,
+      "solid": false,
+      "render": "foliage",
       "allow_partial": false,
       "allow_ramp": false,
       "textures": {
@@ -290,6 +292,8 @@
       "name": "spruce_leaves",
       "debug_color": "#2F5A3A",
       "tint_noise": 0.15,
+      "solid": false,
+      "render": "foliage",
       "allow_partial": false,
       "allow_ramp": false,
       "textures": {
@@ -1579,6 +1583,132 @@
       ],
       "allow_partial": false,
       "allow_ramp": false
+    },
+    {
+      "id": 105,
+      "name": "beech_log",
+      "climbable": true,
+      "debug_color": "#8E7A60",
+      "tint_noise": 0.06,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "sides": "beech_log_side",
+        "top": "beech_log_top",
+        "bottom": "beech_log_top"
+      },
+      "gather": {
+        "skill": "woodcutting",
+        "xp": 6,
+        "drops": [
+          {
+            "item": "oak_log",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 3.0,
+        "tool": "axe",
+        "depleted": "stripped_log",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 106,
+      "name": "beech_leaves",
+      "debug_color": "#5C8F38",
+      "tint_noise": 0.2,
+      "solid": false,
+      "render": "foliage",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "beech_leaves"
+      }
+    },
+    {
+      "id": 107,
+      "name": "maple_log",
+      "climbable": true,
+      "debug_color": "#644432",
+      "tint_noise": 0.06,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "sides": "maple_log_side",
+        "top": "maple_log_top",
+        "bottom": "maple_log_top"
+      },
+      "gather": {
+        "skill": "woodcutting",
+        "xp": 8,
+        "drops": [
+          {
+            "item": "oak_log",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 3.0,
+        "tool": "axe",
+        "depleted": "stripped_log",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 108,
+      "name": "maple_leaves",
+      "debug_color": "#B85C2C",
+      "tint_noise": 0.22,
+      "solid": false,
+      "render": "foliage",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "maple_leaves"
+      }
+    },
+    {
+      "id": 109,
+      "name": "eucalyptus_log",
+      "climbable": true,
+      "debug_color": "#8A8270",
+      "tint_noise": 0.07,
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "sides": "eucalyptus_log_side",
+        "top": "eucalyptus_log_top",
+        "bottom": "eucalyptus_log_top"
+      },
+      "gather": {
+        "skill": "woodcutting",
+        "xp": 8,
+        "drops": [
+          {
+            "item": "pine_log",
+            "min": 1,
+            "max": 2
+          }
+        ],
+        "seconds": 3.0,
+        "tool": "axe",
+        "depleted": "stripped_log",
+        "regrow_seconds": 300
+      }
+    },
+    {
+      "id": 110,
+      "name": "eucalyptus_leaves",
+      "debug_color": "#5D8770",
+      "tint_noise": 0.18,
+      "solid": false,
+      "render": "foliage",
+      "allow_partial": false,
+      "allow_ramp": false,
+      "textures": {
+        "all": "eucalyptus_leaves"
+      }
     }
   ]
 }
