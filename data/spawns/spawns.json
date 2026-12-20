@@ -20,6 +20,20 @@
       "entries": [ { "creature": "stronghold_firebrand", "weight": 2 }, { "creature": "stronghold_crossbowman", "weight": 1 } ] },
     { "id": "stronghold_elite", "count": 3, "spread": 3.0,
       "entries": [ { "creature": "stronghold_brute", "weight": 1 }, { "creature": "stronghold_cutthroat", "weight": 2 }, { "creature": "stronghold_firebrand", "weight": 1 } ] },
-    { "id": "stronghold_boss", "count": 1, "spread": 0.0, "entries": [ { "creature": "bandit_lord" } ] }
+    { "id": "stronghold_boss", "count": 1, "spread": 0.0, "entries": [ { "creature": "bandit_lord" } ] },
+    { "id": "barrow_guard", "count": [2, 3], "spread": 2.5,
+      "entries": [ { "creature": "barrow_thrall", "weight": 3 }, { "creature": "barrow_bowman", "weight": 2 } ] },
+    { "id": "barrow_priests", "count": 2, "spread": 2.5,
+      "entries": [ { "creature": "rime_priest", "weight": 2 }, { "creature": "barrow_bowman", "weight": 1 } ] },
+    { "id": "barrow_elite", "count": 3, "spread": 3.0,
+      "entries": [ { "creature": "barrow_knight", "weight": 1 }, { "creature": "barrow_thrall", "weight": 2 }, { "creature": "rime_priest", "weight": 1 } ] },
+    { "id": "barrow_boss", "count": 1, "spread": 0.0, "entries": [ { "creature": "frost_wight" } ] },
+    { "id": "depths_guard", "count": [2, 3], "spread": 2.5,
+      "entries": [ { "creature": "deep_miner", "weight": 3 }, { "creature": "depths_crossbowman", "weight": 2 } ] },
+    { "id": "depths_priests", "count": 2, "spread": 2.5,
+      "entries": [ { "creature": "forge_priest", "weight": 2 }, { "creature": "depths_crossbowman", "weight": 1 } ] },
+    { "id": "depths_elite", "count": 3, "spread": 3.0,
+      "entries": [ { "creature": "iron_sentinel", "weight": 1 }, { "creature": "deep_miner", "weight": 2 }, { "creature": "forge_priest", "weight": 1 } ] },
+    { "id": "depths_boss", "count": 1, "spread": 0.0, "entries": [ { "creature": "forge_golem" } ] }
   ]
 }

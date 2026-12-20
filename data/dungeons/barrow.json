@@ -1,0 +1,17 @@
+{
+  "dungeons": [
+    { "id": "barrow", "name": "The Frozen Barrow", "level": 18, "max_players": 5,
+      "rooms": { "min": 7, "max": 9 }, "treasure_rooms": 1,
+      "pool": {
+        "entrance": ["barrow_tomb_door"],
+        "corridor": ["barrow_passage", "barrow_descent", "barrow_crossing"],
+        "combat":   ["barrow_burial_hall", "barrow_gallery", "barrow_shrine"],
+        "treasure": ["barrow_hoard"],
+        "boss":     ["barrow_throne"]
+      },
+      "wall_block": "slate", "chest_block": "barrow_chest", "barrier_block": "barrier",
+      "boss": "frost_wight",
+      "rewards": ["frost_wight_spoils"],
+      "script": "assets:/scripts/dungeons/barrow.lua" }
+  ]
+}

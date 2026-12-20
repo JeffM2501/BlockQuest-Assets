@@ -1,0 +1,17 @@
+{
+  "dungeons": [
+    { "id": "depths", "name": "The Dwarven Depths", "level": 24, "max_players": 5,
+      "rooms": { "min": 7, "max": 9 }, "treasure_rooms": 1,
+      "pool": {
+        "entrance": ["depths_gate"],
+        "corridor": ["depths_tunnel", "depths_shaft", "depths_crossing"],
+        "combat":   ["depths_workshop", "depths_foundry_gallery", "depths_hall"],
+        "treasure": ["depths_vault"],
+        "boss":     ["depths_forge"]
+      },
+      "wall_block": "basalt_bricks", "chest_block": "depths_chest", "barrier_block": "barrier",
+      "boss": "forge_golem",
+      "rewards": ["forge_golem_spoils"],
+      "script": "assets:/scripts/dungeons/depths.lua" }
+  ]
+}

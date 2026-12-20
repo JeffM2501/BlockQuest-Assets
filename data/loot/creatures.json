@@ -158,6 +158,27 @@
     { "id": "bandit_lord_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [90, 160],
       "entries": [ { "item": "steel_ingot", "min": 3, "max": 5, "weight": 4 }, { "item": "rune_steady", "min": 1, "max": 1, "weight": 2 },
                    { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 }, { "item": "ruby", "min": 1, "max": 2, "weight": 2 },
-                   { "item": "sapphire", "min": 1, "max": 2, "weight": 2 } ] }
+                   { "item": "sapphire", "min": 1, "max": 2, "weight": 2 } ] },
+    { "id": "barrow_trash", "rolls_min": 1, "rolls_max": 2, "gold": [14, 26],
+      "entries": [ { "item": "bone_dust", "min": 1, "max": 3, "weight": 4 }, { "item": "steel_ingot", "min": 1, "max": 2, "weight": 3 },
+                   { "item": "sapphire", "min": 1, "max": 1, "weight": 1 }, { "item": "amethyst_shard", "min": 1, "max": 2, "weight": 2 } ] },
+    { "id": "barrow_chest", "rolls_min": 3, "rolls_max": 4, "gold": [70, 130],
+      "entries": [ { "item": "grave_iron_ingot", "min": 2, "max": 3, "weight": 4 }, { "item": "steel_ingot", "min": 2, "max": 3, "weight": 3 },
+                   { "item": "sapphire", "min": 1, "max": 2, "weight": 2 }, { "item": "rune_steady", "min": 1, "max": 1, "weight": 1 },
+                   { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 } ] },
+    { "id": "frost_wight_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [140, 240],
+      "entries": [ { "item": "grave_iron_ingot", "min": 3, "max": 5, "weight": 4 }, { "item": "sapphire", "min": 2, "max": 3, "weight": 3 },
+                   { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 2 }, { "item": "rune_steady", "min": 1, "max": 1, "weight": 1 } ] },
+    { "id": "depths_trash", "rolls_min": 1, "rolls_max": 2, "gold": [20, 34],
+      "entries": [ { "item": "steel_ingot", "min": 1, "max": 2, "weight": 4 }, { "item": "coal", "min": 2, "max": 4, "weight": 3 },
+                   { "item": "ruby", "min": 1, "max": 1, "weight": 1 }, { "item": "iron_ingot", "min": 2, "max": 3, "weight": 2 } ] },
+    { "id": "depths_chest", "rolls_min": 3, "rolls_max": 4, "gold": [100, 180],
+      "entries": [ { "item": "steel_ingot", "min": 3, "max": 5, "weight": 4 }, { "item": "grave_iron_ingot", "min": 2, "max": 3, "weight": 3 },
+                   { "item": "ruby", "min": 1, "max": 2, "weight": 2 }, { "item": "sapphire", "min": 1, "max": 2, "weight": 2 },
+                   { "item": "rune_swift", "min": 1, "max": 1, "weight": 1 } ] },
+    { "id": "forge_golem_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [200, 320],
+      "entries": [ { "item": "steel_ingot", "min": 4, "max": 6, "weight": 4 }, { "item": "grave_iron_ingot", "min": 3, "max": 5, "weight": 3 },
+                   { "item": "ruby", "min": 2, "max": 3, "weight": 3 }, { "item": "rune_swift", "min": 1, "max": 1, "weight": 1 },
+                   { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 } ] }
   ]
 }

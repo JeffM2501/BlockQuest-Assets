@@ -1521,6 +1521,64 @@
       ],
       "allow_partial": false,
       "allow_ramp": false
+    },
+    {
+      "id": 101,
+      "name": "barrow_chest",
+      "debug_color": "#6A7A8A",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.75
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "loot": {
+        "table": "barrow_chest",
+        "opened": "barrow_chest_open",
+        "refill_seconds": 100000
+      }
+    },
+    {
+      "id": 102,
+      "name": "barrow_chest_open",
+      "debug_color": "#3A4650",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.5
+      ],
+      "allow_partial": false,
+      "allow_ramp": false
+    },
+    {
+      "id": 103,
+      "name": "depths_chest",
+      "debug_color": "#6A5A4A",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.75
+      ],
+      "allow_partial": false,
+      "allow_ramp": false,
+      "loot": {
+        "table": "depths_chest",
+        "opened": "depths_chest_open",
+        "refill_seconds": 100000
+      }
+    },
+    {
+      "id": 104,
+      "name": "depths_chest_open",
+      "debug_color": "#3A3028",
+      "render": "post",
+      "post_size": [
+        0.85,
+        0.5
+      ],
+      "allow_partial": false,
+      "allow_ramp": false
     }
   ]
 }
