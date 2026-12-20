@@ -30,6 +30,8 @@
     { "id": "sages", "name": "Sage's", "flat": { "spell_power": 4 },
       "slots": ["weapon", "offhand", "helm", "ring", "amulet"] },
     { "id": "wellspring", "name": "Wellspring", "percent": { "mana_regen": 0.25 },
-      "slots": ["helm", "chest", "ring", "amulet"] }
+      "slots": ["helm", "chest", "ring", "amulet"] },
+    { "id": "fortitude", "name": "of Fortitude", "flat": { "dot_resist": 0.1 },
+      "slots": ["offhand", "helm", "chest", "legs", "boots"] }
   ]
 }

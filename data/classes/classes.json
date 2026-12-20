@@ -184,7 +184,7 @@
       "abilities": [ { "level": 20, "ability": "aimed_shot" }, { "level": 24, "ability": "hunters_mark" } ] },
     { "id": "paladin_core", "name": "Paladin",
       "description": "What every Paladin shares, whichever class it came from.",
-      "stats": { "max_health": 40, "armor": 10 }, "per_level": { "max_health": 2 },
+      "stats": { "max_health": 40, "armor": 10, "dot_resist": 0.25 }, "per_level": { "max_health": 2 },
       "abilities": [ { "level": 20, "ability": "lay_on_hands" }, { "level": 24, "ability": "consecration" } ] }
   ]
 }

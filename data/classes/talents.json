@@ -11,7 +11,7 @@
       { "id": "iron", "name": "Iron", "talents": [
         {"id": "might_thick_skin", "name": "Thick Skin", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
         {"id": "might_shield_training", "name": "Shield Training", "row": 2, "ranks": 2, "description": "Blocks stop 5% more a rank.", "stats": {"block_power": 0.05}},
-        {"id": "might_hardy", "name": "Hardy", "row": 3, "ranks": 3, "description": "+15 health a rank.", "stats": {"max_health": 15}},
+        {"id": "might_hardy", "name": "Hardy", "row": 3, "ranks": 3, "description": "+15 health a rank, and bleeds, poisons and burns run out 5% sooner.", "stats": {"max_health": 15, "dot_resist": 0.05}},
         {"id": "might_bash_master", "name": "Bash Master", "row": 4, "ranks": 2, "description": "Shield Bash is ready 15% sooner a rank.", "ability": "shield_bash", "cooldown": -0.15},
         {"id": "might_unbreakable", "name": "Unbreakable", "row": 5, "ranks": 1, "description": "+10 armour and +40 health.", "stats": {"armor": 10, "max_health": 40}}
       ] },
@@ -237,7 +237,7 @@
       { "id": "light_ward", "name": "Ward", "talents": [
         {"id": "light_sturdy_faith", "name": "Sturdy Faith", "row": 1, "ranks": 3, "description": "+3 ward a rank.", "stats": {"ward": 3}},
         {"id": "light_quick_shield", "name": "Quick Shield", "row": 2, "ranks": 2, "description": "Holy Shield is ready 15% sooner a rank.", "ability": "holy_shield", "cooldown": -0.15},
-        {"id": "light_bulwark", "name": "Bulwark", "row": 3, "ranks": 2, "description": "+3 armour a rank.", "stats": {"armor": 3}},
+        {"id": "light_bulwark", "name": "Bulwark", "row": 3, "ranks": 2, "description": "+3 armour a rank, and bleeds, poisons and burns run out 10% sooner.", "stats": {"armor": 3, "dot_resist": 0.1}},
         {"id": "light_wide_ward", "name": "Wide Ward", "row": 4, "ranks": 2, "description": "Spirit Ward is ready 15% sooner a rank (Divine Paladins).", "ability": "spirit_ward", "cooldown": -0.15},
         {"id": "light_haven", "name": "Haven", "row": 5, "ranks": 1, "description": "Sanctuary is ready 25% sooner.", "ability": "sanctuary", "cooldown": -0.25}
       ] },
@@ -323,7 +323,7 @@
         {"id": "wilds_bark", "name": "Bark Hide", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
         {"id": "wilds_tangle", "name": "Tangle", "row": 2, "ranks": 2, "description": "Snare Trap is ready 15% sooner a rank.", "ability": "snare_trap", "cooldown": -0.15},
         {"id": "wilds_roots", "name": "Deep Roots", "row": 3, "ranks": 2, "description": "+15 health a rank.", "stats": {"max_health": 15}},
-        {"id": "wilds_antidote", "name": "Antidote", "row": 4, "ranks": 2, "description": "+3 ward a rank.", "stats": {"ward": 3}},
+        {"id": "wilds_antidote", "name": "Antidote", "row": 4, "ranks": 2, "description": "Bleeds, poisons and burns run out 10% sooner a rank.", "stats": {"dot_resist": 0.1}},
         {"id": "wilds_old_growth", "name": "Old Growth", "row": 5, "ranks": 1, "description": "+8 armour and +30 health.", "stats": {"armor": 8, "max_health": 30}}
       ] },
       { "id": "wilds_thorn", "name": "Thorn", "talents": [
