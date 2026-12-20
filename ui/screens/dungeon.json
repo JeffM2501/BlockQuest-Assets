@@ -2,10 +2,11 @@
   "name": "dungeon",
   "layer": 1,
   "root": { "type": "panel", "children": [
-    { "id": "dg.portal", "type": "panel", "style": "portal", "anchor": "top", "offset": [0, 230], "visible": false, "pass_through": true,
+    { "id": "dg.portal", "type": "panel", "style": "portal", "anchor": "top", "offset": [0, 230], "visible": false,
       "children": [ { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
         { "type": "icon", "icon": "portal", "color": "#B79CFF" },
-        { "id": "dg.portal.text", "type": "label", "color": "#F0E6FF", "text": "" } ] } ] },
+        { "id": "dg.portal.text", "type": "label", "color": "#F0E6FF", "text": "" },
+        { "id": "dg.portal.heroic", "type": "button", "style": "button", "text": "Heroic", "visible": false } ] } ] },
     { "id": "dg.banner", "type": "label", "font": "banner", "anchor": "top", "offset": [0, 170], "color": "#E6DCFF", "visible": false, "pass_through": true },
     { "id": "dg.tag", "type": "panel", "style": "hud", "anchor": "top_right", "offset": [-12, 262], "visible": false,
       "children": [ { "type": "panel", "stack": "column", "spacing": 4, "align": "center", "children": [

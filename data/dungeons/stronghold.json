@@ -12,6 +12,7 @@
       "wall_block": "cobblestone", "chest_block": "stronghold_chest", "barrier_block": "barrier",
       "boss": "bandit_lord",
       "rewards": ["bandit_lord_spoils"],
+      "heroic_rewards": ["bandit_lord_heroic", "bandit_lord_heroic_rune"],
       "script": "assets:/scripts/dungeons/stronghold.lua" }
   ]
 }

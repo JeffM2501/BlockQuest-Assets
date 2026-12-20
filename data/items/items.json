@@ -30,6 +30,10 @@
     { "id": "rune_steady", "icon": "rune-stone",     "name": "Rune of Steadiness", "category": "rune", "affix": "steady",     "max_stack": 16, "color": "#C2C2C2" },
     { "id": "rune_lifedrinker", "icon": "rune-stone", "name": "Lifedrinker Rune",  "category": "rune", "affix": "lifedrinker", "max_stack": 16, "color": "#B03050", "value": 150 },
     { "id": "rune_woodsman", "icon": "rune-stone",   "name": "Woodsman's Rune",    "category": "rune", "affix": "woodsman",   "max_stack": 16, "color": "#5FA04A" },
+    { "id": "rune_gravewardens", "icon": "rune-stone", "name": "Gravewarden's Rune", "category": "rune", "affix": "gravewardens", "max_stack": 16, "color": "#C8D8B0", "value": 400 },
+    { "id": "rune_varricks", "icon": "rune-stone",   "name": "Varrick's Rune",     "category": "rune", "affix": "varricks",   "max_stack": 16, "color": "#C87830", "value": 400 },
+    { "id": "rune_rimebound", "icon": "rune-stone",  "name": "Rimebound Rune",     "category": "rune", "affix": "rimebound",  "max_stack": 16, "color": "#90C8F0", "value": 400 },
+    { "id": "rune_forgeborn", "icon": "rune-stone",  "name": "Forgeborn Rune",     "category": "rune", "affix": "forgeborn",  "max_stack": 16, "color": "#E07030", "value": 400 },
 
     { "id": "workbench", "icon": "hammer",    "name": "Workbench",    "category": "prop", "place_block": "workbench", "max_stack": 4, "color": "#9C7748" },
     { "id": "forge", "icon": "forging",        "name": "Forge",        "category": "prop", "place_block": "forge",     "max_stack": 4, "color": "#5E5B57" },

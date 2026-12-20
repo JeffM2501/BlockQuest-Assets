@@ -179,6 +179,26 @@
     { "id": "forge_golem_spoils", "rolls_min": 2, "rolls_max": 3, "gold": [200, 320],
       "entries": [ { "item": "steel_ingot", "min": 4, "max": 6, "weight": 4 }, { "item": "grave_iron_ingot", "min": 3, "max": 5, "weight": 3 },
                    { "item": "ruby", "min": 2, "max": 3, "weight": 3 }, { "item": "rune_swift", "min": 1, "max": 1, "weight": 1 },
-                   { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 } ] }
+                   { "item": "rune_lifedrinker", "min": 1, "max": 1, "weight": 1 } ] },
+    { "id": "bone_warden_heroic", "rolls_min": 3, "rolls_max": 3, "gold": [300, 450],
+      "entries": [ { "item": "vigilant_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "magus_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 } ] },
+    { "id": "bone_warden_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_gravewardens", "min": 1, "max": 1 } ] },
+    { "id": "bandit_lord_heroic", "rolls_min": 3, "rolls_max": 3, "gold": [300, 450],
+      "entries": [ { "item": "vigilant_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "magus_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 } ] },
+    { "id": "bandit_lord_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_varricks", "min": 1, "max": 1 } ] },
+    { "id": "frost_wight_heroic", "rolls_min": 3, "rolls_max": 3, "gold": [300, 450],
+      "entries": [ { "item": "vigilant_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "magus_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 } ] },
+    { "id": "frost_wight_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_rimebound", "min": 1, "max": 1 } ] },
+    { "id": "forge_golem_heroic", "rolls_min": 3, "rolls_max": 3, "gold": [300, 450],
+      "entries": [ { "item": "vigilant_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "magus_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },
+                   { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 } ] },
+    { "id": "forge_golem_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_forgeborn", "min": 1, "max": 1 } ] }
   ]
 }

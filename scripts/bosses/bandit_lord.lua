@@ -4,7 +4,8 @@
 --   other two.
 --   Phase 3 (below 33%): enrages, calls the guard again, and hurls a Powder Keg at each player
 --   every 6 seconds.
--- Hooks get ctx = { creature, id, phase, health (0..1), target / source / killer }.
+--   Heroic (Stage 15): the kegs start in phase 2, one at each player every 8 seconds.
+-- Hooks get ctx = { creature, id, phase, health (0..1), heroic, target / source / killer }.
 -- State is kept per Lord (one script serves every instance).
 
 local state = {}
@@ -35,6 +36,7 @@ return {
       bq.setPhase(id, 2)
       bq.say(id, "Guards! To me!")
       callGuard(id)
+      st.keg = bq.now() + 2
     elseif phase == 2 and ctx.health < 0.33 then
       bq.setPhase(id, 3)
       bq.say(id, "Bring the powder! Blow them out of my hall!")
@@ -42,8 +44,9 @@ return {
       callGuard(id)
       st.keg = bq.now() + 2
     end
-    if bq.getPhase(id) == 3 and bq.now() >= st.keg then
-      st.keg = bq.now() + 6
+    phase = bq.getPhase(id)
+    if (phase == 3 or (ctx.heroic and phase == 2)) and bq.now() >= st.keg then
+      st.keg = bq.now() + (phase == 3 and 6 or 8)
       for _, p in ipairs(bq.playersNear(id, 30)) do
         local e = bq.entity(p)
         if e then bq.telegraph(id, "powder_keg", e.x, e.y, e.z) end

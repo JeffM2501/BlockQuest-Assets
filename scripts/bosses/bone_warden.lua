@@ -3,7 +3,8 @@
 --   Phase 2 (below 66% health): calls skeleton archers to the four pillars.
 --   Phase 3 (below 33%): enrages, raises Bone Aegis (85% less damage) while its archers live, and
 --   rains Bone Storm circles on everyone every few seconds.
--- Hooks get ctx = { creature, id, phase, health (0..1), target / source / killer }.
+--   Heroic (Stage 15): the Bone Storm starts in phase 2, one circle at each player every 7 seconds.
+-- Hooks get ctx = { creature, id, phase, health (0..1), heroic, target / source / killer }.
 -- State is kept per Warden (one script serves every instance).
 
 local state = {}
@@ -33,6 +34,7 @@ return {
       bq.setPhase(id, 2)
       bq.say(id, "Rise, my archers!")
       summonArchers(id)
+      st.storm = bq.now() + 2
     elseif phase == 2 and ctx.health < 0.33 then
       bq.setPhase(id, 3)
       bq.say(id, "Enough! The storm takes you all!")
@@ -40,6 +42,13 @@ return {
       bq.applyStatus(id, "bone_aegis", id)
       summonArchers(id)
       st.storm = bq.now() + 2
+    end
+    if ctx.heroic and bq.getPhase(id) == 2 and bq.now() >= st.storm then
+      st.storm = bq.now() + 7
+      for _, p in ipairs(bq.playersNear(id, 30)) do
+        local e = bq.entity(p)
+        if e then bq.telegraph(id, "bone_storm", e.x, e.y, e.z) end
+      end
     end
     if bq.getPhase(id) == 3 then
       -- The aegis holds only while archers stand.

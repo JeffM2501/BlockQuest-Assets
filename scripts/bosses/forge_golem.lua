@@ -4,7 +4,8 @@
 --   6 seconds (it burns).
 --   Phase 3 (below 33%): enrages, calls an Iron Sentinel at two pillars, and the floor runs molten
 --   every 4 seconds, two pools at each player.
--- Hooks get ctx = { creature, id, phase, health (0..1), target / source / killer }.
+--   Heroic (Stage 15): the floor runs molten from the pull, every 8 seconds.
+-- Hooks get ctx = { creature, id, phase, health (0..1), heroic, target / source / killer }.
 -- State is kept per Golem (one script serves every instance).
 
 local state = {}
@@ -16,7 +17,7 @@ end
 
 return {
   onAggro = function(ctx)
-    state[ctx.creature] = { molten = 0 }
+    state[ctx.creature] = { molten = bq.now() + 3 }
     bq.setPhase(ctx.creature, 1)
     bq.say(ctx.creature, "INTRUDERS IN THE FORGE.")
   end,
@@ -38,8 +39,8 @@ return {
       st.molten = bq.now() + 2
     end
     phase = bq.getPhase(id)
-    if phase >= 2 and bq.now() >= st.molten then
-      st.molten = bq.now() + (phase == 3 and 4 or 6)
+    if (phase >= 2 or ctx.heroic) and bq.now() >= st.molten then
+      st.molten = bq.now() + (phase == 3 and 4 or phase == 2 and 6 or 8)
       for _, p in ipairs(bq.playersNear(id, 30)) do
         local e = bq.entity(p)
         if e then

@@ -4,7 +4,8 @@
 --   shatters: a circle where it fell, 0.8 s to step off.
 --   Phase 3 (below 33%): enrages, raises the shards again, and freezes the floor under each player
 --   every 5 seconds (Frozen Floor holds you in place).
--- Hooks get ctx = { creature, id, phase, health (0..1), target / source / killer }.
+--   Heroic (Stage 15): the floor freezes from phase 2, every 7 seconds.
+-- Hooks get ctx = { creature, id, phase, health (0..1), heroic, target / source / killer }.
 -- State is kept per Wight (one script serves every instance).
 
 local state = {}
@@ -51,6 +52,7 @@ return {
       bq.setPhase(id, 2)
       bq.say(id, "Shards of the barrow, rise!")
       raiseShards(id)
+      st.floor = bq.now() + 2
     elseif phase == 2 and ctx.health < 0.33 then
       bq.setPhase(id, 3)
       bq.say(id, "Freeze where you stand!")
@@ -59,8 +61,9 @@ return {
       st.floor = bq.now() + 2
     end
     watchShards(id, st)
-    if bq.getPhase(id) == 3 and bq.now() >= st.floor then
-      st.floor = bq.now() + 5
+    phase = bq.getPhase(id)
+    if (phase == 3 or (ctx.heroic and phase == 2)) and bq.now() >= st.floor then
+      st.floor = bq.now() + (phase == 3 and 5 or 7)
       for _, p in ipairs(bq.playersNear(id, 30)) do
         local e = bq.entity(p)
         if e then bq.telegraph(id, "frozen_floor", e.x, e.y, e.z) end

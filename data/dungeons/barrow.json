@@ -12,6 +12,7 @@
       "wall_block": "slate", "chest_block": "barrow_chest", "barrier_block": "barrier",
       "boss": "frost_wight",
       "rewards": ["frost_wight_spoils"],
+      "heroic_rewards": ["frost_wight_heroic", "frost_wight_heroic_rune"],
       "script": "assets:/scripts/dungeons/barrow.lua" }
   ]
 }

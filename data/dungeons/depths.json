@@ -12,6 +12,7 @@
       "wall_block": "basalt_bricks", "chest_block": "depths_chest", "barrier_block": "barrier",
       "boss": "forge_golem",
       "rewards": ["forge_golem_spoils"],
+      "heroic_rewards": ["forge_golem_heroic", "forge_golem_heroic_rune"],
       "script": "assets:/scripts/dungeons/depths.lua" }
   ]
 }
