@@ -4,7 +4,13 @@
       "name": "plains", "climate": [0.25, 0.0], "map_color": "#8DBF5A",
       "base_height": 2, "roll_amp": 5, "detail_amp": 1.2, "ridge_amp": 0,
       "surface": "grass", "subsurface": "dirt", "subsurface_depth": 3,
-      "tree_density": 0.002, "lake_weight": 1.2, "stream_weight": 1.0,
+      "tree_density": 0.004,
+      "trees": [
+        { "style": "oak", "log": "log", "leaves": "leaves", "weight": 3, "height": [4, 6] },
+        { "style": "maple", "log": "maple_log", "leaves": "maple_leaves", "weight": 1, "height": [5, 7] },
+        { "style": "beech", "log": "beech_log", "leaves": "beech_leaves", "weight": 1, "height": [6, 8] }
+      ],
+      "lake_weight": 1.2, "stream_weight": 1.0,
       "neighbors": [],
       "stream_width": 1.6, "stream_depth": 2, "stream_max_length": 400,
       "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
@@ -26,7 +32,14 @@
       "name": "forest", "climate": [0.05, 0.55], "map_color": "#3F7F3A",
       "base_height": 4, "roll_amp": 8, "detail_amp": 2.0, "ridge_amp": 0,
       "surface": "grass", "subsurface": "dirt", "subsurface_depth": 3,
-      "tree_density": 0.025, "lake_weight": 1.3, "stream_weight": 1.2,
+      "tree_density": 0.045,
+      "trees": [
+        { "style": "oak", "log": "log", "leaves": "leaves", "weight": 3, "height": [4, 7] },
+        { "style": "maple", "log": "maple_log", "leaves": "maple_leaves", "weight": 2, "height": [5, 8] },
+        { "style": "beech", "log": "beech_log", "leaves": "beech_leaves", "weight": 2, "height": [6, 9] },
+        { "style": "pine", "log": "pine_log", "leaves": "spruce_leaves", "weight": 1, "height": [7, 11] }
+      ],
+      "lake_weight": 1.3, "stream_weight": 1.2,
       "neighbors": [],
       "stream_depth": 2,
       "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
@@ -48,7 +61,14 @@
       "name": "hills", "climate": [-0.3, 0.15], "map_color": "#7FA35A",
       "base_height": 8, "roll_amp": 18, "detail_amp": 3.0, "ridge_amp": 0,
       "surface": "grass", "subsurface": "dirt", "subsurface_depth": 2,
-      "tree_density": 0.006, "lake_weight": 0.8, "stream_weight": 1.4,
+      "tree_density": 0.015,
+      "trees": [
+        { "style": "pine", "log": "pine_log", "leaves": "spruce_leaves", "weight": 2, "height": [7, 10] },
+        { "style": "oak", "log": "log", "leaves": "leaves", "weight": 2, "height": [4, 6] },
+        { "style": "beech", "log": "beech_log", "leaves": "beech_leaves", "weight": 1, "height": [6, 8] },
+        { "style": "eucalyptus", "log": "eucalyptus_log", "leaves": "eucalyptus_leaves", "weight": 1, "height": [8, 12] }
+      ],
+      "lake_weight": 0.8, "stream_weight": 1.4,
       "neighbors": [],
       "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
       "mobs": { "density": 1.0,
@@ -71,7 +91,12 @@
       "name": "desert", "climate": [0.75, -0.55], "map_color": "#E2CC8C",
       "base_height": 1, "roll_amp": 6, "detail_amp": 1.5, "ridge_amp": 0,
       "surface": "sand", "subsurface": "sandstone", "subsurface_depth": 4,
-      "tree_density": 0, "lake_weight": 0, "stream_weight": 0,
+      "tree_density": 0.0012,
+      "trees": [
+        { "style": "scrub", "log": "log", "leaves": "eucalyptus_leaves", "weight": 3, "height": [2, 4] },
+        { "style": "eucalyptus", "log": "eucalyptus_log", "leaves": "eucalyptus_leaves", "weight": 1, "height": [6, 9] }
+      ],
+      "lake_weight": 0, "stream_weight": 0,
       "neighbors": ["plains", "hills", "mountains"],
       "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
       "mobs": { "density": 0.7,
@@ -98,7 +123,13 @@
       "name": "mountains", "climate": [-0.55, -0.5], "map_color": "#9C9C9C",
       "base_height": 14, "roll_amp": 16, "detail_amp": 4.0, "ridge_amp": 55,
       "surface": "stone", "subsurface": "gravel", "subsurface_depth": 2,
-      "tree_density": 0, "lake_weight": 0.3, "stream_weight": 1.0,
+      "tree_density": 0.022, "tree_log": "pine_log", "tree_leaves": "spruce_leaves",
+      "trees": [
+        { "style": "pine", "log": "pine_log", "leaves": "spruce_leaves", "weight": 3, "height": [7, 11] },
+        { "style": "spruce", "log": "pine_log", "leaves": "spruce_leaves", "weight": 3, "height": [9, 14] },
+        { "style": "scrub", "log": "pine_log", "leaves": "spruce_leaves", "weight": 1, "height": [3, 5] }
+      ],
+      "lake_weight": 0.3, "stream_weight": 1.0,
       "neighbors": [],
       "stream_width": 0.8, "stream_max_length": 200,
       "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
@@ -128,7 +159,12 @@
       "name": "snow", "climate": [-0.85, 0.55], "map_color": "#E8EEF4",
       "base_height": 10, "roll_amp": 14, "detail_amp": 2.5, "ridge_amp": 12,
       "surface": "snow", "subsurface": "dirt", "subsurface_depth": 2,
-      "tree_density": 0.008, "tree_log": "pine_log", "tree_leaves": "spruce_leaves", "lake_weight": 0.5, "stream_weight": 0.8,
+      "tree_density": 0.018, "tree_log": "pine_log", "tree_leaves": "spruce_leaves",
+      "trees": [
+        { "style": "spruce", "log": "pine_log", "leaves": "spruce_leaves", "weight": 4, "height": [9, 13] },
+        { "style": "pine", "log": "pine_log", "leaves": "spruce_leaves", "weight": 2, "height": [7, 10] }
+      ],
+      "lake_weight": 0.5, "stream_weight": 0.8,
       "neighbors": ["forest", "hills", "mountains"],
       "foliage_density": 1.0, "resource_density": 1.0, "stamp_density": 1.0,
       "mobs": { "density": 0.8,
