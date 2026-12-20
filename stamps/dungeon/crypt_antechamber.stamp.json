@@ -5,10 +5,22 @@
   "anchor": [5, 1, 5],
   "placement": {"weight": 0},
   "room": {"role": "entrance", "doors": [{"pos": [5, 1, 10], "dir": "S"}]},
-  "markers": [{"type": "dungeon_portal", "pos": [5, 1, 1], "tag": "exit"}, {"type": "custom", "pos": [5, 1, 6], "tag": "spawn"}],
-  "palette": {".": "air", "B": "crypt_bricks", "W": "crypt_stone", "P": "stone_bricks", "t": "torch", "o": "bone_pile", "F": "portal_frame", "h": {"block": "crypt_bricks", "shape": "partial", "height": 2}, "n": {"block": "crypt_bricks", "shape": "ramp", "orient": "N"}, "s": {"block": "crypt_bricks", "shape": "ramp", "orient": "S"}, "e": {"block": "crypt_bricks", "shape": "ramp", "orient": "E"}, "w": {"block": "crypt_bricks", "shape": "ramp", "orient": "W"}},
+  "markers": [
+    {"type": "custom", "pos": [5, 1, 7], "tag": "spawn"}
+  ],
+  "zones": [
+    {"type": "dungeon_exit", "min": [1, 1, 1], "max": [9, 4, 3]}
+  ],
+  "palette": {
+    ".": "air",
+    "B": "crypt_bricks",
+    "W": "crypt_stone",
+    "o": "bone_pile",
+    "t": "torch"
+  },
   "layers": [
-    [ "WWWWWWWWWWW",
+    [
+      "WWWWWWWWWWW",
       "WBBBBBBBBBW",
       "WBBBBBBBBBW",
       "WBBBBBBBBBW",
@@ -18,52 +30,61 @@
       "WBBBBBBBBBW",
       "WBBBBBBBBBW",
       "WBBBBBBBBBW",
-      "WWWWWWWWWWW" ],
-    [ "WWWWWWWWWWW",
-      "Wt..F.F..tW",
+      "WWWWWWWWWWW"
+    ],
+    [
+      "WWWWWWWWWWW",
+      "Wt.B...B.tW",
       "W.........W",
-      "W.........W",
-      "W.........W",
+      "Wt.......tW",
+      "WB.B...B.BW",
       "W.........W",
       "W.........W",
       "W.........W",
       "W..o......W",
       "Wt.......tW",
-      "WWWW...WWWW" ],
-    [ "WWWWWWWWWWW",
-      "W...F.F...W",
+      "WWWW...WWWW"
+    ],
+    [
+      "WWWWWWWWWWW",
+      "W..B...B..W",
+      "W.........W",
+      "W.........W",
+      "WB.B...B.BW",
       "W.........W",
       "W.........W",
       "W.........W",
       "W.........W",
       "W.........W",
+      "WWWW...WWWW"
+    ],
+    [
+      "WWWWWWWWWWW",
+      "W..B...B..W",
       "W.........W",
       "W.........W",
-      "W.........W",
-      "WWWW...WWWW" ],
-    [ "WWWWWWWWWWW",
-      "W...F.F...W",
-      "W.........W",
-      "W.........W",
-      "W.........W",
-      "W.........W",
-      "W.........W",
-      "W.........W",
-      "W.........W",
-      "W.........W",
-      "WWWW...WWWW" ],
-    [ "WWWWWWWWWWW",
-      "W...FFF...W",
+      "WB.B...B.BW",
       "W.........W",
       "W.........W",
       "W.........W",
       "W.........W",
       "W.........W",
+      "WWWW...WWWW"
+    ],
+    [
+      "WWWWWWWWWWW",
+      "W..BBBBB..W",
+      "W.........W",
+      "W.........W",
+      "WBBBBBBBBBW",
       "W.........W",
       "W.........W",
       "W.........W",
-      "WWWWWWWWWWW" ],
-    [ "WWWWWWWWWWW",
+      "W.........W",
+      "W.........W",
+      "WWWWWWWWWWW"
+    ],
+    [
       "WWWWWWWWWWW",
       "WWWWWWWWWWW",
       "WWWWWWWWWWW",
@@ -73,6 +94,8 @@
       "WWWWWWWWWWW",
       "WWWWWWWWWWW",
       "WWWWWWWWWWW",
-      "WWWWWWWWWWW" ]
+      "WWWWWWWWWWW",
+      "WWWWWWWWWWW"
+    ]
   ]
 }
