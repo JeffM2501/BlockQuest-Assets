@@ -45,7 +45,7 @@
       "description": "Finish it: three times the damage against an enemy below 30% health." },
 
     { "id": "flurry", "icon": "dervish-swords", "name": "Flurry", "kind": "melee_arc", "resource": "stamina", "cost": 20, "cooldown": 10,
-      "range": 2.6, "arc": 90, "channel": 1.5, "tick_interval": 0.5, "power": 5, "coeff": 0.5, "color": "#D0A060",
+      "range": 2.6, "arc": 90, "channel": 1.5, "tick_interval": 0.5, "power": 10, "coeff": 1.0, "color": "#D0A060",
       "description": "A storm of blows: hit what's in front of you three times in a second and a half. Stand still while you do." },
     { "id": "inner_calm", "icon": "aura", "name": "Inner Calm", "kind": "self", "resource": "none", "cooldown": 40,
       "self_statuses": ["inner_calm"], "color": "#E0D0A0",

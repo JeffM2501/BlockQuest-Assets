@@ -47,7 +47,7 @@
       "cooldown": 10, "range": 34, "speed": 50, "gravity": 6, "power": 12, "coeff": 1.0, "statuses": ["poisoned"], "color": "#5AA040",
       "description": "An arrow dipped in the Rogue's poison: it hits harder than Thorn Arrow and leaves the target poisoned. Needs a bow." },
     { "id": "quick_shot", "icon": "supersonic-arrow", "name": "Quick Shot", "kind": "projectile", "weapon": "bow", "resource": "stamina", "cost": 8,
-      "cooldown": 3, "range": 32, "speed": 60, "gravity": 6, "power": 8, "coeff": 0.8, "color": "#B0905A",
+      "cooldown": 3, "range": 32, "speed": 60, "gravity": 6, "power": 10, "coeff": 1.0, "color": "#B0905A",
       "description": "Nock and loose without a pause: a light shot, ready again in 3 seconds. Needs a bow." },
     { "id": "crippling_shot", "icon": "broken-bone", "name": "Crippling Shot", "kind": "projectile", "weapon": "bow", "resource": "stamina", "cost": 12,
       "cooldown": 10, "range": 32, "speed": 50, "gravity": 6, "power": 8, "coeff": 0.8, "statuses": ["hamstrung"], "color": "#A87050",

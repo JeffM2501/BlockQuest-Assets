@@ -17,7 +17,7 @@
       "damage_type": "magic", "power": 4, "coeff": 0.3, "statuses": ["burning"], "color": "#F08030",
       "description": "Set a target on fire. Burning stacks up to three times." },
     { "id": "meteor", "icon": "burning-meteor", "name": "Meteor", "kind": "ground_aoe", "resource": "mana", "cost": 35, "cooldown": 15,
-      "range": 25, "radius": 4, "delay": 1.5, "damage_type": "magic", "power": 30, "coeff": 2.0, "statuses": ["burning"], "color": "#E04010",
+      "range": 25, "radius": 4, "delay": 1.5, "damage_type": "magic", "power": 26, "coeff": 1.5, "statuses": ["burning"], "color": "#E04010",
       "description": "Call down a meteor where you aim. It lands after 1.5 seconds." },
     { "id": "frost_nova", "icon": "snowflake", "name": "Frost Nova", "kind": "self_aoe", "resource": "mana", "cost": 20, "cooldown": 15,
       "radius": 5, "damage_type": "magic", "power": 5, "coeff": 0.4, "statuses": ["frozen"], "color": "#B0E0FF",
@@ -41,7 +41,7 @@
       "description": "Clear your mind: mana comes back two and a half times as fast for 8 seconds." },
 
     { "id": "fire_storm", "icon": "fire-ring", "name": "Fire Storm", "kind": "ground_aoe", "resource": "mana", "cost": 40, "cooldown": 20,
-      "range": 25, "radius": 5, "channel": 3.0, "tick_interval": 1.0, "damage_type": "magic", "power": 10, "coeff": 0.8, "statuses": ["burning"],
+      "range": 25, "radius": 5, "channel": 3.0, "tick_interval": 1.0, "damage_type": "magic", "power": 9, "coeff": 0.7, "statuses": ["burning"],
       "color": "#F05020", "description": "Rain fire where you aim for 3 seconds, burning everything within 5 m. Stand still while you do." },
     { "id": "combustion", "icon": "player-pyromaniac", "name": "Combustion", "kind": "self", "resource": "mana", "cost": 20, "cooldown": 60,
       "self_statuses": ["combustion"], "color": "#F07030",
