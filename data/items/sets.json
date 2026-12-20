@@ -3,7 +3,7 @@
     { "id": "vigilant", "name": "Vigilant", "affix": "vigilant", "seal": "vigilant_seal", "level": 20,
       "bonuses": {
         "2": { "flat": { "armor": 6 } },
-        "4": { "flat": { "dot_resist": 0.1 }, "percent": { "max_health": 0.1 } } } },
+        "4": { "flat": { "dot_resist": 0.1 }, "percent": { "max_health": 0.1 }, "script": "assets:/scripts/sets/vigilant_4.lua" } } },
     { "id": "magus", "name": "Magus", "affix": "magus", "seal": "magus_seal", "level": 20,
       "bonuses": {
         "2": { "flat": { "spell_power": 6 } },
@@ -11,7 +11,7 @@
     { "id": "devout", "name": "Devout", "affix": "devout", "seal": "devout_seal", "level": 20,
       "bonuses": {
         "2": { "flat": { "healing_power": 6 } },
-        "4": { "flat": { "max_health": 25 }, "percent": { "mana_regen": 0.2 } } } },
+        "4": { "flat": { "max_health": 25 }, "percent": { "mana_regen": 0.2 }, "script": "assets:/scripts/sets/devout_4.lua" } } },
     { "id": "shadow", "name": "Shadow", "affix": "shadow", "seal": "shadow_seal", "level": 20,
       "bonuses": {
         "2": { "flat": { "crit_chance": 0.04 } },

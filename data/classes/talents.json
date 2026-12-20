@@ -6,7 +6,7 @@
         {"id": "might_cleaving_blows", "name": "Cleaving Blows", "row": 2, "ranks": 2, "description": "Cleave hits 10% harder a rank.", "ability": "cleave", "power": 0.1},
         {"id": "might_brute_force", "name": "Brute Force", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
         {"id": "might_relentless", "name": "Relentless", "row": 4, "ranks": 2, "description": "Charge is ready 15% sooner a rank.", "ability": "charge", "cooldown": -0.15},
-        {"id": "might_unbound", "name": "Might Unbound", "row": 5, "ranks": 1, "description": "+4 damage and 5% faster attacks.", "stats": {"damage": 4, "attack_speed": 0.05}}
+        {"id": "might_unbound", "name": "Might Unbound", "row": 5, "ranks": 1, "description": "+4 damage and 5% faster attacks; below 35% health you deal 20% more damage.", "stats": {"damage": 4, "attack_speed": 0.05}, "script": "assets:/scripts/talents/unbound.lua"}
       ] },
       { "id": "iron", "name": "Iron", "talents": [
         {"id": "might_thick_skin", "name": "Thick Skin", "row": 1, "ranks": 3, "description": "+3 armour a rank.", "stats": {"armor": 3}},
@@ -75,7 +75,7 @@
         {"id": "fire_quick_ignite", "name": "Quick Ignition", "row": 2, "ranks": 2, "description": "Ignite costs 15% less a rank.", "ability": "ignite", "cost": -0.15},
         {"id": "fire_searing", "name": "Searing", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
         {"id": "fire_firestorm", "name": "Firestorm", "row": 4, "ranks": 2, "description": "Fire Storm hits 10% harder a rank (Pyromancers).", "ability": "fire_storm", "power": 0.1},
-        {"id": "fire_heart_of_flame", "name": "Heart of Flame", "row": 5, "ranks": 1, "description": "+8 spell power.", "stats": {"spell_power": 8}}
+        {"id": "fire_heart_of_flame", "name": "Heart of Flame", "row": 5, "ranks": 1, "description": "+8 spell power; 15% more magic damage to burning targets.", "stats": {"spell_power": 8}, "script": "assets:/scripts/talents/heart_of_flame.lua"}
       ] },
       { "id": "fire_cinder", "name": "Cinder", "talents": [
         {"id": "fire_fuel", "name": "Fuel", "row": 1, "ranks": 3, "description": "+10 mana a rank.", "stats": {"max_mana": 10}},
@@ -232,7 +232,7 @@
         {"id": "light_swift_heal", "name": "Swift Heal", "row": 2, "ranks": 2, "description": "Heal costs 15% less a rank.", "ability": "heal", "cost": -0.15},
         {"id": "light_radiance", "name": "Radiance", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
         {"id": "light_great_prayer", "name": "Great Prayer", "row": 4, "ranks": 2, "description": "Greater Heal heals 10% more a rank (Clerics).", "ability": "greater_heal", "power": 0.1},
-        {"id": "light_saint", "name": "Saintly", "row": 5, "ranks": 1, "description": "+8 healing power.", "stats": {"healing_power": 8}}
+        {"id": "light_saint", "name": "Saintly", "row": 5, "ranks": 1, "description": "+8 healing power; a blow that would leave you below 30% health heals you for a quarter first, once a minute.", "stats": {"healing_power": 8}, "script": "assets:/scripts/talents/saint.lua"}
       ] },
       { "id": "light_ward", "name": "Ward", "talents": [
         {"id": "light_sturdy_faith", "name": "Sturdy Faith", "row": 1, "ranks": 3, "description": "+3 ward a rank.", "stats": {"ward": 3}},
@@ -301,7 +301,7 @@
         {"id": "thieves_deep_wire", "name": "Deep Wire", "row": 2, "ranks": 2, "description": "Garrote hits 10% harder a rank.", "ability": "garrote", "power": 0.1},
         {"id": "thieves_weak_spot", "name": "Weak Spot", "row": 3, "ranks": 2, "description": "+2% critical chance a rank.", "stats": {"crit_chance": 0.02}},
         {"id": "thieves_open_vein", "name": "Open Vein", "row": 4, "ranks": 2, "description": "Eviscerate hits 10% harder a rank (Assassins).", "ability": "eviscerate", "power": 0.1},
-        {"id": "thieves_cutthroat", "name": "Cutthroat", "row": 5, "ranks": 1, "description": "+4 damage and +4% critical chance.", "stats": {"damage": 4, "crit_chance": 0.04}}
+        {"id": "thieves_cutthroat", "name": "Cutthroat", "row": 5, "ranks": 1, "description": "+4 damage and +4% critical chance; 25% more physical damage to targets below 30% health.", "stats": {"damage": 4, "crit_chance": 0.04}, "script": "assets:/scripts/talents/cutthroat.lua"}
       ] },
       { "id": "thieves_dirty", "name": "Dirty Tricks", "talents": [
         {"id": "thieves_low_blow", "name": "Low Blow", "row": 1, "ranks": 3, "description": "+5 stamina a rank.", "stats": {"max_stamina": 5}},
