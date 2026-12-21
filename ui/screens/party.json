@@ -8,5 +8,8 @@
         { "type": "label", "style": "heading", "text": "Party" },
         { "type": "spacer", "fill": "w" },
         { "id": "party.leave", "type": "button", "style": "close", "text": "Leave", "font": "small" } ] },
-      { "id": "party.members", "type": "panel", "stack": "column", "spacing": 5 } ] } ] }
+      { "id": "party.members", "type": "panel", "stack": "column", "spacing": 5 },
+      { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "type": "label", "style": "small", "text": "Loot:" },
+        { "id": "party.loot", "type": "button", "style": "tab", "text": "Group", "font": "small", "tooltip": "Who loots the party's kills. The leader clicks to change it; right-click a member to make them the looter." } ] } ] } ] }
 }

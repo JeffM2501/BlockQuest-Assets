@@ -1,0 +1,11 @@
+{
+  "name": "grouploot",
+  "layer": 4,
+  "root": { "id": "grouploot", "type": "window", "style": "window", "anchor": "center", "offset": [200, -60], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "party", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Group loot" } ] },
+      { "type": "label", "style": "small", "text": "Need, Greed or Pass on each item. Need beats Greed; the highest roll wins." },
+      { "id": "grouploot.boxes", "type": "list", "stack": "column", "spacing": 6, "min": [380, 60], "max": [440, 360] } ] } ] }
+}
