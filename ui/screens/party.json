@@ -7,6 +7,7 @@
         { "type": "icon", "icon": "party", "color": "#D4AF37" },
         { "type": "label", "style": "heading", "text": "Party" },
         { "type": "spacer", "fill": "w" },
+        { "id": "party.check", "type": "button", "style": "tab", "text": "Ready?", "font": "small", "tooltip": "Ready check: ask the party if they're ready (/rc)" },
         { "id": "party.leave", "type": "button", "style": "close", "text": "Leave", "font": "small" } ] },
       { "id": "party.members", "type": "panel", "stack": "column", "spacing": 5 },
       { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [

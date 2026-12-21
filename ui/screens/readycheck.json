@@ -1,0 +1,11 @@
+{
+  "name": "readycheck",
+  "layer": 4,
+  "root": { "id": "readycheck", "type": "window", "style": "window", "anchor": "center", "offset": [0, -140], "children": [
+    { "type": "panel", "stack": "column", "spacing": 8, "align": "center", "children": [
+      { "id": "rc.text", "type": "label", "style": "title", "text": "Ready check" },
+      { "id": "rc.time", "type": "label", "style": "small", "text": "30 s" },
+      { "type": "panel", "stack": "row", "spacing": 10, "children": [
+        { "id": "rc.ready", "type": "button", "text": "Ready" },
+        { "id": "rc.not", "type": "button", "text": "Not ready" } ] } ] } ] }
+}

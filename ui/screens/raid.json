@@ -1,0 +1,13 @@
+{
+  "name": "raid",
+  "layer": 1,
+  "root": { "id": "raid", "type": "window", "style": "hud", "anchor": "right", "offset": [-10, -40], "children": [
+    { "type": "panel", "stack": "column", "spacing": 4, "children": [
+      { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "crowned-heart", "color": "#FF7F50" },
+        { "id": "raid.title", "type": "label", "style": "heading", "text": "Raid" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "raid.check", "type": "button", "style": "tab", "text": "Ready check", "font": "small", "tooltip": "Ask everyone if they're ready (/rc)" },
+        { "id": "raid.leave", "type": "button", "style": "close", "text": "Leave", "font": "small", "tooltip": "Take your party out of the raid (party leaders)" } ] },
+      { "id": "raid.parties", "type": "panel", "stack": "row", "spacing": 10 } ] } ] }
+}
