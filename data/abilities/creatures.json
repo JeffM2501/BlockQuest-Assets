@@ -64,6 +64,12 @@
       "description": "The Forge Golem brings both fists down. Move out of the red circle." },
     { "id": "molten_floor", "name": "Molten Floor", "kind": "ground_aoe", "global_cooldown": false, "range": 40, "radius": 3.0,
       "delay": 1.6, "power": 30, "statuses": ["burning"], "color": "#FF7020",
-      "description": "Molten metal wells up through the floor. It burns." }
+      "description": "Molten metal wells up through the floor. It burns." },
+    { "id": "dragon_flame", "name": "Dragonfire", "anim": "slam", "kind": "ground_aoe", "cooldown": 9, "range": 24, "radius": 6.0,
+      "delay": 1.6, "power": 95, "statuses": ["burning"], "color": "#FF5020",
+      "description": "The Elder Dragon breathes fire on the ground before it. Get out of the red circle." },
+    { "id": "golem_quake", "name": "Earthshaker", "anim": "slam", "kind": "ground_aoe", "cooldown": 10, "range": 20, "radius": 7.0,
+      "delay": 1.8, "power": 90, "statuses": ["dazed"], "color": "#C08040",
+      "description": "The Ancient Golem shakes the sand around it. Get out of the red circle." }
   ]
 }

@@ -11408,6 +11408,158 @@
           "chance": 0.2
         }
       }
+    },
+    {
+      "id": "elder_dragon",
+      "model": "wolf",
+      "clips": [
+        "wolf"
+      ],
+      "scale": 4.0,
+      "name": "The Elder Dragon",
+      "faction": "wild_beasts",
+      "ai": "melee",
+      "level": 30,
+      "health": 40000,
+      "armor": 110,
+      "ward": 80,
+      "damage": 120,
+      "attack_range": 4.5,
+      "attack_arc": 120,
+      "windup": 0.8,
+      "attack_interval": 2.4,
+      "move_speed": 4.0,
+      "aggro_radius": 20,
+      "alert": true,
+      "leash_radius": 38,
+      "xp": 6000,
+      "respawn_seconds": 0,
+      "loot": "elder_dragon_hoard",
+      "size": [
+        2.4,
+        3.6,
+        4.8
+      ],
+      "color": "#8A1E1E",
+      "boss": true,
+      "abilities": [
+        {
+          "id": "dragon_flame",
+          "weight": 1,
+          "min_range": 0
+        }
+      ],
+      "world_boss": {
+        "biome": "mountains",
+        "min_distance": 300,
+        "max_distance": 3000,
+        "places": 3,
+        "arena": 45,
+        "respawn_min": 14400,
+        "respawn_max": 21600,
+        "warning": 300
+      }
+    },
+    {
+      "id": "ancient_golem",
+      "model": "ork",
+      "scale": 3.2,
+      "name": "The Ancient Golem",
+      "faction": "wild_beasts",
+      "ai": "melee",
+      "level": 30,
+      "health": 48000,
+      "armor": 140,
+      "damage": 110,
+      "attack_range": 4.2,
+      "attack_arc": 120,
+      "windup": 0.9,
+      "attack_interval": 2.6,
+      "move_speed": 2.6,
+      "aggro_radius": 20,
+      "leash_radius": 38,
+      "xp": 6000,
+      "respawn_seconds": 0,
+      "size": [
+        2.0,
+        4.1,
+        1.6
+      ],
+      "color": "#8C7A5A",
+      "appearance": {
+        "species": "ork",
+        "body_types": [
+          "male",
+          "female"
+        ],
+        "skin_colors": [
+          "#8C7A5A",
+          "#7A6A4E"
+        ],
+        "marking": [
+          "none"
+        ],
+        "hair": [
+          "bald",
+          "mohawk",
+          "shaved"
+        ],
+        "accessory": [
+          {
+            "id": "none",
+            "w": 5
+          },
+          {
+            "id": "headband",
+            "w": 3
+          },
+          {
+            "id": "eyepatch_l",
+            "w": 2
+          }
+        ],
+        "top": [
+          "ork_pauldron_harness"
+        ],
+        "hands": [
+          "ork_bracers"
+        ],
+        "waist": [
+          "ork_war_belt"
+        ],
+        "legs": [
+          "ork_war_skirt"
+        ],
+        "feet": [
+          "ork_boots"
+        ],
+        "main_hand": [
+          "prop_warhammer_iron"
+        ],
+        "primary_colors": [
+          "#C8A060"
+        ]
+      },
+      "boss": true,
+      "ward": 60,
+      "abilities": [
+        {
+          "id": "golem_quake",
+          "weight": 1,
+          "min_range": 0
+        }
+      ],
+      "loot": "ancient_golem_spoils",
+      "world_boss": {
+        "biome": "desert",
+        "min_distance": 300,
+        "max_distance": 3000,
+        "places": 3,
+        "arena": 45,
+        "respawn_min": 14400,
+        "respawn_max": 21600,
+        "warning": 300
+      }
     }
   ]
 }
