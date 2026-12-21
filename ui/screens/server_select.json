@@ -1,0 +1,152 @@
+{
+  "name": "server_select",
+  "layer": 5,
+  "visible": false,
+  "root": {
+    "id": "server_select",
+    "type": "window",
+    "style": "window",
+    "anchor": "center",
+    "draggable": false,
+    "children": [
+      {
+        "type": "panel",
+        "stack": "column",
+        "spacing": 10,
+        "align": "stretch",
+        "size": [640, 0],
+        "padding": [4, 4, 4, 4],
+        "children": [
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "type": "label",
+                "style": "title",
+                "text": "Select Server"
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "servers.account",
+                "type": "label",
+                "style": "small",
+                "text": ""
+              },
+              {
+                "id": "servers.logout",
+                "type": "button",
+                "style": "button",
+                "text": "Sign Out",
+                "text_align": "center"
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "style": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "padding": [12, 4, 12, 4],
+            "fill": "w",
+            "children": [
+              { "type": "label", "style": "small", "text": "Realm", "size": [220, 0] },
+              { "type": "label", "style": "small", "text": "Region", "size": [80, 0] },
+              { "type": "label", "style": "small", "text": "Status", "size": [100, 0] },
+              { "type": "label", "style": "small", "text": "Population", "size": [100, 0] },
+              { "type": "label", "style": "small", "text": "Ping", "fill": "w" }
+            ]
+          },
+          {
+            "id": "servers.list",
+            "type": "list",
+            "style": "panel",
+            "stack": "column",
+            "spacing": 4,
+            "align": "stretch",
+            "size": [632, 220]
+          },
+          {
+            "type": "panel",
+            "style": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "type": "label",
+                "style": "heading",
+                "text": "Direct Connect"
+              },
+              {
+                "id": "servers.direct_host",
+                "type": "input",
+                "style": "input",
+                "text": "127.0.0.1:27015",
+                "max_length": 128,
+                "fill": "w"
+              },
+              {
+                "id": "servers.direct_connect",
+                "type": "button",
+                "style": "button",
+                "text": "Use Address",
+                "text_align": "center"
+              }
+            ]
+          },
+          {
+            "id": "servers.status",
+            "type": "label",
+            "style": "small",
+            "wrap": true,
+            "size": [632, 0],
+            "text": ""
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "id": "servers.back",
+                "type": "button",
+                "style": "button",
+                "text": "Back",
+                "text_align": "center"
+              },
+              {
+                "id": "servers.refresh",
+                "type": "button",
+                "style": "button",
+                "text": "Refresh",
+                "text_align": "center"
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "servers.select",
+                "type": "button",
+                "style": "button",
+                "text": "Select Server",
+                "text_align": "center",
+                "min": [140, 0]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

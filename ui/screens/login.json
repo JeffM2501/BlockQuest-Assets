@@ -1,0 +1,139 @@
+{
+  "name": "login",
+  "layer": 5,
+  "visible": false,
+  "root": {
+    "id": "login",
+    "type": "window",
+    "style": "window",
+    "anchor": "center",
+    "draggable": false,
+    "children": [
+      {
+        "type": "panel",
+        "stack": "column",
+        "spacing": 10,
+        "align": "stretch",
+        "size": [380, 0],
+        "padding": [4, 4, 4, 4],
+        "children": [
+          {
+            "type": "label",
+            "font": "banner",
+            "color": "gold",
+            "text": "BlockQuest",
+            "text_align": "center",
+            "fill": "w"
+          },
+          {
+            "id": "login.subtitle",
+            "type": "label",
+            "style": "small",
+            "text": "Account Login",
+            "text_align": "center",
+            "fill": "w"
+          },
+          {
+            "type": "label",
+            "style": "heading",
+            "text": "Account Name"
+          },
+          {
+            "id": "login.user",
+            "type": "input",
+            "style": "input",
+            "text": "Enter account name",
+            "max_length": 64,
+            "fill": "w"
+          },
+          {
+            "type": "label",
+            "style": "heading",
+            "text": "Password"
+          },
+          {
+            "id": "login.pass",
+            "type": "input",
+            "style": "input",
+            "masked": true,
+            "text": "Optional (coming soon)",
+            "max_length": 128,
+            "fill": "w"
+          },
+          {
+            "id": "login.remember",
+            "type": "checkbox",
+            "text": "Remember account name"
+          },
+          {
+            "id": "login.status",
+            "type": "label",
+            "style": "small",
+            "wrap": true,
+            "size": [372, 0],
+            "text": ""
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "id": "login.quit",
+                "type": "button",
+                "style": "button",
+                "text": "Quit",
+                "text_align": "center",
+                "min": [100, 0]
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "login.submit",
+                "type": "button",
+                "style": "button",
+                "text": "Log In",
+                "text_align": "center",
+                "min": [140, 0]
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "padding": [0, 4, 0, 0],
+            "children": [
+              {
+                "id": "login.create",
+                "type": "button",
+                "style": "button",
+                "text": "Create Account",
+                "text_align": "center",
+                "enabled": false,
+                "tooltip": "Coming soon",
+                "fill": "w"
+              },
+              {
+                "id": "login.forgot",
+                "type": "button",
+                "style": "button",
+                "text": "Forgot Password",
+                "text_align": "center",
+                "enabled": false,
+                "tooltip": "Coming soon",
+                "fill": "w"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

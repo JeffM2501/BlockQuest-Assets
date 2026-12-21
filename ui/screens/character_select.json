@@ -1,0 +1,193 @@
+{
+  "name": "character_select",
+  "layer": 5,
+  "visible": false,
+  "root": {
+    "id": "character_select",
+    "type": "window",
+    "style": "window",
+    "anchor": "center",
+    "draggable": false,
+    "children": [
+      {
+        "type": "panel",
+        "stack": "column",
+        "spacing": 10,
+        "align": "stretch",
+        "size": [700, 0],
+        "padding": [4, 4, 4, 4],
+        "children": [
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "type": "label",
+                "style": "title",
+                "text": "Select Character"
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "chars.server",
+                "type": "label",
+                "style": "small",
+                "text": ""
+              },
+              {
+                "id": "chars.back",
+                "type": "button",
+                "style": "button",
+                "text": "Change Server",
+                "text_align": "center"
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 12,
+            "align": "stretch",
+            "fill": "w",
+            "children": [
+              {
+                "type": "panel",
+                "stack": "column",
+                "spacing": 8,
+                "size": [320, 0],
+                "children": [
+                  {
+                    "type": "label",
+                    "style": "heading",
+                    "text": "Characters"
+                  },
+                  {
+                    "id": "chars.list",
+                    "type": "list",
+                    "style": "panel",
+                    "stack": "column",
+                    "spacing": 4,
+                    "align": "stretch",
+                    "size": [320, 220]
+                  },
+                  {
+                    "type": "panel",
+                    "stack": "row",
+                    "spacing": 6,
+                    "align": "center",
+                    "size": [320, 0],
+                    "children": [
+                      {
+                        "id": "chars.new_name",
+                        "type": "input",
+                        "style": "input",
+                        "text": "New character name",
+                        "max_length": 32,
+                        "fill": "w"
+                      },
+                      {
+                        "id": "chars.create",
+                        "type": "button",
+                        "style": "button",
+                        "text": "Create",
+                        "text_align": "center"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "panel",
+                "style": "panel",
+                "stack": "column",
+                "spacing": 8,
+                "align": "center",
+                "size": [356, 286],
+                "padding": [12, 16, 12, 12],
+                "children": [
+                  {
+                    "id": "chars.preview",
+                    "type": "image",
+                    "style": "slot",
+                    "size": [128, 128]
+                  },
+                  {
+                    "id": "chars.selected_name",
+                    "type": "label",
+                    "style": "title",
+                    "text": "No character selected",
+                    "text_align": "center",
+                    "fill": "w"
+                  },
+                  {
+                    "id": "chars.selected_info",
+                    "type": "label",
+                    "style": "small",
+                    "text": "Create or select a character to enter the world.",
+                    "wrap": true,
+                    "size": [320, 0],
+                    "text_align": "center"
+                  },
+                  {
+                    "type": "spacer",
+                    "fill": "h"
+                  },
+                  {
+                    "id": "chars.delete",
+                    "type": "button",
+                    "style": "button",
+                    "text": "Delete Character",
+                    "text_align": "center",
+                    "enabled": false,
+                    "tooltip": "Coming soon"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "chars.status",
+            "type": "label",
+            "style": "small",
+            "wrap": true,
+            "size": [692, 0],
+            "text": ""
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "id": "chars.quit",
+                "type": "button",
+                "style": "button",
+                "text": "Quit",
+                "text_align": "center"
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "chars.enter",
+                "type": "button",
+                "style": "button",
+                "text": "Enter World",
+                "text_align": "center",
+                "min": [160, 0]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

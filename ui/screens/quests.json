@@ -13,5 +13,6 @@
         { "id": "quests.list", "type": "list", "stack": "column", "spacing": 3, "min": [230, 300], "max": [240, 420] },
         { "id": "quests.detail", "type": "list", "stack": "column", "spacing": 6, "min": [400, 300], "max": [420, 420] } ] },
       { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "children": [
+        { "id": "quests.track", "type": "button", "style": "button", "text": "Track", "size": [120, 0], "tooltip": "Track this quest on the HUD, minimap and world map" },
         { "id": "quests.abandon", "type": "button", "style": "button", "text": "Abandon", "size": [120, 0], "tooltip": "Drop this quest (its progress is lost)" } ] } ] } ] }
 }
