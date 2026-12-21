@@ -1,0 +1,712 @@
+{
+  "categories": [
+    {
+      "id": "adventure",
+      "name": "Adventure"
+    },
+    {
+      "id": "combat",
+      "name": "Combat"
+    },
+    {
+      "id": "dungeons",
+      "name": "Dungeons"
+    },
+    {
+      "id": "world_bosses",
+      "name": "World Bosses"
+    },
+    {
+      "id": "exploration",
+      "name": "Exploration"
+    },
+    {
+      "id": "professions",
+      "name": "Professions"
+    },
+    {
+      "id": "fishing",
+      "name": "Fishing"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "level_5",
+      "name": "Finding Your Feet",
+      "text": "Reach level 5.",
+      "category": "adventure",
+      "points": 5,
+      "kind": "level",
+      "n": 5
+    },
+    {
+      "id": "level_10",
+      "name": "Seasoned",
+      "text": "Reach level 10.",
+      "category": "adventure",
+      "points": 10,
+      "kind": "level",
+      "n": 10
+    },
+    {
+      "id": "level_20",
+      "name": "Veteran",
+      "text": "Reach level 20.",
+      "category": "adventure",
+      "points": 15,
+      "kind": "level",
+      "n": 20,
+      "title": "the Veteran"
+    },
+    {
+      "id": "level_30",
+      "name": "Hero of the Realm",
+      "text": "Reach level 30.",
+      "category": "adventure",
+      "points": 25,
+      "kind": "level",
+      "n": 30,
+      "title": "Hero of the Realm"
+    },
+    {
+      "id": "quests_1",
+      "name": "A Helping Hand",
+      "text": "Complete a quest.",
+      "category": "adventure",
+      "points": 5,
+      "kind": "quest"
+    },
+    {
+      "id": "quests_10",
+      "name": "Errand Runner",
+      "text": "Complete 10 quests.",
+      "category": "adventure",
+      "points": 10,
+      "kind": "quest",
+      "n": 10
+    },
+    {
+      "id": "quests_50",
+      "name": "Problem Solver",
+      "text": "Complete 50 quests.",
+      "category": "adventure",
+      "points": 15,
+      "kind": "quest",
+      "n": 50
+    },
+    {
+      "id": "quests_100",
+      "name": "Pillar of the Community",
+      "text": "Complete 100 quests.",
+      "category": "adventure",
+      "points": 25,
+      "kind": "quest",
+      "n": 100,
+      "title": "the Dependable"
+    },
+    {
+      "id": "bounty_1",
+      "name": "Bounty Collected",
+      "text": "Complete a bounty contract.",
+      "category": "adventure",
+      "points": 5,
+      "kind": "quest",
+      "of": "bounty"
+    },
+    {
+      "id": "bounty_25",
+      "name": "Hired Blade",
+      "text": "Complete 25 bounty contracts.",
+      "category": "adventure",
+      "points": 20,
+      "kind": "quest",
+      "of": "bounty",
+      "n": 25,
+      "title": "Bounty Hunter"
+    },
+    {
+      "id": "kill_1",
+      "name": "First Blood",
+      "text": "Defeat a creature.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill"
+    },
+    {
+      "id": "kill_100",
+      "name": "Monster Slayer",
+      "text": "Defeat 100 creatures.",
+      "category": "combat",
+      "points": 10,
+      "kind": "kill",
+      "n": 100
+    },
+    {
+      "id": "kill_1000",
+      "name": "Thinning the Herd",
+      "text": "Defeat 1,000 creatures.",
+      "category": "combat",
+      "points": 15,
+      "kind": "kill",
+      "n": 1000
+    },
+    {
+      "id": "kill_5000",
+      "name": "Exterminator",
+      "text": "Defeat 5,000 creatures.",
+      "category": "combat",
+      "points": 25,
+      "kind": "kill",
+      "n": 5000,
+      "title": "the Relentless"
+    },
+    {
+      "id": "elite_10",
+      "name": "Elite Hunter",
+      "text": "Defeat 10 elite creatures.",
+      "category": "combat",
+      "points": 10,
+      "kind": "kill",
+      "of": "elite",
+      "n": 10
+    },
+    {
+      "id": "rare_1",
+      "name": "Something Rare",
+      "text": "Defeat a rare creature.",
+      "category": "combat",
+      "points": 10,
+      "kind": "kill",
+      "of": "rare"
+    },
+    {
+      "id": "rare_10",
+      "name": "Rare Collector",
+      "text": "Defeat 10 rare creatures.",
+      "category": "combat",
+      "points": 20,
+      "kind": "kill",
+      "of": "rare",
+      "n": 10,
+      "title": "the Tracker"
+    },
+    {
+      "id": "rare_greyjaw",
+      "name": "Old Dog, No Tricks",
+      "text": "Defeat Old Greyjaw.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "greyjaw"
+    },
+    {
+      "id": "rare_gutrot",
+      "name": "Hoard Breaker",
+      "text": "Defeat Gutrot the Hoarder.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "gutrot"
+    },
+    {
+      "id": "rare_sarnak",
+      "name": "Sunset",
+      "text": "Defeat Sarnak the Sun-Touched.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "sarnak"
+    },
+    {
+      "id": "rare_hrimfang",
+      "name": "Fang and Frost",
+      "text": "Defeat Hrimfang.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "hrimfang"
+    },
+    {
+      "id": "rare_mordrane",
+      "name": "Unburied No Longer",
+      "text": "Defeat Sir Mordrane the Unburied.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "mordrane"
+    },
+    {
+      "id": "rare_vesk",
+      "name": "Calm After the Storm",
+      "text": "Defeat Vesk Stormcaller.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "vesk"
+    },
+    {
+      "id": "rare_grumhold",
+      "name": "Stone Cold",
+      "text": "Defeat Grumhold Stonebelly.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "grumhold"
+    },
+    {
+      "id": "rare_pale_matron",
+      "name": "Lights Out",
+      "text": "Defeat the Pale Matron.",
+      "category": "combat",
+      "points": 5,
+      "kind": "kill",
+      "of": "pale_matron"
+    },
+    {
+      "id": "boss_bone_warden",
+      "name": "Warden's Rest",
+      "text": "Defeat the Bone Warden.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "kill",
+      "of": "bone_warden"
+    },
+    {
+      "id": "boss_bandit_lord",
+      "name": "Lord No More",
+      "text": "Defeat Varrick the Bandit Lord.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "kill",
+      "of": "bandit_lord"
+    },
+    {
+      "id": "boss_frost_wight",
+      "name": "The Thaw",
+      "text": "Defeat the Frost Wight.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "kill",
+      "of": "frost_wight"
+    },
+    {
+      "id": "boss_forge_golem",
+      "name": "Golem Breaker",
+      "text": "Defeat the Forge Golem.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "kill",
+      "of": "forge_golem"
+    },
+    {
+      "id": "clear_crypt",
+      "name": "Cleared: Sunken Crypt",
+      "text": "Clear The Sunken Crypt.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "dungeon",
+      "of": "crypt"
+    },
+    {
+      "id": "clear_stronghold",
+      "name": "Cleared: Bandit Stronghold",
+      "text": "Clear The Bandit Stronghold.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "dungeon",
+      "of": "stronghold"
+    },
+    {
+      "id": "clear_barrow",
+      "name": "Cleared: Frozen Barrow",
+      "text": "Clear The Frozen Barrow.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "dungeon",
+      "of": "barrow"
+    },
+    {
+      "id": "clear_depths",
+      "name": "Cleared: Dwarven Depths",
+      "text": "Clear The Dwarven Depths.",
+      "category": "dungeons",
+      "points": 10,
+      "kind": "dungeon",
+      "of": "depths"
+    },
+    {
+      "id": "heroic_crypt",
+      "name": "Heroic: Sunken Crypt",
+      "text": "Clear The Sunken Crypt on Heroic.",
+      "category": "dungeons",
+      "points": 15,
+      "kind": "dungeon",
+      "of": [
+        "crypt",
+        "heroic"
+      ]
+    },
+    {
+      "id": "heroic_stronghold",
+      "name": "Heroic: Bandit Stronghold",
+      "text": "Clear The Bandit Stronghold on Heroic.",
+      "category": "dungeons",
+      "points": 15,
+      "kind": "dungeon",
+      "of": [
+        "stronghold",
+        "heroic"
+      ]
+    },
+    {
+      "id": "heroic_barrow",
+      "name": "Heroic: Frozen Barrow",
+      "text": "Clear The Frozen Barrow on Heroic.",
+      "category": "dungeons",
+      "points": 15,
+      "kind": "dungeon",
+      "of": [
+        "barrow",
+        "heroic"
+      ]
+    },
+    {
+      "id": "heroic_depths",
+      "name": "Heroic: Dwarven Depths",
+      "text": "Clear The Dwarven Depths on Heroic.",
+      "category": "dungeons",
+      "points": 15,
+      "kind": "dungeon",
+      "of": [
+        "depths",
+        "heroic"
+      ],
+      "title": "the Unbroken"
+    },
+    {
+      "id": "heroic_10",
+      "name": "Heroic Regular",
+      "text": "Clear 10 dungeons on Heroic.",
+      "category": "dungeons",
+      "points": 20,
+      "kind": "dungeon",
+      "of": "heroic",
+      "n": 10,
+      "title": "the Heroic"
+    },
+    {
+      "id": "dungeons_25",
+      "name": "Delver",
+      "text": "Clear 25 dungeons.",
+      "category": "dungeons",
+      "points": 15,
+      "kind": "dungeon",
+      "n": 25,
+      "title": "Delver"
+    },
+    {
+      "id": "world_boss_dragon",
+      "name": "Dragonslayer",
+      "text": "Help defeat the Elder Dragon.",
+      "category": "world_bosses",
+      "points": 25,
+      "kind": "world_boss",
+      "of": "elder_dragon",
+      "title": "Dragonslayer"
+    },
+    {
+      "id": "world_boss_golem",
+      "name": "Colossus Breaker",
+      "text": "Help defeat the Ancient Golem.",
+      "category": "world_bosses",
+      "points": 25,
+      "kind": "world_boss",
+      "of": "ancient_golem",
+      "title": "Colossus Breaker"
+    },
+    {
+      "id": "world_boss_10",
+      "name": "Giant Hunter",
+      "text": "Help defeat 10 world bosses.",
+      "category": "world_bosses",
+      "points": 30,
+      "kind": "world_boss",
+      "n": 10,
+      "title": "Giant Hunter"
+    },
+    {
+      "id": "towns_1",
+      "name": "Welcome, Traveller",
+      "text": "Visit a town.",
+      "category": "exploration",
+      "points": 5,
+      "kind": "towns"
+    },
+    {
+      "id": "towns_5",
+      "name": "Wanderer",
+      "text": "Visit 5 towns.",
+      "category": "exploration",
+      "points": 10,
+      "kind": "towns",
+      "n": 5
+    },
+    {
+      "id": "towns_15",
+      "name": "Globetrotter",
+      "text": "Visit 15 towns.",
+      "category": "exploration",
+      "points": 20,
+      "kind": "towns",
+      "n": 15,
+      "title": "the Wayfarer"
+    },
+    {
+      "id": "explore_100",
+      "name": "Beyond the Hills",
+      "text": "Explore 100 squares of the world map.",
+      "category": "exploration",
+      "points": 10,
+      "kind": "explore",
+      "n": 100
+    },
+    {
+      "id": "explore_500",
+      "name": "Cartographer",
+      "text": "Explore 500 squares of the world map.",
+      "category": "exploration",
+      "points": 15,
+      "kind": "explore",
+      "n": 500,
+      "title": "the Cartographer"
+    },
+    {
+      "id": "explore_2000",
+      "name": "Edge of the Map",
+      "text": "Explore 2,000 squares of the world map.",
+      "category": "exploration",
+      "points": 25,
+      "kind": "explore",
+      "n": 2000,
+      "title": "the Far-Travelled"
+    },
+    {
+      "id": "skill_mining_25",
+      "name": "Journeyman: Mining",
+      "text": "Reach Mining level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "mining",
+      "n": 25
+    },
+    {
+      "id": "skill_woodcutting_25",
+      "name": "Journeyman: Woodcutting",
+      "text": "Reach Woodcutting level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "woodcutting",
+      "n": 25
+    },
+    {
+      "id": "skill_foraging_25",
+      "name": "Journeyman: Foraging",
+      "text": "Reach Foraging level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "foraging",
+      "n": 25
+    },
+    {
+      "id": "skill_fishing_25",
+      "name": "Journeyman: Fishing",
+      "text": "Reach Fishing level 25.",
+      "category": "fishing",
+      "points": 10,
+      "kind": "skill",
+      "of": "fishing",
+      "n": 25
+    },
+    {
+      "id": "skill_smithing_25",
+      "name": "Journeyman: Smithing",
+      "text": "Reach Smithing level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "smithing",
+      "n": 25
+    },
+    {
+      "id": "skill_carpentry_25",
+      "name": "Journeyman: Carpentry",
+      "text": "Reach Carpentry level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "carpentry",
+      "n": 25
+    },
+    {
+      "id": "skill_tailoring_25",
+      "name": "Journeyman: Tailoring",
+      "text": "Reach Tailoring level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "tailoring",
+      "n": 25
+    },
+    {
+      "id": "skill_enchanting_25",
+      "name": "Journeyman: Enchanting",
+      "text": "Reach Enchanting level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "enchanting",
+      "n": 25
+    },
+    {
+      "id": "skill_cooking_25",
+      "name": "Journeyman: Cooking",
+      "text": "Reach Cooking level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "cooking",
+      "n": 25
+    },
+    {
+      "id": "skill_alchemy_25",
+      "name": "Journeyman: Alchemy",
+      "text": "Reach Alchemy level 25.",
+      "category": "professions",
+      "points": 10,
+      "kind": "skill",
+      "of": "alchemy",
+      "n": 25
+    },
+    {
+      "id": "skill_mining_50",
+      "name": "Master: Mining",
+      "text": "Reach Mining level 50.",
+      "category": "professions",
+      "points": 20,
+      "kind": "skill",
+      "of": "mining",
+      "n": 50,
+      "title": "Master Miner"
+    },
+    {
+      "id": "skill_smithing_50",
+      "name": "Master: Smithing",
+      "text": "Reach Smithing level 50.",
+      "category": "professions",
+      "points": 20,
+      "kind": "skill",
+      "of": "smithing",
+      "n": 50,
+      "title": "Master Smith"
+    },
+    {
+      "id": "skill_cooking_50",
+      "name": "Master: Cooking",
+      "text": "Reach Cooking level 50.",
+      "category": "professions",
+      "points": 20,
+      "kind": "skill",
+      "of": "cooking",
+      "n": 50,
+      "title": "Master Chef"
+    },
+    {
+      "id": "skill_alchemy_50",
+      "name": "Master: Alchemy",
+      "text": "Reach Alchemy level 50.",
+      "category": "professions",
+      "points": 20,
+      "kind": "skill",
+      "of": "alchemy",
+      "n": 50,
+      "title": "Master Alchemist"
+    },
+    {
+      "id": "skill_fishing_50",
+      "name": "Master: Fishing",
+      "text": "Reach Fishing level 50.",
+      "category": "fishing",
+      "points": 20,
+      "kind": "skill",
+      "of": "fishing",
+      "n": 50,
+      "title": "Master Angler"
+    },
+    {
+      "id": "gather_1000",
+      "name": "Gatherer",
+      "text": "Gather 1,000 resources.",
+      "category": "professions",
+      "points": 10,
+      "kind": "gather",
+      "n": 1000
+    },
+    {
+      "id": "craft_100",
+      "name": "Artisan",
+      "text": "Craft 100 things.",
+      "category": "professions",
+      "points": 10,
+      "kind": "craft",
+      "n": 100
+    },
+    {
+      "id": "fish_1",
+      "name": "Gone Fishing",
+      "text": "Catch something.",
+      "category": "fishing",
+      "points": 5,
+      "kind": "fish"
+    },
+    {
+      "id": "fish_100",
+      "name": "Angler",
+      "text": "Catch 100 things.",
+      "category": "fishing",
+      "points": 10,
+      "kind": "fish",
+      "n": 100
+    },
+    {
+      "id": "fish_500",
+      "name": "Old Salt",
+      "text": "Catch 500 things.",
+      "category": "fishing",
+      "points": 20,
+      "kind": "fish",
+      "n": 500,
+      "title": "the Angler"
+    },
+    {
+      "id": "fish_rare",
+      "name": "The Big One",
+      "text": "Catch a rare fish.",
+      "category": "fishing",
+      "points": 10,
+      "kind": "fish",
+      "of": "rare"
+    },
+    {
+      "id": "fish_golden_carp",
+      "name": "Golden Luck",
+      "text": "Catch a golden carp.",
+      "category": "fishing",
+      "points": 15,
+      "kind": "fish",
+      "of": "golden_carp"
+    }
+  ]
+}

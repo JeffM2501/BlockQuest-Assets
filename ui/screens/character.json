@@ -13,7 +13,8 @@
         { "id": "char.tab.talents", "type": "button", "style": "tab", "text": "Talents", "tooltip": "Talent points from level 10, spent in your path's tree" },
         { "id": "char.tab.skills", "type": "button", "style": "tab", "text": "Skills", "tooltip": "Gathering and crafting skills (Shift+P)" },
         { "id": "char.tab.reputation", "type": "button", "style": "tab", "text": "Reputation", "tooltip": "Your standing with each faction" },
-        { "id": "char.tab.guilds", "type": "button", "style": "tab", "text": "World Guilds", "tooltip": "The Temple, the Mages Guild, the Bounty Hunters and the Artificers" } ] },
+        { "id": "char.tab.guilds", "type": "button", "style": "tab", "text": "World Guilds", "tooltip": "The Temple, the Mages Guild, the Bounty Hunters and the Artificers" },
+        { "id": "char.tab.achievements", "type": "button", "style": "tab", "text": "Achievements", "tooltip": "Kills, finds and firsts, their points, and titles to wear" } ] },
       { "type": "panel", "stack": "row", "spacing": 16, "align": "start", "children": [
         { "id": "char.body", "type": "list", "stack": "column", "spacing": 6, "min": [520, 0], "max": [540, 470] },
         { "id": "char.side", "type": "panel", "stack": "column", "spacing": 6, "align": "center", "children": [
