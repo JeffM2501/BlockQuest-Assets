@@ -209,7 +209,10 @@
         { "item": "bone_dust",        "count": 5 },
         { "item": "focus_gem", "variant": "sapphire", "stock": 2, "requires": "friendly" },
         { "item": "rune_lifedrinker", "stock": 1, "requires": "honored" },
-        { "item": "warden_core",      "stock": 1, "requires": "honored" }
-      ] }
+        { "item": "warden_core",      "stock": 1, "requires": "honored" },
+        { "item": "bridle_clockwork_strider", "price": 2500, "stock": 1, "requires": "friendly" }
+      ] },
+    { "id": "stablemaster", "name": "Stablemaster", "creature": "merchant_npc", "sell_rate": 0.3, "markup": 1.0, "restock_seconds": 600, "buys": ["mount"],
+      "sells": [ { "item": "bridle_riding_horse", "price": 800 }, { "item": "bridle_warhorse", "price": 4000 } ] }
   ]
 }

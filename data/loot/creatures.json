@@ -195,6 +195,7 @@
                    { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },
                    { "item": "grave_iron_ingot", "min": 2, "max": 4, "weight": 4 } ] },
     { "id": "frost_wight_heroic_rune", "rolls_min": 1, "entries": [ { "item": "rune_rimebound", "min": 1, "max": 1 } ] },
+    { "id": "frost_wight_heroic_mount", "rolls_min": 0, "rolls_max": 1, "entries": [ { "item": "bridle_frost_charger", "min": 1, "max": 1, "weight": 1 }, { "item": "grave_iron_ingot", "min": 1, "max": 1, "weight": 4 } ] },
     { "id": "forge_golem_heroic", "rolls_min": 3, "rolls_max": 3, "gold": [300, 450],
       "entries": [ { "item": "vigilant_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "magus_seal", "min": 1, "max": 2, "weight": 1 },
                    { "item": "devout_seal", "min": 1, "max": 2, "weight": 1 }, { "item": "shadow_seal", "min": 1, "max": 2, "weight": 1 },

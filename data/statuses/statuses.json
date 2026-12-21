@@ -100,6 +100,18 @@
     { "id": "earth_shield", "name": "Earth Shield", "harmful": false, "duration": 15, "absorb": 40, "absorb_coeff": 1.5, "flat": { "armor": 10 },
       "color": "#A08050", "description": "Absorbs damage; +10 armour." },
     { "id": "steady_aim", "name": "Steady Aim", "harmful": false, "duration": 12, "flat": { "crit_chance": 0.15, "damage_done": 0.1 },
-      "color": "#D0B060", "description": "+15% critical chance and 10% more damage." }
+      "color": "#D0B060", "description": "+15% critical chance and 10% more damage." },
+    { "id": "riding_horse", "name": "Riding Horse", "harmful": false, "percent": { "move_speed": 0.6 }, "color": "#C89A5A",
+      "mount": { "model": "horse", "color": "#7A4E2C", "saddle": 1.05, "scale": 1.0 },
+      "description": "On horseback: 60% faster. Being hit, attacking, swimming or a dungeon gets you off." },
+    { "id": "warhorse", "name": "Warhorse", "harmful": false, "percent": { "move_speed": 1.0 }, "color": "#B05A3A",
+      "mount": { "model": "horse", "color": "#3A2A22", "saddle": 1.05, "scale": 1.1 },
+      "description": "On a warhorse: twice as fast. Being hit, attacking, swimming or a dungeon gets you off." },
+    { "id": "frost_charger", "name": "Frost Charger", "harmful": false, "percent": { "move_speed": 1.0 }, "color": "#9FD3FF",
+      "mount": { "model": "horse", "color": "#DDE8F0", "saddle": 1.05, "scale": 1.1 },
+      "description": "On the Frost Wight's charger: twice as fast. Being hit, attacking, swimming or a dungeon gets you off." },
+    { "id": "clockwork_strider", "name": "Clockwork Strider", "harmful": false, "percent": { "move_speed": 0.8 }, "color": "#E0B84C",
+      "mount": { "model": "horse", "color": "#8C7A5A", "saddle": 1.05, "scale": 1.0 },
+      "description": "On an artificer's strider: 80% faster. Being hit, attacking, swimming or a dungeon gets you off." }
   ]
 }

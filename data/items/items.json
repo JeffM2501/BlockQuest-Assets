@@ -55,6 +55,14 @@
     { "id": "artificer_voucher", "icon": "scroll-unfurled", "name": "Artificer's Voucher", "category": "misc", "tags": ["magic"], "max_stack": 20, "color": "#D9B258" },
     { "id": "sun_sigil", "icon": "sun-symbol", "name": "Sun Sigil", "category": "material", "max_stack": 20, "color": "#F0C050", "value": 12 },
     { "id": "frost_pelt", "icon": "pawprint", "name": "Frost Pelt", "category": "material", "tags": ["hide"], "max_stack": 20, "color": "#D8E8F8", "value": 14 },
-    { "id": "reaver_token", "icon": "skull-trophy", "name": "Reaver's Token", "category": "material", "max_stack": 20, "color": "#7A6A9A", "value": 16 }
+    { "id": "reaver_token", "icon": "skull-trophy", "name": "Reaver's Token", "category": "material", "max_stack": 20, "color": "#7A6A9A", "value": 16 },
+    { "id": "bridle_riding_horse", "icon": "horseshoe", "name": "Riding Horse Bridle", "category": "mount", "max_stack": 1, "value": 200, "color": "#C89A5A",
+      "mount": { "status": "riding_horse", "level": 1 } },
+    { "id": "bridle_warhorse", "icon": "horseshoe", "name": "Warhorse Bridle", "category": "mount", "max_stack": 1, "value": 1000, "color": "#B05A3A",
+      "mount": { "status": "warhorse", "level": 20 } },
+    { "id": "bridle_frost_charger", "icon": "horseshoe", "name": "Frost Charger Bridle", "category": "mount", "max_stack": 1, "value": 1200, "color": "#9FD3FF",
+      "mount": { "status": "frost_charger", "level": 20 } },
+    { "id": "bridle_clockwork_strider", "icon": "horseshoe", "name": "Clockwork Strider Bridle", "category": "mount", "max_stack": 1, "value": 600, "color": "#E0B84C",
+      "mount": { "status": "clockwork_strider", "level": 10 } }
   ]
 }

@@ -16,7 +16,7 @@
     "quarters": {
       "NE": ["temple_small", "stall_alchemist", "warehouse"],
       "NW": ["smithy", "carpentry", "enchanter_tower", "stall_steward", "bazaar_stall", "bazaar_stall", "bazaar_stall", "bazaar_stall"],
-      "SE": ["guild_adventurers", "company_hall", "inn", "stall_wardens"],
+      "SE": ["guild_adventurers", "company_hall", "inn", "stall_wardens", "stables"],
       "SW": ["barracks", "guard_tower", "pawn_shop", "broker_office"]
     },
     "water": [ { "id": "well", "w": 3 }, { "id": "garden_pond", "w": 2 } ],
