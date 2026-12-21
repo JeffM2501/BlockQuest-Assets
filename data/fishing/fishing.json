@@ -1,0 +1,305 @@
+{
+  "config": {
+    "range": 12,
+    "bite_min": 4,
+    "bite_max": 15,
+    "hook_window": 1.0,
+    "pull_seconds": 3,
+    "strain_rate": 0.45,
+    "ease_rate": 0.6,
+    "slip_rate": 0.08,
+    "reel_timeout": 12,
+    "move_tolerance": 1.0
+  },
+  "tables": [
+    {
+      "id": "shallows",
+      "biomes": [
+        "plains",
+        "forest",
+        "hills"
+      ],
+      "min_depth": 1,
+      "max_depth": 2,
+      "catches": [
+        {
+          "item": "minnow",
+          "weight": 30,
+          "skill": 1,
+          "xp": 6,
+          "strength": 0.6
+        },
+        {
+          "item": "perch",
+          "weight": 30,
+          "skill": 1,
+          "xp": 8,
+          "strength": 0.9
+        },
+        {
+          "item": "trout",
+          "weight": 18,
+          "skill": 8,
+          "xp": 14,
+          "strength": 1.2
+        },
+        {
+          "item": "eel",
+          "weight": 10,
+          "skill": 15,
+          "xp": 18,
+          "strength": 1.5
+        },
+        {
+          "item": "old_boot",
+          "weight": 6,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.6
+        },
+        {
+          "item": "river_weed",
+          "weight": 8,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.4
+        },
+        {
+          "rumor": true,
+          "weight": 3,
+          "skill": 1,
+          "xp": 10,
+          "strength": 0.5,
+          "rare": true
+        }
+      ]
+    },
+    {
+      "id": "deep_lakes",
+      "biomes": [
+        "plains",
+        "forest",
+        "hills"
+      ],
+      "min_depth": 3,
+      "max_depth": 64,
+      "catches": [
+        {
+          "item": "perch",
+          "weight": 20,
+          "skill": 1,
+          "xp": 8,
+          "strength": 0.9
+        },
+        {
+          "item": "carp",
+          "weight": 30,
+          "skill": 1,
+          "xp": 9,
+          "strength": 1.0
+        },
+        {
+          "item": "pike",
+          "weight": 18,
+          "skill": 12,
+          "xp": 20,
+          "strength": 1.6
+        },
+        {
+          "item": "sturgeon",
+          "weight": 6,
+          "skill": 30,
+          "xp": 40,
+          "strength": 2.2
+        },
+        {
+          "item": "old_boot",
+          "weight": 6,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.6
+        },
+        {
+          "item": "river_weed",
+          "weight": 8,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.4
+        },
+        {
+          "rumor": true,
+          "weight": 3,
+          "skill": 1,
+          "xp": 10,
+          "strength": 0.5,
+          "rare": true
+        },
+        {
+          "item": "vigilant_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        },
+        {
+          "item": "magus_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        },
+        {
+          "item": "devout_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        },
+        {
+          "item": "shadow_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        }
+      ]
+    },
+    {
+      "id": "cold_waters",
+      "biomes": [
+        "snow",
+        "mountains"
+      ],
+      "min_depth": 1,
+      "max_depth": 64,
+      "catches": [
+        {
+          "item": "icefin",
+          "weight": 40,
+          "skill": 1,
+          "xp": 9,
+          "strength": 0.9
+        },
+        {
+          "item": "trout",
+          "weight": 15,
+          "skill": 8,
+          "xp": 14,
+          "strength": 1.2
+        },
+        {
+          "item": "frost_salmon",
+          "weight": 18,
+          "skill": 20,
+          "xp": 26,
+          "strength": 1.8
+        },
+        {
+          "item": "old_boot",
+          "weight": 6,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.6
+        },
+        {
+          "item": "river_weed",
+          "weight": 8,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.4
+        },
+        {
+          "rumor": true,
+          "weight": 3,
+          "skill": 1,
+          "xp": 10,
+          "strength": 0.5,
+          "rare": true
+        },
+        {
+          "item": "vigilant_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        },
+        {
+          "item": "magus_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        },
+        {
+          "item": "devout_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        },
+        {
+          "item": "shadow_seal",
+          "weight": 1,
+          "skill": 25,
+          "xp": 30,
+          "strength": 1.4,
+          "rare": true
+        }
+      ]
+    },
+    {
+      "id": "oasis",
+      "biomes": [
+        "desert"
+      ],
+      "min_depth": 1,
+      "max_depth": 64,
+      "catches": [
+        {
+          "item": "sand_catfish",
+          "weight": 45,
+          "skill": 1,
+          "xp": 9,
+          "strength": 1.0
+        },
+        {
+          "item": "golden_carp",
+          "weight": 3,
+          "skill": 18,
+          "xp": 30,
+          "strength": 1.6,
+          "rare": true
+        },
+        {
+          "item": "old_boot",
+          "weight": 6,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.6
+        },
+        {
+          "item": "river_weed",
+          "weight": 8,
+          "skill": 1,
+          "xp": 2,
+          "strength": 0.4
+        },
+        {
+          "rumor": true,
+          "weight": 3,
+          "skill": 1,
+          "xp": 10,
+          "strength": 0.5,
+          "rare": true
+        }
+      ]
+    }
+  ]
+}

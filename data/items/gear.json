@@ -23,6 +23,7 @@
     { "id": "axe", "icon": "axe", "name": "Axe", "slot": "weapon", "tool": "axe",
       "stats": { "damage": 1, "attack_speed": 0.8 },
       "parts": [ { "name": "head", "accepts": ["axe_head"] }, { "name": "haft", "accepts": ["haft"] } ] },
+    { "id": "fishing_rod", "icon": "fish", "name": "Fishing Rod", "slot": "weapon", "tool": "rod", "stats": {}, "parts": [{"name": "pole", "accepts": ["fishing_pole"]}, {"name": "line", "accepts": ["bowstring"]}]},
     { "id": "pickaxe", "icon": "mining-diamonds", "name": "Pickaxe", "slot": "weapon", "tool": "pick",
       "stats": { "attack_speed": 0.8 },
       "parts": [ { "name": "head", "accepts": ["pick_head"] }, { "name": "haft", "accepts": ["haft"] } ] },

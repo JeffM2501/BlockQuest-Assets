@@ -11,6 +11,7 @@
     { "id": "mining",      "name": "Mining",      "kind": "gathering", "icon": "mine-wagon" },
     { "id": "woodcutting", "name": "Woodcutting", "kind": "gathering", "icon": "axe" },
     { "id": "foraging",    "name": "Foraging",    "kind": "gathering", "icon": "flowers" },
+    { "id": "fishing",     "name": "Fishing",     "kind": "gathering", "icon": "fish" },
     { "id": "smithing",    "name": "Smithing",    "kind": "crafting",  "icon": "anvil", "materials": ["metal", "relic"] },
     { "id": "carpentry",   "name": "Carpentry",   "kind": "crafting",  "icon": "hand-saw", "materials": ["wood"] },
     { "id": "tailoring",   "name": "Tailoring",   "kind": "crafting",  "icon": "knife", "materials": ["cloth", "hide"] },

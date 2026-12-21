@@ -33,6 +33,8 @@
     { "id": "pick_head", "model": "parts/pick_head", "icon": "mining-diamonds", "name": "Pick Head", "categories": ["metal"], "cost": 3,
       "stats": { "damage": 3, "gather_speed": 0.3 },
       "visuals": [ { "attach": "hand_r", "offset": [0, 0.66, 0], "size": [0.07, 0.07, 0.5] } ] },
+    { "id": "fishing_pole", "model": "parts/fishing_pole", "icon": "lever", "name": "Fishing Pole", "categories": ["wood"], "cost": 3,
+      "stats": {}, "visuals": [{"attach": "hand_r", "offset": [0, 0.55, -0.35], "size": [0.04, 1.6, 0.04]}]},
     { "id": "haft", "model": "parts/haft", "icon": "lever", "name": "Haft", "categories": ["wood"], "cost": 2,
       "stats": { "attack_speed": 0.05 },
       "visuals": [ { "attach": "hand_r", "offset": [0, 0.3, 0], "size": [0.06, 0.78, 0.06] } ] },
