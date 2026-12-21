@@ -1,7 +1,7 @@
 -- The Bone Warden, boss of the Sunken Crypt (docs/DUNGEONS.md).
 --   Phase 1 (from the pull): cleaves (its melee swing) and Cleaving Slam (a telegraphed circle).
---   Phase 2 (below 66% health): calls skeleton archers to the four pillars.
---   Phase 3 (below 33%): enrages, raises Bone Aegis (85% less damage) while its archers live, and
+--   Phase 2 (below 66% health): calls skeleton archers to two of the pillars (Stage 15 balance).
+--   Phase 3 (below 33%): enrages, archers at the other two pillars, Bone Aegis (85% less damage) while its archers live, and
 --   rains Bone Storm circles on everyone every few seconds.
 --   Heroic (Stage 15): the Bone Storm starts in phase 2, one circle at each player every 7 seconds.
 -- Hooks get ctx = { creature, id, phase, health (0..1), heroic, target / source / killer }.
@@ -14,9 +14,13 @@ local function s(id)
   return state[id]
 end
 
-local function summonArchers(boss)
-  for _, m in ipairs(bq.markers(boss, "pillar_")) do
-    bq.spawnCreature("skeleton_archer", m.x, m.y, m.z, boss)
+-- An archer at each pillar from `from` (default 1) to `n` (default all).
+local function summonArchers(boss, n, from)
+  for i, m in ipairs(bq.markers(boss, "pillar_")) do
+    if n and i > n then break end
+    if not from or i >= from then
+      bq.spawnCreature("skeleton_archer", m.x, m.y, m.z, boss)
+    end
   end
 end
 
@@ -33,14 +37,14 @@ return {
     if phase == 1 and ctx.health < 0.66 then
       bq.setPhase(id, 2)
       bq.say(id, "Rise, my archers!")
-      summonArchers(id)
+      summonArchers(id, 2)
       st.storm = bq.now() + 2
     elseif phase == 2 and ctx.health < 0.33 then
       bq.setPhase(id, 3)
       bq.say(id, "Enough! The storm takes you all!")
       bq.applyStatus(id, "enraged", id)
       bq.applyStatus(id, "bone_aegis", id)
-      summonArchers(id)
+      summonArchers(id, 4, 3)
       st.storm = bq.now() + 2
     end
     if ctx.heroic and bq.getPhase(id) == 2 and bq.now() >= st.storm then

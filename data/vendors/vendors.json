@@ -69,7 +69,9 @@
         { "item": "apple",         "count": 4 },
         { "item": "cooked_meat",   "count": 2 },
         { "item": "baked_apple",   "count": 2 },
-        { "item": "linen_bandage", "count": 2 }
+        { "item": "linen_bandage", "count": 2 },
+        { "item": "perch",         "count": 2 },
+        { "item": "trout",         "stock": 6 }
       ] },
     { "id": "metal_merchant", "name": "Ore and Ingots", "creature": "merchant_npc",
       "sell_rate": 0.35, "prefers": ["metal"], "prefer_rate": 0.45, "markup": 1.5, "restock_seconds": 300, "repairs": true,
