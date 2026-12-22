@@ -1,0 +1,178 @@
+{
+  "name": "character_create",
+  "layer": 5,
+  "visible": false,
+  "root": {
+    "id": "character_create",
+    "type": "window",
+    "style": "window",
+    "anchor": "center",
+    "draggable": false,
+    "children": [
+      {
+        "type": "panel",
+        "stack": "column",
+        "spacing": 10,
+        "align": "stretch",
+        "size": [940, 0],
+        "padding": [4, 4, 4, 4],
+        "children": [
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "type": "label",
+                "style": "title",
+                "text": "Create Character"
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "create.server",
+                "type": "label",
+                "style": "small",
+                "text": ""
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 12,
+            "align": "stretch",
+            "fill": "w",
+            "children": [
+              {
+                "type": "panel",
+                "stack": "column",
+                "spacing": 8,
+                "size": [300, 0],
+                "children": [
+                  {
+                    "type": "label",
+                    "style": "heading",
+                    "text": "Name"
+                  },
+                  {
+                    "id": "create.name",
+                    "type": "input",
+                    "style": "input",
+                    "text": "Character name",
+                    "max_length": 24,
+                    "fill": "w"
+                  },
+                  {
+                    "type": "label",
+                    "style": "small",
+                    "text": "2 to 24 letters, digits, spaces, - or _, starting with a letter.",
+                    "wrap": true,
+                    "size": [300, 0]
+                  },
+                  {
+                    "type": "label",
+                    "style": "heading",
+                    "text": "Class"
+                  },
+                  {
+                    "id": "create.classes",
+                    "type": "list",
+                    "style": "panel",
+                    "stack": "column",
+                    "spacing": 4,
+                    "align": "stretch",
+                    "size": [300, 300]
+                  }
+                ]
+              },
+              {
+                "type": "panel",
+                "style": "panel",
+                "stack": "column",
+                "spacing": 8,
+                "align": "center",
+                "size": [236, 410],
+                "padding": [12, 16, 12, 12],
+                "children": [
+                  {
+                    "id": "create.preview",
+                    "type": "image",
+                    "style": "slot",
+                    "size": [192, 192]
+                  },
+                  {
+                    "id": "create.preview_name",
+                    "type": "label",
+                    "style": "title",
+                    "text": "",
+                    "text_align": "center",
+                    "fill": "w"
+                  },
+                  {
+                    "id": "create.class_info",
+                    "type": "label",
+                    "style": "small",
+                    "text": "",
+                    "wrap": true,
+                    "size": [208, 0],
+                    "text_align": "center"
+                  }
+                ]
+              },
+              {
+                "id": "create.look",
+                "type": "list",
+                "style": "panel",
+                "stack": "column",
+                "spacing": 4,
+                "align": "stretch",
+                "size": [380, 410]
+              }
+            ]
+          },
+          {
+            "id": "create.status",
+            "type": "label",
+            "style": "small",
+            "wrap": true,
+            "size": [932, 0],
+            "text": ""
+          },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              {
+                "id": "create.cancel",
+                "type": "button",
+                "style": "button",
+                "text": "Back",
+                "text_align": "center"
+              },
+              {
+                "type": "spacer",
+                "fill": "w"
+              },
+              {
+                "id": "create.submit",
+                "type": "button",
+                "style": "button",
+                "text": "Create",
+                "text_align": "center",
+                "min": [160, 0]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

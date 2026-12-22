@@ -73,7 +73,7 @@
                     "stack": "column",
                     "spacing": 4,
                     "align": "stretch",
-                    "size": [320, 220]
+                    "size": [320, 300]
                   },
                   {
                     "type": "panel",
@@ -83,19 +83,18 @@
                     "size": [320, 0],
                     "children": [
                       {
-                        "id": "chars.new_name",
-                        "type": "input",
-                        "style": "input",
-                        "text": "New character name",
-                        "max_length": 32,
-                        "fill": "w"
-                      },
-                      {
                         "id": "chars.create",
                         "type": "button",
                         "style": "button",
-                        "text": "Create",
-                        "text_align": "center"
+                        "text": "Create New Character",
+                        "text_align": "center",
+                        "fill": "w"
+                      },
+                      {
+                        "id": "chars.slots",
+                        "type": "label",
+                        "style": "small",
+                        "text": ""
                       }
                     ]
                   }
@@ -107,14 +106,14 @@
                 "stack": "column",
                 "spacing": 8,
                 "align": "center",
-                "size": [356, 286],
+                "size": [356, 366],
                 "padding": [12, 16, 12, 12],
                 "children": [
                   {
                     "id": "chars.preview",
                     "type": "image",
                     "style": "slot",
-                    "size": [128, 128]
+                    "size": [192, 192]
                   },
                   {
                     "id": "chars.selected_name",
@@ -142,9 +141,57 @@
                     "type": "button",
                     "style": "button",
                     "text": "Delete Character",
-                    "text_align": "center",
-                    "enabled": false,
-                    "tooltip": "Coming soon"
+                    "text_align": "center"
+                  },
+                  {
+                    "id": "chars.delete_box",
+                    "type": "panel",
+                    "stack": "column",
+                    "spacing": 4,
+                    "align": "stretch",
+                    "size": [320, 0],
+                    "visible": false,
+                    "children": [
+                      {
+                        "id": "chars.delete_prompt",
+                        "type": "label",
+                        "style": "small",
+                        "text": "",
+                        "wrap": true,
+                        "size": [320, 0]
+                      },
+                      {
+                        "type": "panel",
+                        "stack": "row",
+                        "spacing": 6,
+                        "align": "center",
+                        "fill": "w",
+                        "children": [
+                          {
+                            "id": "chars.delete_name",
+                            "type": "input",
+                            "style": "input",
+                            "text": "Type the name",
+                            "max_length": 32,
+                            "fill": "w"
+                          },
+                          {
+                            "id": "chars.delete_yes",
+                            "type": "button",
+                            "style": "button",
+                            "text": "Delete",
+                            "text_align": "center"
+                          },
+                          {
+                            "id": "chars.delete_no",
+                            "type": "button",
+                            "style": "button",
+                            "text": "Cancel",
+                            "text_align": "center"
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
