@@ -29,41 +29,45 @@
             "id": "login.subtitle",
             "type": "label",
             "style": "small",
-            "text": "Account Login",
+            "text": "Sign in to play",
             "text_align": "center",
             "fill": "w"
           },
           {
-            "type": "label",
-            "style": "heading",
-            "text": "Account Name"
-          },
-          {
-            "id": "login.user",
-            "type": "input",
-            "style": "input",
-            "text": "Enter account name",
-            "max_length": 64,
+            "id": "login.providers",
+            "type": "panel",
+            "stack": "column",
+            "spacing": 6,
+            "align": "stretch",
             "fill": "w"
           },
           {
-            "type": "label",
-            "style": "heading",
-            "text": "Password"
-          },
-          {
-            "id": "login.pass",
-            "type": "input",
-            "style": "input",
-            "masked": true,
-            "text": "Optional (coming soon)",
-            "max_length": 128,
-            "fill": "w"
-          },
-          {
-            "id": "login.remember",
-            "type": "checkbox",
-            "text": "Remember account name"
+            "id": "login.local",
+            "type": "panel",
+            "stack": "column",
+            "spacing": 6,
+            "align": "stretch",
+            "fill": "w",
+            "children": [
+              {
+                "type": "label",
+                "style": "heading",
+                "text": "Account Name"
+              },
+              {
+                "id": "login.user",
+                "type": "input",
+                "style": "input",
+                "text": "Enter account name",
+                "max_length": 64,
+                "fill": "w"
+              },
+              {
+                "id": "login.remember",
+                "type": "checkbox",
+                "text": "Remember account name"
+              }
+            ]
           },
           {
             "id": "login.status",
@@ -85,50 +89,35 @@
                 "type": "button",
                 "style": "button",
                 "text": "Quit",
-                "text_align": "center",
-                "min": [100, 0]
+                "text_align": "center"
               },
               {
                 "type": "spacer",
                 "fill": "w"
               },
               {
+                "id": "login.reopen",
+                "type": "button",
+                "style": "button",
+                "text": "Open the Page Again",
+                "text_align": "center",
+                "visible": false
+              },
+              {
+                "id": "login.cancel",
+                "type": "button",
+                "style": "button",
+                "text": "Cancel",
+                "text_align": "center",
+                "visible": false
+              },
+              {
                 "id": "login.submit",
                 "type": "button",
                 "style": "button",
-                "text": "Log In",
+                "text": "Play",
                 "text_align": "center",
-                "min": [140, 0]
-              }
-            ]
-          },
-          {
-            "type": "panel",
-            "stack": "row",
-            "spacing": 8,
-            "align": "center",
-            "fill": "w",
-            "padding": [0, 4, 0, 0],
-            "children": [
-              {
-                "id": "login.create",
-                "type": "button",
-                "style": "button",
-                "text": "Create Account",
-                "text_align": "center",
-                "enabled": false,
-                "tooltip": "Coming soon",
-                "fill": "w"
-              },
-              {
-                "id": "login.forgot",
-                "type": "button",
-                "style": "button",
-                "text": "Forgot Password",
-                "text_align": "center",
-                "enabled": false,
-                "tooltip": "Coming soon",
-                "fill": "w"
+                "min": [120, 0]
               }
             ]
           }
