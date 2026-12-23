@@ -73,7 +73,7 @@
                     "stack": "column",
                     "spacing": 4,
                     "align": "stretch",
-                    "size": [320, 300]
+                    "size": [320, 264]
                   },
                   {
                     "type": "panel",
@@ -95,6 +95,76 @@
                         "type": "label",
                         "style": "small",
                         "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "id": "chars.claim",
+                    "type": "button",
+                    "style": "button",
+                    "text": "Claim an Old Character",
+                    "text_align": "center",
+                    "visible": false
+                  },
+                  {
+                    "id": "chars.claim_box",
+                    "type": "panel",
+                    "stack": "column",
+                    "spacing": 4,
+                    "align": "stretch",
+                    "size": [320, 0],
+                    "visible": false,
+                    "children": [
+                      {
+                        "id": "chars.claim_prompt",
+                        "type": "label",
+                        "style": "small",
+                        "text": "",
+                        "wrap": true,
+                        "size": [320, 0]
+                      },
+                      {
+                        "id": "chars.claim_name",
+                        "type": "input",
+                        "style": "input",
+                        "text": "Character's name",
+                        "max_length": 32,
+                        "fill": "w"
+                      },
+                      {
+                        "id": "chars.claim_key",
+                        "type": "button",
+                        "style": "button",
+                        "text": "Key",
+                        "text_align": "center",
+                        "fill": "w"
+                      },
+                      {
+                        "type": "panel",
+                        "stack": "row",
+                        "spacing": 6,
+                        "align": "center",
+                        "fill": "w",
+                        "children": [
+                          {
+                            "id": "chars.claim_no",
+                            "type": "button",
+                            "style": "button",
+                            "text": "Cancel",
+                            "text_align": "center"
+                          },
+                          {
+                            "type": "spacer",
+                            "fill": "w"
+                          },
+                          {
+                            "id": "chars.claim_yes",
+                            "type": "button",
+                            "style": "button",
+                            "text": "Claim",
+                            "text_align": "center"
+                          }
+                        ]
                       }
                     ]
                   }
