@@ -1,0 +1,99 @@
+# Words no character or company may have in its name (code/docs/MODERATION.md#names).
+#   word     blocks it as a whole word of the name
+#   *part*   blocks it anywhere in the name: only for parts no harmless name contains
+# Digits for letters (sh1t), spaces between letters and drawn-out letters are seen through.
+# The game and the server must ship the same file. A server adds its own words in
+# blocked_names.txt in its data folder.
+
+# Swearing and sex
+*fuck*
+shit
+shits
+shitty
+shithead
+bullshit
+*bitch*
+cunt
+cunts
+*whore*
+*asshole*
+*arsehole*
+*bastard*
+*wanker*
+*penis*
+*vagina*
+*dildo*
+porn
+pornstar
+*blowjob*
+*handjob*
+*cumshot*
+*motherf*
+ass
+arse
+anal
+anus
+cock
+cum
+dick
+dyke
+piss
+prick
+pussy
+slut
+sluts
+tits
+titties
+twat
+sex
+sexy
+semen
+boobs
+wank
+
+# Slurs
+*nigger*
+*nigga*
+*faggot*
+*tranny*
+*wetback*
+*towelhead*
+*raghead*
+*beaner*
+*retard*
+fag
+fags
+chink
+chinks
+coon
+coons
+gook
+gooks
+kike
+kikes
+kyke
+paki
+pakis
+spic
+spics
+tard
+spastic
+
+# Hate, violence and abuse
+*hitler*
+nazi
+nazis
+*genocide*
+*holocaust*
+rapist
+*pedophile*
+*paedophile*
+*childporn*
+rape
+raper
+pedo
+paedo
+kkk
+himmler
+goebbels
+heil
