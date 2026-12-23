@@ -60,7 +60,8 @@
         { "item": "cooked_meat",  "count": 2 },
         { "item": "linen_bandage", "count": 2 },
         { "item": "minor_healing_potion", "stock": 10 },
-        { "item": "alchemy_table", "price": 45, "stock": 3 }
+        { "item": "alchemy_table", "price": 45, "stock": 3 },
+        { "gear": "fishing_rod", "parts": { "pole": "fishing_pole:oak", "line": "bowstring:linen" }, "stock": 3 }
       ] },
     { "id": "innkeeper", "name": "Innkeeper", "creature": "innkeeper_npc",
       "sell_rate": 0.3, "prefers": ["food"], "prefer_rate": 0.45, "markup": 1.3, "restock_seconds": 300,
