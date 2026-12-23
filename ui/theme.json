@@ -2,6 +2,7 @@
   "fonts": {
     "body":   { "file": "fonts/AlegreyaSans-Regular.ttf", "size": 18 },
     "small":  { "file": "fonts/AlegreyaSans-Regular.ttf", "size": 15 },
+    "large":  { "file": "fonts/AlegreyaSans-Regular.ttf", "size": 22 },
     "bold":   { "file": "fonts/AlegreyaSans-Bold.ttf", "size": 18 },
     "title":  { "file": "fonts/Cinzel.ttf", "size": 20 },
     "banner": { "file": "fonts/Cinzel.ttf", "size": 34 },

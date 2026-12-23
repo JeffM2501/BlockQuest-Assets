@@ -125,6 +125,13 @@
                 "text_align": "center"
               },
               {
+                "id": "servers.settings",
+                "type": "button",
+                "style": "button",
+                "text": "Settings",
+                "text_align": "center"
+              },
+              {
                 "id": "servers.refresh",
                 "type": "button",
                 "style": "button",

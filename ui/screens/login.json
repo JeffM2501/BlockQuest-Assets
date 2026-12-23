@@ -92,6 +92,13 @@
                 "text_align": "center"
               },
               {
+                "id": "login.settings",
+                "type": "button",
+                "style": "button",
+                "text": "Settings",
+                "text_align": "center"
+              },
+              {
                 "type": "spacer",
                 "fill": "w"
               },

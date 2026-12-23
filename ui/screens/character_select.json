@@ -290,6 +290,13 @@
                 "text_align": "center"
               },
               {
+                "id": "chars.settings",
+                "type": "button",
+                "style": "button",
+                "text": "Settings",
+                "text_align": "center"
+              },
+              {
                 "type": "spacer",
                 "fill": "w"
               },

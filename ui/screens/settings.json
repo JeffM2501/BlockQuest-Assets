@@ -1,0 +1,18 @@
+{
+  "name": "settings",
+  "layer": 6,
+  "visible": false,
+  "root": { "id": "settings", "type": "window", "style": "window", "anchor": "center", "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "align": "stretch", "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "cog", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Settings" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "settings.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "settings.tabs", "type": "panel", "stack": "row", "spacing": 4 },
+      { "id": "settings.body", "type": "list", "stack": "column", "spacing": 10, "size": [620, 440] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "id": "settings.reset", "type": "button", "style": "button", "text": "Reset This Tab", "text_align": "center", "tooltip": "Put every option on this tab back to how the game came" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "settings.done", "type": "button", "style": "button", "text": "Close", "text_align": "center", "min": [120, 0] } ] } ] } ] }
+}
