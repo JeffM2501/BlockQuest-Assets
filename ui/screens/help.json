@@ -1,0 +1,16 @@
+{
+  "name": "help",
+  "layer": 6,
+  "visible": false,
+  "root": { "id": "help", "type": "window", "style": "window", "anchor": "center", "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "align": "stretch", "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "icon", "icon": "help", "color": "#D4AF37" },
+        { "type": "label", "style": "title", "text": "Help" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "help.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "help.body", "type": "list", "stack": "column", "spacing": 5, "size": [560, 460] },
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "spacer", "fill": "w" },
+        { "id": "help.done", "type": "button", "style": "button", "text": "Close", "text_align": "center", "min": [120, 0] } ] } ] } ] }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "gamemenu",
+  "layer": 6,
+  "visible": false,
+  "root": { "id": "gamemenu", "type": "window", "style": "window", "anchor": "center", "children": [
+    { "type": "panel", "stack": "column", "spacing": 10, "align": "stretch", "children": [
+      { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
+        { "type": "label", "style": "title", "text": "Game Menu" },
+        { "type": "spacer", "fill": "w" },
+        { "id": "gamemenu.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
+      { "id": "gamemenu.resume", "type": "button", "style": "button", "text": "Resume", "text_align": "center", "size": [280, 36] },
+      { "id": "gamemenu.settings", "type": "button", "style": "button", "text": "Settings", "text_align": "center", "size": [280, 36] },
+      { "id": "gamemenu.help", "type": "button", "style": "button", "text": "Help", "text_align": "center", "size": [280, 36] },
+      { "id": "gamemenu.characters", "type": "button", "style": "button", "text": "Characters", "text_align": "center", "size": [280, 36], "tooltip": "Leave the world and choose another character" },
+      { "id": "gamemenu.quit", "type": "button", "style": "button", "text": "Quit", "text_align": "center", "size": [280, 36] },
+      { "id": "gamemenu.fight", "type": "label", "style": "bad", "text": "You're in a fight.", "wrap": true, "size": [280, 0] } ] } ] }
+}
