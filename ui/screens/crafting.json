@@ -7,7 +7,7 @@
         { "type": "icon", "icon": "anvil", "color": "#D4AF37" },
         { "type": "label", "style": "title", "text": "Crafting" },
         { "type": "spacer", "fill": "w" },
-        { "id": "craft.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (C)" } ] },
+        { "id": "craft.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close ({key:crafting})" } ] },
       { "id": "craft.stations", "type": "label", "style": "small", "text": "Nearby stations: none" },
       { "id": "craft.tabs", "type": "panel", "stack": "row", "spacing": 4 },
       { "type": "panel", "stack": "row", "spacing": 6, "align": "center", "fill": "w", "children": [

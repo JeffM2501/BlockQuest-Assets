@@ -7,7 +7,7 @@
         { "type": "icon", "icon": "castle-flag", "color": "#D4AF37" },
         { "id": "co.title", "type": "label", "style": "title", "text": "Company" },
         { "type": "spacer", "fill": "w" },
-        { "id": "co.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (G or Esc)" } ] },
+        { "id": "co.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
       { "id": "co.motd.box", "type": "panel", "style": "parchment", "fill": "w", "stack": "column", "spacing": 2, "children": [
         { "type": "label", "style": "small", "color": "#6A4A20", "text": "Message of the day" },
         { "id": "co.motd", "type": "label", "wrap": true, "size": [560, 0], "color": "#3A2A18", "text": "" } ] },

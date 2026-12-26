@@ -7,7 +7,7 @@
         { "type": "icon", "icon": "conversation", "color": "#D4AF37" },
         { "id": "social.title", "type": "label", "style": "title", "text": "Social" },
         { "type": "spacer", "fill": "w" },
-        { "id": "social.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (O or Esc)" } ] },
+        { "id": "social.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
       { "id": "social.tabs", "type": "panel", "stack": "row", "spacing": 4, "children": [
         { "id": "social.tab.who", "type": "button", "style": "tab_active", "text": "Who", "tooltip": "Who is online (/who)" },
         { "id": "social.tab.friends", "type": "button", "style": "tab", "text": "Friends", "tooltip": "Your friends (/friend name)" },

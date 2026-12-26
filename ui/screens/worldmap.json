@@ -8,7 +8,7 @@
         { "type": "label", "style": "title", "text": "World Map" },
         { "type": "spacer", "fill": "w" },
         { "id": "wmap.where", "type": "label", "style": "small", "text": "" },
-        { "id": "wmap.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (M or Esc)" } ] },
+        { "id": "wmap.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
       { "id": "wmap.image", "type": "image", "image": "worldmap", "size": [880, 560] },
       { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
         { "id": "wmap.zoom_out", "type": "button", "style": "close", "text": "-", "tooltip": "Zoom out (mouse wheel)" },

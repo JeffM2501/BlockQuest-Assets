@@ -7,7 +7,7 @@
         { "type": "icon", "icon": "bag", "color": "#D4AF37" },
         { "type": "label", "style": "title", "text": "Inventory" },
         { "type": "spacer", "fill": "w" },
-        { "id": "inv.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (I)" } ] },
+        { "id": "inv.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close ({key:inventory})" } ] },
       { "type": "panel", "stack": "row", "spacing": 18, "children": [
         { "type": "panel", "stack": "column", "spacing": 6, "children": [
           { "type": "label", "style": "heading", "text": "Equipment" },

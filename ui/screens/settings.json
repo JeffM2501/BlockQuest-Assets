@@ -10,6 +10,7 @@
         { "type": "spacer", "fill": "w" },
         { "id": "settings.close", "type": "button", "style": "close", "icon": "close", "tooltip": "Close (Esc)" } ] },
       { "id": "settings.tabs", "type": "panel", "stack": "row", "spacing": 4 },
+      { "id": "settings.note", "type": "label", "style": "small", "wrap": true, "visible": false, "size": [620, 34] },
       { "id": "settings.body", "type": "list", "stack": "column", "spacing": 10, "size": [620, 440] },
       { "type": "panel", "stack": "row", "spacing": 8, "align": "center", "fill": "w", "children": [
         { "id": "settings.reset", "type": "button", "style": "button", "text": "Reset This Tab", "text_align": "center", "tooltip": "Put every option on this tab back to how the game came" },
