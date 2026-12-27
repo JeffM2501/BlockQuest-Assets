@@ -1,0 +1,30 @@
+{
+  "hints": [
+    { "id": "first_words", "on": "start",
+      "text": "The innkeeper has a gold ! overhead: there's a quest for you. Walk up ({key:forward}, {key:left}, {key:back}, {key:right}) and press {key:interact} to talk." },
+    { "id": "find_the_guard", "quest": "a_stranger_in_town",
+      "text": "The blue ring on the small map shows the way. {key:world_map} opens the big map, {key:quests} your quests. Hold {key:sprint} to run." },
+    { "id": "put_it_on", "quest": "something_in_your_hands",
+      "text": "Open your bag with {key:inventory} and double-click a weapon or a piece of armour to put it on." },
+    { "id": "hit_it", "quest": "straw_men",
+      "text": "Click with your weapon to strike. {key:bar_1} to {key:bar_12} use what's on your bar. Hold {key:block} to block, and dodge with {key:dodge}." },
+    { "id": "chop", "quest": "wood_for_the_carpenter",
+      "text": "Point at a tree's trunk and hold {key:interact}. An axe in your hand makes it quicker. There are trees outside the walls." },
+    { "id": "make_planks", "quest": "first_cut",
+      "text": "Open crafting with {key:crafting} and make planks from your logs. Some things need a workbench, a forge or a fire close by." },
+    { "id": "cook", "quest": "something_hot",
+      "text": "Stand by the inn's fire, open crafting with {key:crafting} and cook the meat. Eat between fights to get your health back." },
+    { "id": "bind", "quest": "a_place_to_come_back_to",
+      "text": "Talk to the priest at the temple ({key:interact}) and choose Bind here. That's where you wake when you die, and where Recall takes you." },
+    { "id": "hunt", "quest": "beyond_the_gate",
+      "text": "Wolves roam the wild land away from the walls. {key:next_target} picks the next enemy. Eat first if you're hurt." },
+    { "id": "level_up", "on": "level_up",
+      "text": "You're a level higher: stronger, and often with a new ability. {key:actions} shows them all; drag one to your bar." },
+    { "id": "low_health", "on": "low_health", "seconds": 12,
+      "text": "You're badly hurt! Back away, block with {key:block}, or drink a healing potion from your bar." },
+    { "id": "died", "on": "died",
+      "text": "Dying isn't the end: respawn and you wake where you're bound. Your gear wears a little, and smiths repair it." },
+    { "id": "bag_full", "on": "bag_full",
+      "text": "Your bag is full. Merchants buy what you don't need, and a banker keeps the rest." }
+  ]
+}

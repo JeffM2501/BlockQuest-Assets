@@ -8,6 +8,8 @@
   "markers": [
     {"type":"npc_anchor","pos":[5,1,10],"tag":"town_guard"},
     {"type":"npc_anchor","pos":[9,1,10],"tag":"town_guard"},
+    {"type":"npc_anchor","pos":[3,1,6],"tag":"training_dummy"},
+    {"type":"npc_anchor","pos":[11,1,6],"tag":"training_dummy"},
     {"type":"loot_chest","pos":[12,1,8],"tag":"loot_outpost_t1"}
   ],
   "decorations": [

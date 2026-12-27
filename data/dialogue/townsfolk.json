@@ -29,6 +29,9 @@
       "nodes": {
         "greet": { "text": "Come in, {name}, come in! There's stew on, and the beds are dry, which is more than most inns between here and the mountains can say.",
           "choices": [
+            { "text": "I'm new here. Where do I start?", "if": { "quest": "a_stranger_in_town", "state": "available" }, "do": ["services"] },
+            { "text": "The carpenter will be late again.", "if": { "quest": "something_hot", "state": "ready" }, "do": ["services"] },
+            { "text": "Anything I should know before I take the road?", "if": { "quest": "a_place_to_come_back_to", "state": "available" }, "do": ["services"] },
             { "text": "What's the news?", "next": "news" },
             { "text": "I'd like a room.", "do": ["services"] },
             { "text": "Goodbye." } ] },
