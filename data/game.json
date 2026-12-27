@@ -49,11 +49,11 @@
     "spawn_radius": 6
   },
   "load_test": {
-    "tick_avg_ms": 10,
+    "tick_avg_ms": 8,
     "tick_p99_ms": 25,
     "tick_max_ms": 250,
     "down_kbps": 32,
-    "up_kbps": 4,
+    "up_kbps": 3,
     "client_frame_p99_ms": 16.7
   }
 }
