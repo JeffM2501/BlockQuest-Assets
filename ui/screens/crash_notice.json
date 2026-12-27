@@ -1,0 +1,40 @@
+{
+  "name": "crash_notice",
+  "layer": 8,
+  "visible": false,
+  "root": {
+    "id": "crash_notice",
+    "type": "window",
+    "style": "window",
+    "anchor": "center",
+    "draggable": false,
+    "children": [
+      {
+        "type": "panel",
+        "stack": "column",
+        "spacing": 10,
+        "align": "stretch",
+        "size": [460, 0],
+        "padding": [4, 4, 4, 4],
+        "children": [
+          { "type": "label", "style": "heading", "text": "The game crashed last time", "text_align": "center", "fill": "w" },
+          { "type": "label", "style": "small", "wrap": true, "size": [452, 0], "text": "Sorry about that. A report was kept on this computer. Nothing is sent by itself: to help fix it, send the report's folder to whoever runs your game." },
+          { "type": "label", "style": "small", "wrap": true, "size": [452, 0], "text": "report.txt and last.log can be read before you send them. crash.dmp is a piece of the game's memory: it can hold anything the game knew, your sign-in too. Send that one only to someone you trust." },
+          { "id": "crash.folder", "type": "label", "style": "small", "wrap": true, "size": [452, 0], "text": "" },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              { "id": "crash.open", "type": "button", "style": "button", "text": "Open the Folder", "text_align": "center" },
+              { "type": "spacer", "fill": "w" },
+              { "id": "crash.close", "type": "button", "style": "button", "text": "Close", "text_align": "center", "min": [120, 0] }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
