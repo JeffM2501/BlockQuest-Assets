@@ -1,0 +1,42 @@
+{
+  "name": "update_notice",
+  "layer": 8,
+  "visible": false,
+  "root": {
+    "id": "update_notice",
+    "type": "window",
+    "style": "window",
+    "anchor": "center",
+    "draggable": false,
+    "children": [
+      {
+        "type": "panel",
+        "stack": "column",
+        "spacing": 10,
+        "align": "stretch",
+        "size": [460, 0],
+        "padding": [4, 4, 4, 4],
+        "children": [
+          { "type": "label", "style": "heading", "text": "A new version is out", "text_align": "center", "fill": "w" },
+          { "id": "update.versions", "type": "label", "wrap": true, "size": [452, 0], "text": "" },
+          { "id": "update.notes", "type": "label", "style": "small", "wrap": true, "size": [452, 0], "text": "" },
+          { "type": "label", "style": "small", "wrap": true, "size": [452, 0], "text": "Extract it into a new folder and start it from there. Your settings and sign-in stay. Servers that run the new version can't be joined with this one." },
+          { "id": "update.page", "type": "label", "style": "small", "wrap": true, "size": [452, 0], "text": "" },
+          {
+            "type": "panel",
+            "stack": "row",
+            "spacing": 8,
+            "align": "center",
+            "fill": "w",
+            "children": [
+              { "id": "update.quit", "type": "button", "style": "button", "text": "Quit", "text_align": "center" },
+              { "type": "spacer", "fill": "w" },
+              { "id": "update.later", "type": "button", "style": "button", "text": "Later", "text_align": "center" },
+              { "id": "update.open", "type": "button", "style": "button", "text": "Open the Download Page", "text_align": "center" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
